@@ -53,7 +53,7 @@
            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mt-4 mb-6">
              Areas of Focus
            </h2>
-           <div className="divider-gold mx-auto mb-6" />
+          <div className="divider-red mx-auto mb-6" />
            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
              Combining technical depth with strategic vision to address complex challenges 
              at the intersection of technology, governance, and society.
@@ -71,10 +71,10 @@
              >
                <div className="card-elevated p-8 h-full relative overflow-hidden">
                  {/* Hover gradient effect */}
-                 <div className="absolute inset-0 bg-gradient-to-br from-accent/0 to-accent/0 group-hover:from-accent/5 group-hover:to-accent/10 transition-all duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-br from-accent/0 to-accent/0 group-hover:from-accent/10 group-hover:to-accent/5 transition-all duration-500" />
                  
                  <div className="relative z-10">
-                   <div className="w-14 h-14 flex items-center justify-center rounded-xl bg-primary text-primary-foreground mb-6 group-hover:scale-110 transition-transform duration-300">
+                  <div className="w-14 h-14 flex items-center justify-center rounded-xl bg-accent/10 text-accent border border-accent/30 mb-6 group-hover:bg-accent group-hover:text-accent-foreground group-hover:scale-110 transition-all duration-300">
                      <area.icon size={28} />
                    </div>
                    <h3 className="font-display text-xl font-semibold text-foreground mb-3">

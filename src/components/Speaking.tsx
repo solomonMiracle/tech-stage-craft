@@ -19,7 +19,7 @@
    const isInView = useInView(ref, { once: true, margin: "-100px" });
  
    return (
-     <section id="speaking" className="py-24 lg:py-32 bg-primary text-primary-foreground" ref={ref}>
+    <section id="speaking" className="py-24 lg:py-32 bg-charcoal" ref={ref}>
        <div className="section-container">
          <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
            {/* Content */}
@@ -29,24 +29,24 @@
              transition={{ duration: 0.6 }}
            >
              <span className="text-sm font-medium text-accent uppercase tracking-widest">Speaking</span>
-             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mt-4 mb-6">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mt-4 mb-6">
                Sharing Insights on Technology & Innovation
              </h2>
              <div className="w-16 h-1 rounded-full bg-accent mb-8" />
              
-             <p className="text-lg opacity-80 leading-relaxed mb-8">
+            <p className="text-lg text-muted-foreground leading-relaxed mb-8">
                I engage with conferences, academic forums, and media discussions, providing analysis on 
                artificial intelligence, applied innovation, and the societal implications of emerging 
                technologies—with particular focus on Africa and underrepresented regions.
              </p>
  
-             <h3 className="text-xl font-semibold mb-4 flex items-center gap-2">
+            <h3 className="text-xl font-semibold text-foreground mb-4 flex items-center gap-2">
                <Mic size={20} className="text-accent" />
                Speaking Topics
              </h3>
              <ul className="grid sm:grid-cols-2 gap-3 mb-8">
                {speakingTopics.map((topic) => (
-                 <li key={topic} className="flex items-start gap-2 text-sm opacity-80">
+                <li key={topic} className="flex items-start gap-2 text-sm text-muted-foreground">
                    <ArrowRight size={16} className="text-accent mt-0.5 flex-shrink-0" />
                    {topic}
                  </li>
@@ -59,8 +59,8 @@
                    <Users size={20} className="text-accent" />
                  </div>
                  <div>
-                   <p className="text-2xl font-bold">100+</p>
-                   <p className="text-sm opacity-60">Audience Members</p>
+                  <p className="text-2xl font-bold text-foreground">100+</p>
+                  <p className="text-sm text-muted-foreground">Audience Members</p>
                  </div>
                </div>
                <div className="flex items-center gap-3">
@@ -68,8 +68,8 @@
                    <Calendar size={20} className="text-accent" />
                  </div>
                  <div>
-                   <p className="text-2xl font-bold">Available</p>
-                   <p className="text-sm opacity-60">For Bookings</p>
+                  <p className="text-2xl font-bold text-foreground">Available</p>
+                  <p className="text-sm text-muted-foreground">For Bookings</p>
                  </div>
                </div>
              </div>
@@ -87,21 +87,21 @@
              className="relative"
            >
              <div className="grid gap-4">
-               <div className="relative rounded-xl overflow-hidden shadow-2xl">
+              <div className="relative rounded-xl overflow-hidden shadow-2xl border border-border">
                  <img
                    src={speakingImage}
                    alt="Miracle Agholor speaking at a conference"
                    className="w-full aspect-video object-cover"
                  />
-                 <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent" />
                </div>
-               <div className="relative rounded-xl overflow-hidden shadow-xl">
+              <div className="relative rounded-xl overflow-hidden shadow-xl border border-border">
                  <img
                    src={conferenceImage}
                    alt="Miracle Agholor at a tech conference"
                    className="w-full aspect-video object-cover"
                  />
-                 <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent" />
                </div>
              </div>
            </motion.div>
