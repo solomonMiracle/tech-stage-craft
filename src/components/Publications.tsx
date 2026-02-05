@@ -41,7 +41,7 @@
    const isInView = useInView(ref, { once: true, margin: "-100px" });
  
    return (
-     <section id="publications" className="py-24 lg:py-32 bg-secondary/30" ref={ref}>
+    <section id="publications" className="py-24 lg:py-32 bg-secondary" ref={ref}>
        <div className="section-container">
          <motion.div
            initial={{ opacity: 0, y: 30 }}
@@ -53,7 +53,7 @@
            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mt-4 mb-6">
              Research & Writing
            </h2>
-           <div className="divider-gold mx-auto mb-6" />
+          <div className="divider-red mx-auto mb-6" />
            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
              Contributing to academic and industry discourse on AI, blockchain, and the societal impact of emerging technologies.
            </p>

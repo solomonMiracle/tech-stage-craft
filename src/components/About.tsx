@@ -31,7 +31,7 @@
    const isInView = useInView(ref, { once: true, margin: "-100px" });
  
    return (
-     <section id="about" className="py-24 lg:py-32 bg-secondary/30" ref={ref}>
+    <section id="about" className="py-24 lg:py-32 bg-charcoal" ref={ref}>
        <div className="section-container">
          <motion.div
            initial={{ opacity: 0, y: 30 }}
@@ -41,9 +41,9 @@
          >
            <span className="text-sm font-medium text-accent uppercase tracking-widest">About Me</span>
            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mt-4 mb-6">
-             Bridging Technology & Impact
+            The Vision Behind the Voice
            </h2>
-           <div className="divider-gold mx-auto" />
+          <div className="divider-red mx-auto" />
          </motion.div>
  
          <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
@@ -85,7 +85,7 @@
                  initial={{ opacity: 0, y: 20 }}
                  animate={isInView ? { opacity: 1, y: 0 } : {}}
                  transition={{ duration: 0.5, delay: 0.5 + index * 0.1 }}
-                 className="card-elevated p-6 group"
+                className="p-6 bg-secondary/50 border border-border rounded-lg group hover:border-accent/50 transition-all duration-300"
                >
                  <div className="w-12 h-12 flex items-center justify-center rounded-lg bg-accent/10 text-accent mb-4 group-hover:bg-accent group-hover:text-accent-foreground transition-colors duration-300">
                    <item.icon size={24} />

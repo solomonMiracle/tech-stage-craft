@@ -51,17 +51,18 @@
            DEFAULT: "hsl(var(--card))",
            foreground: "hsl(var(--card-foreground))",
          },
+        red: {
+          DEFAULT: "hsl(var(--signature-red))",
+          light: "hsl(var(--signature-red-light))",
+        },
          gold: {
            DEFAULT: "hsl(var(--gold))",
-           light: "hsl(var(--gold-light))",
          },
          navy: {
            DEFAULT: "hsl(var(--navy))",
-           light: "hsl(var(--navy-light))",
          },
          charcoal: "hsl(var(--charcoal))",
-         stone: "hsl(var(--stone))",
-         cream: "hsl(var(--cream))",
+        silver: "hsl(var(--silver))",
          sidebar: {
            DEFAULT: "hsl(var(--sidebar-background))",
            foreground: "hsl(var(--sidebar-foreground))",

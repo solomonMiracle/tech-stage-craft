@@ -22,7 +22,7 @@
    };
  
    return (
-     <section id="contact" className="py-24 lg:py-32" ref={ref}>
+    <section id="contact" className="py-24 lg:py-32 bg-background" ref={ref}>
        <div className="section-container">
          <motion.div
            initial={{ opacity: 0, y: 30 }}
@@ -34,7 +34,7 @@
            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mt-4 mb-6">
              Let's Connect
            </h2>
-           <div className="divider-gold mx-auto mb-6" />
+          <div className="divider-red mx-auto mb-6" />
            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
              Interested in speaking engagements, research collaborations, or consulting? 
              I'd love to hear from you.
