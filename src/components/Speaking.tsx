@@ -1,7 +1,7 @@
  import { motion } from "framer-motion";
  import { useInView } from "framer-motion";
  import { useRef } from "react";
- import { Mic, Users, Calendar, ArrowRight } from "lucide-react";
+ import { Mic, Users, Calendar, ArrowRight, Play } from "lucide-react";
  import speakingImage from "@/assets/speaking.png";
  import conferenceImage from "@/assets/conference.jpg";
  
@@ -74,9 +74,20 @@
                </div>
              </div>
  
-             <a href="#contact" className="btn-primary">
-               Book for Speaking
-             </a>
+              <div className="flex flex-wrap gap-4">
+                <a href="#contact" className="btn-primary">
+                  Book for Speaking
+                </a>
+                <a
+                  href="https://www.linkedin.com/posts/miracleagholor-tech_artificial-intelligence-and-the-future-of-activity-7425837007861485568-RCbn?utm_source=share&utm_medium=member_desktop&rcm=ACoAACR7SEIBCSybBNh_k4aCmAJYjBVxVfGJXkw"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-outline-light gap-2"
+                >
+                  <Play size={16} />
+                  Watch Interview
+                </a>
+              </div>
            </motion.div>
  
            {/* Images */}

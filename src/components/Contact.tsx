@@ -1,7 +1,7 @@
  import { motion } from "framer-motion";
  import { useInView } from "framer-motion";
  import { useRef, useState } from "react";
- import { Mail, MapPin, Send, Linkedin, Twitter } from "lucide-react";
+ import { Mail, MapPin, Send, Linkedin } from "lucide-react";
  
  export const Contact = () => {
    const ref = useRef(null);
@@ -80,20 +80,15 @@
              <div>
                <h4 className="font-medium text-foreground mb-4">Follow Me</h4>
                <div className="flex gap-3">
-                 <a
-                   href="#"
-                   className="w-12 h-12 flex items-center justify-center rounded-lg bg-muted hover:bg-accent hover:text-accent-foreground transition-all duration-300"
-                   aria-label="LinkedIn"
-                 >
-                   <Linkedin size={20} />
-                 </a>
-                 <a
-                   href="#"
-                   className="w-12 h-12 flex items-center justify-center rounded-lg bg-muted hover:bg-accent hover:text-accent-foreground transition-all duration-300"
-                   aria-label="Twitter"
-                 >
-                   <Twitter size={20} />
-                 </a>
+                <a
+                    href="https://www.linkedin.com/in/miracleagholor-tech/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-12 h-12 flex items-center justify-center rounded-lg bg-muted hover:bg-accent hover:text-accent-foreground transition-all duration-300"
+                    aria-label="LinkedIn"
+                  >
+                    <Linkedin size={20} />
+                  </a>
                </div>
              </div>
            </motion.div>
