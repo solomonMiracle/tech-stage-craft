@@ -1,4 +1,4 @@
- import { ArrowUp } from "lucide-react";
+ import { ArrowUp, Linkedin } from "lucide-react";
  
  export const Footer = () => {
    const scrollToTop = () => {
@@ -18,13 +18,16 @@
              </p>
            </div>
            
-           <div className="flex items-center gap-8">
-             <nav className="hidden sm:flex items-center gap-6">
-              <a href="#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors">About</a>
-              <a href="#expertise" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Expertise</a>
-              <a href="#publications" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Publications</a>
-              <a href="#contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Contact</a>
-             </nav>
+            <div className="flex items-center gap-8">
+              <nav className="hidden sm:flex items-center gap-6">
+               <a href="#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors">About</a>
+               <a href="#expertise" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Expertise</a>
+               <a href="#publications" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Publications</a>
+               <a href="#contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Contact</a>
+               <a href="https://www.linkedin.com/in/miracleagholor-tech/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
+                 <Linkedin size={18} />
+               </a>
+              </nav>
              
              <button
                onClick={scrollToTop}

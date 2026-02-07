@@ -1,5 +1,5 @@
  import { motion } from "framer-motion";
-import { ArrowDown, Linkedin, Twitter, BookOpen, Award, Mic } from "lucide-react";
+import { ArrowDown, Linkedin, BookOpen, Award, Mic } from "lucide-react";
 import heroPortrait from "@/assets/hero-portrait.png";
  
  export const Hero = () => {
@@ -90,27 +90,24 @@ import heroPortrait from "@/assets/hero-portrait.png";
               <span className="text-xs text-muted-foreground uppercase tracking-widest">Follow</span>
               <div className="w-8 h-px bg-border" />
                <div className="flex gap-3">
-                 <a
-                   href="#"
-                  className="w-11 h-11 flex items-center justify-center rounded-full border border-border hover:border-accent hover:bg-accent hover:text-accent-foreground transition-all duration-300"
-                   aria-label="LinkedIn"
-                 >
-                  <Linkedin size={18} strokeWidth={1.5} />
-                 </a>
-                 <a
-                   href="#"
-                  className="w-11 h-11 flex items-center justify-center rounded-full border border-border hover:border-accent hover:bg-accent hover:text-accent-foreground transition-all duration-300"
-                   aria-label="Twitter"
-                 >
-                  <Twitter size={18} strokeWidth={1.5} />
-                 </a>
-                 <a
-                   href="#"
-                  className="w-11 h-11 flex items-center justify-center rounded-full border border-border hover:border-accent hover:bg-accent hover:text-accent-foreground transition-all duration-300"
-                   aria-label="Publications"
-                 >
-                  <BookOpen size={18} strokeWidth={1.5} />
-                 </a>
+                <a
+                    href="https://www.linkedin.com/in/miracleagholor-tech/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                   className="w-11 h-11 flex items-center justify-center rounded-full border border-border hover:border-accent hover:bg-accent hover:text-accent-foreground transition-all duration-300"
+                    aria-label="LinkedIn"
+                  >
+                   <Linkedin size={18} strokeWidth={1.5} />
+                  </a>
+                  <a
+                    href="https://www.amazon.co.uk/Agentic-Intelligence-Security-Future-Governance/dp/B0GF48HJTF"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                   className="w-11 h-11 flex items-center justify-center rounded-full border border-border hover:border-accent hover:bg-accent hover:text-accent-foreground transition-all duration-300"
+                    aria-label="Book on Amazon"
+                  >
+                   <BookOpen size={18} strokeWidth={1.5} />
+                  </a>
                </div>
              </div>
            </motion.div>
