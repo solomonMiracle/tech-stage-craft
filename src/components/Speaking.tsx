@@ -88,18 +88,31 @@ const mediaAppearances = [
                </div>
              </div>
  
+              <h3 className="text-xl font-semibold text-foreground mb-4 flex items-center gap-2">
+                <Tv size={20} className="text-accent" />
+                Media Appearances
+              </h3>
+              <div className="space-y-3 mb-8">
+                {mediaAppearances.map((appearance) => (
+                  <a
+                    key={appearance.topic}
+                    href={appearance.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-3 p-3 rounded-lg border border-border bg-card/50 hover:border-accent/50 transition-colors group"
+                  >
+                    <Play size={16} className="text-accent flex-shrink-0" />
+                    <div>
+                      <p className="text-sm font-medium text-foreground group-hover:text-accent transition-colors">{appearance.topic}</p>
+                      <p className="text-xs text-muted-foreground">{appearance.outlet}</p>
+                    </div>
+                  </a>
+                ))}
+              </div>
+
               <div className="flex flex-wrap gap-4">
                 <a href="#contact" className="btn-primary">
                   Book for Speaking
-                </a>
-                <a
-                  href="https://www.linkedin.com/posts/miracleagholor-tech_artificial-intelligence-and-the-future-of-activity-7425837007861485568-RCbn?utm_source=share&utm_medium=member_desktop&rcm=ACoAACR7SEIBCSybBNh_k4aCmAJYjBVxVfGJXkw"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-outline-light gap-2"
-                >
-                  <Play size={16} />
-                  Watch Interview
                 </a>
               </div>
            </motion.div>
