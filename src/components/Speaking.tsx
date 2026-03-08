@@ -1,18 +1,32 @@
  import { motion } from "framer-motion";
  import { useInView } from "framer-motion";
  import { useRef } from "react";
- import { Mic, Users, Calendar, ArrowRight, Play } from "lucide-react";
- import speakingImage from "@/assets/speaking.png";
- import conferenceImage from "@/assets/conference.jpg";
- 
- const speakingTopics = [
-   "The Future of Agentic Intelligence",
-   "AI Governance & Ethical System Design",
-   "Technological Sovereignty for Emerging Markets",
-   "Blockchain Applications in Healthcare",
-   "Digital Transformation Strategies",
-   "Human-AI Collaboration Frameworks",
- ];
+import { Mic, Users, Calendar, ArrowRight, Play, Tv } from "lucide-react";
+import speakingImage from "@/assets/speaking.png";
+import conferenceImage from "@/assets/conference.jpg";
+
+const speakingTopics = [
+  "The Future of Agentic Intelligence",
+  "AI Governance & Ethical System Design",
+  "Technological Sovereignty for Emerging Markets",
+  "Blockchain Applications in Healthcare",
+  "AI-Enhanced Agricultural Food Production",
+  "Digital Transformation Strategies",
+  "Human-AI Collaboration Frameworks",
+];
+
+const mediaAppearances = [
+  {
+    outlet: "Channels TV",
+    topic: "AI & Data-Driven Innovation",
+    link: "https://www.linkedin.com/posts/miracleagholor-tech_artificial-intelligence-and-the-future-of-activity-7425837007861485568-RCbn?utm_source=share&utm_medium=member_desktop&rcm=ACoAACR7SEIBCSybBNh_k4aCmAJYjBVxVfGJXkw",
+  },
+  {
+    outlet: "Channels TV",
+    topic: "How AI Could Enhance Agricultural Food Production",
+    link: "#",
+  },
+];
  
  export const Speaking = () => {
    const ref = useRef(null);
