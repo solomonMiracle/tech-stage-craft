@@ -127,7 +127,7 @@ export const Consulting = () => {
                 Request a Consultation
               </a>
               <a
-                href="mailto:hello@miracleagholor.com"
+                href="mailto:miracle.agholor@viziontechnology.com"
                 className="btn-outline-light"
               >
                 Email Directly

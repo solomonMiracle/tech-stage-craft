@@ -1,53 +1,74 @@
-  import { ArrowUp, Linkedin } from "lucide-react";
-  import monogram from "@/assets/ma-monogram.png";
- 
- export const Footer = () => {
-   const scrollToTop = () => {
-     window.scrollTo({ top: 0, behavior: "smooth" });
-   };
- 
-   return (
-    <footer className="bg-charcoal border-t border-border py-12">
-       <div className="section-container">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6 text-foreground">
-           <div>
-             <a href="#" className="flex items-center gap-3 font-display text-2xl font-bold">
-               <img src={monogram} alt="MA monogram" className="w-9 h-9 object-contain" loading="lazy" />
-               Miracle<span className="text-accent">.</span>
-             </a>
-            <p className="text-sm text-muted-foreground mt-2">
-               Founder & CEO, VizionMinds Technology Group | AI Engineering Consultant | Author | Speaker
-             </p>
-           </div>
-           
-            <div className="flex items-center gap-8">
-              <nav className="hidden sm:flex items-center gap-6">
-               <a href="#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors">About</a>
-               <a href="#expertise" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Expertise</a>
-                <a href="#consulting" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Consulting</a>
-               <a href="#publications" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Publications</a>
-               <a href="#contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Contact</a>
-               <a href="https://www.linkedin.com/in/miracleagholor-tech/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
-                 <Linkedin size={18} />
-               </a>
-              </nav>
-             
-             <button
-               onClick={scrollToTop}
-              className="w-10 h-10 flex items-center justify-center rounded-full border border-border hover:border-accent hover:bg-accent text-muted-foreground hover:text-accent-foreground transition-all duration-300"
-               aria-label="Back to top"
-             >
-               <ArrowUp size={18} />
-             </button>
-           </div>
-         </div>
-         
-        <div className="border-t border-border mt-8 pt-8 text-center">
-          <p className="text-sm text-muted-foreground">
-             © {new Date().getFullYear()} Miracle Agholor. All rights reserved.
-           </p>
-         </div>
-       </div>
-     </footer>
-   );
- };
+import { ArrowUp, ArrowUpRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
+
+const exploreLinks = [
+  { href: "#about", label: "About Miracle" },
+  { href: "#journey", label: "My Story" },
+  { href: "#company", label: "Our Team" },
+  { href: "#moments", label: "Photo Gallery" },
+];
+
+const workLinks = [
+  { href: "#consulting", label: "AI Consulting" },
+  { href: "#speaking", label: "Speaking & Media" },
+  { href: "#publications", label: "Books & Research" },
+  { href: "#expertise", label: "Areas of Focus" },
+];
+
+export const Footer = () => (
+  <footer className="bg-charcoal text-foreground py-16 sm:py-20 lg:pt-24 lg:pb-10">
+    <div className="section-container">
+      <div className="grid gap-y-12 gap-x-10 lg:grid-cols-2 lg:gap-x-20">
+        <div className="min-w-0">
+          <p className="text-sm font-medium text-accent mb-5">Consulting · Speaking · Collaboration</p>
+          <h2 className="text-3xl sm:text-4xl font-semibold tracking-normal mb-6">Start a conversation.</h2>
+          <a
+            href="mailto:miracle.agholor@viziontechnology.com"
+            className="group inline-flex max-w-full items-start gap-3 text-lg sm:text-2xl font-medium hover:text-accent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          >
+            <span className="min-w-0 break-words">miracle.agholor@<wbr />viziontechnology.com</span>
+            <ArrowUpRight className="mt-1 h-5 w-5 shrink-0 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5 transition-transform" aria-hidden="true" />
+          </a>
+          <p className="mt-7 text-muted-foreground leading-relaxed">Founder &amp; CEO, VizionMinds Technology Group<br />AI Engineering Consultant · Author · Speaker</p>
+          <p className="mt-4 text-sm text-muted-foreground">United Kingdom</p>
+        </div>
+
+        <div className="grid grid-cols-2 gap-8">
+          <nav aria-label="Footer explore">
+            <h3 className="text-sm font-semibold text-muted-foreground mb-5">Explore</h3>
+            <ul className="space-y-4">
+              {exploreLinks.map((link) => (
+                <li key={link.href}><a href={link.href} className="text-base hover:text-accent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">{link.label}</a></li>
+              ))}
+            </ul>
+          </nav>
+          <nav aria-label="Footer professional work">
+            <h3 className="text-sm font-semibold text-muted-foreground mb-5">Professional Work</h3>
+            <ul className="space-y-4">
+              {workLinks.map((link) => (
+                <li key={link.href}><a href={link.href} className="text-base hover:text-accent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">{link.label}</a></li>
+              ))}
+              <li>
+                <a href="https://www.linkedin.com/in/miracleagholor-tech/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-base hover:text-accent transition-colors">LinkedIn <ArrowUpRight size={15} aria-hidden="true" /></a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <div className="mt-16 lg:mt-24 flex flex-col gap-7 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <a href="#" className="text-xl sm:text-2xl font-bold hover:text-accent transition-colors">Miracle Agholor</a>
+          <p className="mt-3 text-xs sm:text-sm text-muted-foreground leading-relaxed">© {new Date().getFullYear()} Miracle Agholor. All rights reserved.</p>
+        </div>
+        <Button
+          variant="ghost"
+          className="self-start sm:self-auto text-muted-foreground hover:bg-muted hover:text-foreground gap-3"
+          onClick={() => window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" })}
+        >
+          Back to top <ArrowUp aria-hidden="true" />
+        </Button>
+      </div>
+    </div>
+  </footer>
+);
