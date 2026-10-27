@@ -32,11 +32,11 @@
        initial={{ y: -100 }}
        animate={{ y: 0 }}
        transition={{ duration: 0.6 }}
-       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-         isScrolled
-          ? "bg-background/95 backdrop-blur-md border-b border-border"
-           : "bg-transparent"
-       }`}
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+          isScrolled
+           ? "bg-background/95 backdrop-blur-md border-b border-border"
+            : "bg-gradient-to-l from-background via-background/85 to-transparent"
+        }`}
      >
        <div className="section-container">
          {/* Top contact line, Dorsey-style */}
@@ -63,7 +63,7 @@
            </a>
  
            {/* Desktop Navigation */}
-           <ul className="hidden md:flex items-center gap-8">
+           <ul className="hidden md:flex items-center gap-5 xl:gap-6 whitespace-nowrap">
              {navLinks.map((link) => (
                <li key={link.href}>
                  <a
