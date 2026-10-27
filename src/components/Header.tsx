@@ -1,9 +1,12 @@
  import { useState, useEffect } from "react";
  import { motion } from "framer-motion";
  import { Menu, X } from "lucide-react";
+ import monogram from "@/assets/ma-monogram.png";
  
  const navLinks = [
    { href: "#about", label: "About" },
+   { href: "#journey", label: "Journey" },
+   { href: "#company", label: "VizionMinds" },
    { href: "#expertise", label: "Expertise" },
    { href: "#speaking", label: "Speaking" },
    { href: "#publications", label: "Publications" },
@@ -35,8 +38,11 @@
      >
        <div className="section-container">
          <nav className="flex items-center justify-between h-20">
-           <a href="#" className="font-display text-2xl font-bold text-foreground">
-            Miracle<span className="text-accent">.</span>
+           <a href="#" className="flex items-center gap-3">
+             <img src={monogram} alt="MA monogram" className="w-10 h-10 object-contain" />
+             <span className="font-display text-2xl font-bold text-foreground">
+               Miracle<span className="text-accent">.</span>
+             </span>
            </a>
  
            {/* Desktop Navigation */}

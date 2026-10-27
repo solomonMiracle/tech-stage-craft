@@ -57,14 +57,14 @@ import heroPortrait from "@/assets/hero-portrait.png";
             <div className="flex items-center gap-4 mb-8">
               <div className="w-1 h-16 bg-gradient-to-b from-accent to-accent/30 rounded-full" />
               <div>
-                <p className="text-lg sm:text-xl text-foreground font-light tracking-wide">
-                  AI Researcher
+                 <p className="text-lg sm:text-xl text-foreground font-light tracking-wide">
+                  Technologist. Author. Speaker.
                 </p>
                 <p className="text-lg sm:text-xl text-foreground font-light tracking-wide">
-                  Author & Entrepreneur
+                  Founder & CEO, VizionMinds Technology Group
                 </p>
-                <p className="text-lg sm:text-xl text-foreground font-light tracking-wide">
-                  Thought Leader
+                <p className="text-lg sm:text-xl text-muted-foreground font-light tracking-wide">
+                  Deep Technology · AI · Agentic Systems
                 </p>
               </div>
             </div>
