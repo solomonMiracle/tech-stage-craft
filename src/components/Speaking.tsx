@@ -2,7 +2,6 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { ArrowUpRight } from "lucide-react";
 import speakingImage from "@/assets/IMG-20261026-WA0023.jpg";
-import conferenceImage from "@/assets/file_000000005b98820abf4c5ddf2b73478b.png";
 
 const speakingTopics = [
   "The Future of Agentic Intelligence",
@@ -109,11 +108,6 @@ export const Speaking = () => {
             <img
               src={speakingImage}
               alt="Miracle Agholor on the panel at Innovate UK BridgeAI"
-              className="w-full aspect-video object-cover rounded-2xl shadow-xl"
-            />
-            <img
-              src={conferenceImage}
-              alt="Miracle Agholor presenting at European Microwave Week 2026"
               className="w-full aspect-video object-cover rounded-2xl shadow-xl"
             />
           </motion.div>
