@@ -45,7 +45,7 @@ export const Hero = () => {
           </blockquote>
 
           <p className="mb-10 text-base leading-relaxed text-muted-foreground sm:text-lg">
-            AI researcher, published author and keynote speaker. Read about his
+            AI engineer, consulting expert, published author and keynote speaker. Read about his
             journey below.
           </p>
 

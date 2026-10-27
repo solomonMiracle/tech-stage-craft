@@ -8,6 +8,7 @@
    { href: "#journey", label: "Journey" },
    { href: "#company", label: "VizionMinds" },
    { href: "#expertise", label: "Expertise" },
+  { href: "#consulting", label: "Consulting" },
    { href: "#speaking", label: "Speaking" },
    { href: "#moments", label: "Moments" },
    { href: "#publications", label: "Publications" },
