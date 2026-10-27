@@ -87,7 +87,7 @@ export const Gallery = () => {
           <div className="divider-red mx-auto mb-6" />
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Keynotes and panels, dinners with CEOs and professors, conferences and
-            collaborations — real moments from the journey.
+            collaborations, real moments from the journey.
           </p>
         </motion.div>
 

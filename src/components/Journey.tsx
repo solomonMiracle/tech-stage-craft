@@ -5,7 +5,7 @@ const milestones = [
   {
     title: "The Journey Begins",
     description:
-      "Started with a First Class Honours degree in Applied Computing from the University of East London — and a conviction that technology should serve people, institutions, and entire economies.",
+      "Started with a First Class Honours degree in Applied Computing from the University of East London, and a conviction that technology should serve people, institutions, and entire economies.",
   },
   {
     title: "Stages & Keynotes",
@@ -15,17 +15,17 @@ const milestones = [
   {
     title: "Podcasts & Media",
     description:
-      "Hosted and featured on numerous podcasts and broadcast media — including Channels TV — breaking down complex technology for millions of listeners and viewers.",
+      "Hosted and featured on numerous podcasts and broadcast media, including Channels TV, breaking down complex technology for millions of listeners and viewers.",
   },
   {
     title: "University Collaborations",
     description:
-      "Collaborating with universities across the UK, the USA, and internationally — bridging academic research and real-world application of deep technology.",
+      "Collaborating with universities across the UK, the USA, and internationally, bridging academic research and real-world application of deep technology.",
   },
   {
     title: "Africa Under 40 CEOs Award",
     description:
-      "Recognised in 2025 among Africa's most impactful young chief executives — a milestone honouring innovation, leadership, and building businesses that prosper.",
+      "Recognised in 2025 among Africa's most impactful young chief executives, a milestone honouring innovation, leadership, and building businesses that prosper.",
   },
   {
     title: "The Voice Continues",
@@ -53,12 +53,12 @@ export const Journey = () => {
           </h2>
           <p className="text-lg text-muted-foreground leading-relaxed">
             From lecture halls to keynote stages, from research labs to
-            boardrooms — a journey defined by curiosity, courage, and the belief
+            boardrooms, a journey defined by curiosity, courage, and the belief
             that technology can rewrite what's possible.
           </p>
         </motion.div>
 
-        {/* Timeline — clean editorial rows, no icon boxes */}
+        {/* Timeline, clean editorial rows, no icon boxes */}
         <div className="border-t border-border max-w-4xl">
           {milestones.map((item, index) => (
             <motion.div

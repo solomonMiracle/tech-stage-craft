@@ -5,7 +5,7 @@ import aboutPortrait from "@/assets/IMG_20251228_162551_946.jpg";
 const facts = [
   { label: "Role", value: "Founder & CEO, VizionMinds Technology Group" },
   { label: "Focus", value: "Artificial intelligence, agentic systems, data sovereignty" },
-  { label: "Education", value: "First Class Honours, Applied Computing — University of East London" },
+  { label: "Education", value: "First Class Honours, Applied Computing, University of East London" },
   { label: "Membership", value: "British Computer Society (BCS)" },
   { label: "Recognition", value: "Africa Under 40 CEOs Award 2025" },
   { label: "Collaborations", value: "Universities across the UK, USA, and internationally" },
@@ -19,7 +19,7 @@ export const About = () => {
     <section id="about" className="py-24 lg:py-32 bg-secondary" ref={ref}>
       <div className="section-container">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          {/* Content — same editorial style as the hero */}
+          {/* Content, same editorial style as the hero */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
@@ -50,10 +50,10 @@ export const About = () => {
               As <strong className="text-foreground font-semibold">Founder &amp; CEO of
               VizionMinds Technology Group</strong>, I lead a deep technology
               company building autonomous intelligence for resilient sensing and
-              connectivity — with engineering teams in the UK and Nigeria.
+              connectivity, with engineering teams in the UK and Nigeria.
             </p>
 
-            {/* Fact sheet — clean dividers, no icon boxes */}
+            {/* Fact sheet, clean dividers, no icon boxes */}
             <dl className="max-w-xl divide-y divide-border border-t border-b border-border">
               {facts.map((fact) => (
                 <div key={fact.label} className="grid sm:grid-cols-3 gap-1 sm:gap-4 py-3.5">

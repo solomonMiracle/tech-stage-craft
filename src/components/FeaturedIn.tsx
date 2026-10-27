@@ -25,7 +25,7 @@ export const FeaturedIn = () => {
 
   return (
     <section className="border-y border-border bg-card" ref={ref}>
-      {/* As Seen In — scrolling carousel, Priestley-style */}
+      {/* As Seen In, scrolling carousel, Priestley-style */}
       <div className="py-10">
         <p className="text-center text-xs font-bold uppercase tracking-[0.3em] text-foreground mb-8">
           <span className="text-accent">●</span>&nbsp;&nbsp;As Seen In

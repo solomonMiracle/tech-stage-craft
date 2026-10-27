@@ -60,7 +60,7 @@ export const Publications = () => {
           </p>
         </motion.div>
 
-        {/* Books & Papers — editorial rows */}
+        {/* Books & Papers, editorial rows */}
         <h3 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-4">
           Books &amp; Research
         </h3>
@@ -93,7 +93,7 @@ export const Publications = () => {
           ))}
         </div>
 
-        {/* Featured Articles — editorial rows */}
+        {/* Featured Articles, editorial rows */}
         <h3 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-4">
           Featured Articles
         </h3>
