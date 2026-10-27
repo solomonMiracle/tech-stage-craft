@@ -1,32 +1,41 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import panel1 from "@/assets/IMG-20261026-WA0023.jpg";
-import conferenceHall from "@/assets/IMG_20261026_132528_507.jpg";
-import microwaveWeek from "@/assets/IMG_20261009_080849_284.jpg";
-import ceoDinner from "@/assets/IMG_20261007_165250_412.jpg";
-import lateNight from "@/assets/IMG_20260919_180813_717.jpg";
-import committee from "@/assets/IMG-20260818-WA0011.jpg";
-import lectern from "@/assets/IMG-20260803-WA0019.jpg";
-import presenting from "@/assets/61497.png";
-import dellExpo from "@/assets/IMG_20251112_165255_280.jpg";
-import formalSeated from "@/assets/IMG_20251228_162551_946.jpg";
-import pinstripePortrait from "@/assets/IMG_20260114_233349_287_1.png";
 import streetPortrait from "@/assets/IMG-20260816-WA0018.jpg";
 import euMWTalk from "@/assets/file_000000005b98820abf4c5ddf2b73478b.png";
+import panel1 from "@/assets/IMG-20261026-WA0023.jpg";
+import lectern from "@/assets/IMG-20260803-WA0019.jpg";
+import presenting from "@/assets/61497.png";
+import micSession1 from "@/assets/IMG-20260818-WA0010.jpg";
+import micSession2 from "@/assets/IMG-20260818-WA0011-2.jpg";
+import ceoDinner from "@/assets/IMG_20261007_165250_412.jpg";
 import peersHallway from "@/assets/IMG-20260713-WA0063.jpg";
+import microwaveWeek from "@/assets/IMG_20261009_080849_284.jpg";
+import manchesterMet from "@/assets/IMG-20260803-WA0025.jpg";
 import assetGroupWide from "@/assets/IMG-20260730-WA0066.jpg";
 import assetGroupFive from "@/assets/IMG-20260730-WA0088.jpg";
 import assetGroupFour from "@/assets/IMG-20260730-WA0095.jpg";
-import manchesterMet from "@/assets/IMG-20260803-WA0025.jpg";
-import micSession1 from "@/assets/IMG-20260818-WA0010.jpg";
-import micSession2 from "@/assets/IMG-20260818-WA0011-2.jpg";
+import keynote from "@/assets/IMG-20260818-WA0011.jpg";
+import bridgeAI from "@/assets/IMG_20261026_132528_507.jpg";
+import dellExpo from "@/assets/IMG_20251112_165255_280.jpg";
 
 const moments = [
+  {
+    src: streetPortrait,
+    alt: "Outdoor portrait in a gray suit",
+    title: "The Public Figure",
+    caption: "Carrying the mission beyond the stage — into the streets, the boardrooms, and the communities.",
+  },
   {
     src: euMWTalk,
     alt: "Presenting AI research at EuMW 2026",
     title: "On Stage — EuMW 2026",
     caption: "Presenting AI-engine research for green hybrid RF-FSO subsystems to a full house at European Microwave Week.",
+  },
+  {
+    src: keynote,
+    alt: "Delivering a keynote address",
+    title: "Delivering a Keynote",
+    caption: "Keynoting on the technologies and policies that will shape institutions in the decade ahead.",
   },
   {
     src: panel1,
@@ -101,46 +110,16 @@ const moments = [
     caption: "Forging partnerships between research institutions and the businesses that need their breakthroughs.",
   },
   {
-    src: committee,
-    alt: "Speaking in a committee session",
-    title: "Before the Committee",
-    caption: "Speaking on the technologies and policies that will shape institutions in the decade ahead.",
-  },
-  {
-    src: conferenceHall,
-    alt: "Audience at a BridgeAI conference",
-    title: "Where Ideas Meet Audiences",
-    caption: "At BridgeAI: Accelerating AI Deployment — engaging with the people turning research into reality.",
+    src: bridgeAI,
+    alt: "Attending the BridgeAI programme",
+    title: "At the BridgeAI Programme",
+    caption: "Present at BridgeAI: Accelerating AI Deployment — in the room where research becomes reality.",
   },
   {
     src: dellExpo,
     alt: "At a technology expo with a Dell Technologies representative",
     title: "At the Technology Expo",
     caption: "With industry partners at a leading technology expo — where enterprise innovation meets deep tech.",
-  },
-  {
-    src: formalSeated,
-    alt: "Seated in a gray suit at a formal event",
-    title: "In the Room Where It Happens",
-    caption: "At a formal gathering of leaders and decision-makers — representing the future of African and global technology.",
-  },
-  {
-    src: streetPortrait,
-    alt: "Outdoor portrait in a gray suit",
-    title: "The Public Figure",
-    caption: "Carrying the mission beyond the stage — into the streets, the boardrooms, and the communities.",
-  },
-  {
-    src: pinstripePortrait,
-    alt: "Formal portrait in a navy pinstripe suit",
-    title: "The Portrait",
-    caption: "Founder, author, and speaker — a portrait of the resolve behind the work.",
-  },
-  {
-    src: lateNight,
-    alt: "Working late into the night",
-    title: "The Nights Nobody Sees",
-    caption: "Behind every keynote and every award — countless late nights building, writing, and pushing for impact.",
   },
 ];
 
@@ -159,12 +138,12 @@ export const Gallery = () => {
         >
           <span className="text-sm font-medium text-accent uppercase tracking-widest">In the Field</span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mt-4 mb-6">
-            Moments That Tell the Story
+            Photo Gallery
           </h2>
           <div className="divider-red mx-auto mb-6" />
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Panels and podcasts, dinners with CEOs and professors, committee rooms and
-            conference halls — and the quiet late nights that make all of it possible.
+            Keynotes and panels, dinners with CEOs and professors, conferences and
+            collaborations — real moments from the journey.
           </p>
         </motion.div>
 
