@@ -1,5 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
+import { EditorialCarousel } from "@/components/EditorialCarousel";
 import euMWTalk from "@/assets/file_000000005b98820abf4c5ddf2b73478b.png";
 import panel1 from "@/assets/IMG-20261026-WA0023.jpg";
 import presenting from "@/assets/61497.png";
@@ -91,15 +92,12 @@ export const Gallery = () => {
           </p>
         </motion.div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {moments.map((moment, index) => (
-            <motion.figure
-              key={moment.title}
-              initial={{ opacity: 0, y: 30 }}
-              animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.5, delay: 0.05 + (index % 4) * 0.08 }}
-              className="group card-elevated overflow-hidden"
-            >
+        <EditorialCarousel
+          label="Photo gallery"
+          itemClassName="basis-full md:basis-1/2 lg:basis-1/3"
+          items={moments.map((moment) => ({
+            key: moment.title,
+            content: <figure className="group">
               <div className="overflow-hidden">
                 <img
                   src={moment.src}
@@ -108,17 +106,17 @@ export const Gallery = () => {
                   className="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-500"
                 />
               </div>
-              <figcaption className="p-5">
-                <h3 className="text-base font-semibold text-foreground mb-1.5">
+              <figcaption className="pt-5">
+                <h3 className="text-lg font-semibold text-foreground mb-3">
                   {moment.title}
                 </h3>
-                <p className="text-xs text-muted-foreground leading-relaxed">
+                <p className="text-sm text-muted-foreground leading-relaxed">
                   {moment.caption}
                 </p>
               </figcaption>
-            </motion.figure>
-          ))}
-        </div>
+            </figure>,
+          }))}
+        />
       </div>
     </section>
   );

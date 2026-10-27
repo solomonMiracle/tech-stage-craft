@@ -1,6 +1,7 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { ArrowUpRight } from "lucide-react";
+import { EditorialCarousel } from "@/components/EditorialCarousel";
 
 const publications = [
   {
@@ -97,28 +98,27 @@ export const Publications = () => {
         <h3 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-4">
           Featured Articles
         </h3>
-        <div className="border-t border-border">
-          {articles.map((article, index) => (
-            <motion.a
-              key={article.title}
+        <EditorialCarousel
+          label="Featured articles"
+          itemClassName="basis-full md:basis-1/2 lg:basis-1/3"
+          items={articles.map((article) => ({
+            key: article.title,
+            content: <a
               href={article.link}
               target="_blank"
               rel="noopener noreferrer"
-              initial={{ opacity: 0, y: 16 }}
-              animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.4, delay: 0.25 + index * 0.08 }}
-              className="group grid sm:grid-cols-12 gap-2 sm:gap-6 py-6 border-b border-border px-2 sm:px-4 hover:bg-card transition-colors duration-300"
+              className="group block py-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
-              <span className="sm:col-span-2 text-sm font-medium text-accent pt-1">
+              <span className="block text-sm font-medium text-accent mb-5">
                 {article.outlet}
               </span>
-              <h4 className="sm:col-span-9 text-lg font-bold text-foreground group-hover:text-accent transition-colors">
+              <h4 className="text-xl font-bold text-foreground group-hover:text-accent transition-colors leading-relaxed">
                 {article.title}
               </h4>
-              <ArrowUpRight size={20} className="hidden sm:block sm:col-span-1 justify-self-end text-muted-foreground group-hover:text-accent transition-colors mt-1" />
-            </motion.a>
-          ))}
-        </div>
+              <ArrowUpRight size={20} className="text-muted-foreground group-hover:text-accent transition-colors mt-5" />
+            </a>,
+          }))}
+        />
       </div>
     </section>
   );
