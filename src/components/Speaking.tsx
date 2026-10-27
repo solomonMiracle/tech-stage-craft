@@ -2,8 +2,8 @@
  import { useInView } from "framer-motion";
  import { useRef } from "react";
 import { Mic, Users, Calendar, ArrowRight, Play, Tv } from "lucide-react";
-import speakingImage from "@/assets/speaking.png";
-import conferenceImage from "@/assets/conference.jpg";
+import speakingImage from "@/assets/IMG-20260803-WA0019.jpg.asset.json";
+import conferenceImage from "@/assets/IMG-20261026-WA0023.jpg.asset.json";
 
 const speakingTopics = [
   "The Future of Agentic Intelligence",
@@ -127,14 +127,14 @@ const mediaAppearances = [
              <div className="grid gap-4">
               <div className="relative rounded-xl overflow-hidden shadow-2xl border border-border">
                  <img
-                   src={speakingImage}
+                   src={speakingImage.url}
                    alt="Miracle Agholor speaking at a conference"
                    className="w-full aspect-video object-cover"
                  />
                 </div>
                <div className="relative rounded-sm overflow-hidden border border-border">
                   <img
-                    src={conferenceImage}
+                    src={conferenceImage.url}
                     alt="Miracle Agholor at a tech conference"
                     className="w-full aspect-video object-cover"
                   />
