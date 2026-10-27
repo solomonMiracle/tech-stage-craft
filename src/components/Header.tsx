@@ -63,7 +63,7 @@
            </a>
  
            {/* Desktop Navigation */}
-           <ul className="hidden md:flex items-center gap-8">
+           <ul className="hidden md:flex items-center gap-5 xl:gap-6 whitespace-nowrap">
              {navLinks.map((link) => (
                <li key={link.href}>
                  <a
