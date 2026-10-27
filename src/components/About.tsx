@@ -7,6 +7,7 @@ const facts = [
   { label: "Education", value: "First Class Honours, Applied Computing, University of East London" },
   { label: "Membership", value: "British Computer Society (BCS)" },
   { label: "Recognition", value: "Africa Under 40 CEOs Award 2025" },
+  { label: "Standards", value: "Member, IEEE P3718 Multidisciplinary Expert Team on Hardware Security Ratings, Assessment and Assurance Framework" },
   { label: "Collaborations", value: "Universities across the UK, USA, and internationally" },
 ];
 

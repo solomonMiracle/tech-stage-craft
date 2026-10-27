@@ -28,6 +28,11 @@ const milestones = [
       "Recognised in 2025 among Africa's most impactful young chief executives, a milestone honouring innovation, leadership, and building businesses that prosper.",
   },
   {
+    title: "IEEE Standards Work",
+    description:
+      "I serve on the IEEE P3718 Multidisciplinary Expert Team on Hardware Security Ratings, Assessment and Assurance Framework, part of the special working group defining how hardware security is measured, assessed, and trusted worldwide.",
+  },
+  {
     title: "The Voice Continues",
     description:
       "Today, I write books that disrupt the technology ecosystem, lead a deep technology company, and speak wherever the future of intelligence is being decided.",
