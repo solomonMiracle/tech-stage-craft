@@ -2,59 +2,59 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap');
 
 @layer base {
   :root {
-    /* Presidential Editorial — white, ink, restrained navy */
-    --background: 0 0% 100%;
-    --foreground: 222 30% 12%;
+    /* Priestley Editorial — soft grey, ink, crimson accent */
+    --background: 225 25% 97%;
+    --foreground: 225 20% 10%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222 30% 12%;
+    --card-foreground: 225 20% 10%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222 30% 12%;
+    --popover-foreground: 225 20% 10%;
 
-    --primary: 216 55% 24%;
+    --primary: 350 75% 44%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 220 20% 96%;
-    --secondary-foreground: 222 30% 12%;
+    --secondary: 225 20% 93%;
+    --secondary-foreground: 225 20% 10%;
 
-    --muted: 220 15% 95%;
-    --muted-foreground: 220 10% 42%;
+    --muted: 225 15% 92%;
+    --muted-foreground: 225 8% 40%;
 
-    /* Accent: deep statesman navy */
-    --accent: 216 55% 24%;
+    /* Accent: crimson */
+    --accent: 350 75% 44%;
     --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 60% 45%;
+    --destructive: 0 70% 45%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 220 15% 88%;
-    --input: 220 15% 88%;
-    --ring: 216 55% 24%;
+    --border: 225 15% 86%;
+    --input: 225 15% 86%;
+    --ring: 350 75% 44%;
 
-    --radius: 0.25rem;
+    --radius: 0.75rem;
 
     /* Custom tokens (kept for existing class names) */
-    --signature-red: 216 55% 24%;
-    --signature-red-light: 216 45% 38%;
-    --deep-black: 222 30% 10%;
-    --charcoal: 222 20% 20%;
-    --silver: 220 10% 42%;
-    --navy: 216 55% 24%;
-    --gold: 43 55% 45%;
+    --signature-red: 350 75% 44%;
+    --signature-red-light: 350 70% 55%;
+    --deep-black: 225 20% 8%;
+    --charcoal: 225 15% 14%;
+    --silver: 225 8% 40%;
+    --navy: 225 20% 10%;
+    --gold: 350 75% 44%;
 
     --sidebar-background: 0 0% 100%;
-    --sidebar-foreground: 222 30% 12%;
-    --sidebar-primary: 216 55% 24%;
+    --sidebar-foreground: 225 20% 10%;
+    --sidebar-primary: 350 75% 44%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 220 20% 96%;
-    --sidebar-accent-foreground: 222 30% 12%;
-    --sidebar-border: 220 15% 88%;
-    --sidebar-ring: 216 55% 24%;
+    --sidebar-accent: 225 20% 93%;
+    --sidebar-accent-foreground: 225 20% 10%;
+    --sidebar-border: 225 15% 86%;
+    --sidebar-ring: 350 75% 44%;
   }
 }
 
@@ -69,11 +69,12 @@
 
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: 'Montserrat', system-ui, sans-serif;
+    font-family: 'Manrope', system-ui, sans-serif;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-family: 'Manrope', system-ui, sans-serif;
+    letter-spacing: -0.02em;
   }
 }
 
@@ -83,37 +84,41 @@
   }
 
   .text-gradient-red {
-    color: hsl(216 45% 38%);
+    color: hsl(var(--accent));
   }
 
   .text-gradient-gold {
-    color: hsl(216 45% 38%);
+    color: hsl(var(--accent));
   }
 
   .card-elevated {
-    @apply bg-card rounded-sm border border-border;
+    @apply bg-card rounded-xl border border-border;
     transition: border-color 0.3s ease, box-shadow 0.3s ease;
   }
 
   .card-elevated:hover {
     border-color: hsl(var(--accent) / 0.4);
-    box-shadow: 0 8px 30px -12px hsl(222 30% 12% / 0.12);
+    box-shadow: 0 12px 40px -16px hsl(225 20% 10% / 0.15);
   }
 
+  /* Priestley-style pill buttons */
   .btn-primary {
-    @apply inline-flex items-center justify-center rounded-sm px-6 py-3 text-sm font-medium tracking-wide transition-colors duration-300;
+    @apply inline-flex items-center justify-center rounded-full px-7 py-3.5 text-sm font-semibold tracking-wide transition-all duration-300;
     background: hsl(var(--accent));
     color: hsl(var(--accent-foreground));
+    box-shadow: 0 10px 25px -8px hsl(var(--accent) / 0.5);
   }
 
   .btn-primary:hover {
-    background: hsl(216 55% 18%);
+    background: hsl(350 75% 38%);
+    transform: translateY(-1px);
   }
 
   .btn-outline-light {
-    @apply inline-flex items-center justify-center rounded-sm px-6 py-3 text-sm font-medium tracking-wide transition-colors duration-300 border;
-    border-color: hsl(var(--foreground) / 0.3);
+    @apply inline-flex items-center justify-center rounded-full px-7 py-3.5 text-sm font-semibold tracking-wide transition-all duration-300 border;
+    border-color: hsl(var(--foreground) / 0.35);
     color: hsl(var(--foreground));
+    background: transparent;
   }
 
   .btn-outline-light:hover {
@@ -123,7 +128,31 @@
   }
 
   .divider-red {
-    @apply w-16 h-px;
+    @apply w-16 h-1 rounded-full;
     background: hsl(var(--accent));
+  }
+
+  /* Marquee carousel for the "As Seen In" strip */
+  .marquee {
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent);
+    mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent);
+  }
+
+  .marquee-track {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    width: max-content;
+    animation: marquee 30s linear infinite;
+  }
+
+  .marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
   }
 }

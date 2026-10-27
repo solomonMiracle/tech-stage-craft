@@ -1,75 +1,77 @@
 import { motion } from "framer-motion";
-import { PlayCircle } from "lucide-react";
-import heroAction from "@/assets/file_000000005b98820abf4c5ddf2b73478b.png";
+import heroPortrait from "@/assets/IMG_20260114_233349_287_1.png";
 
 export const Hero = () => {
   return (
-    <section className="relative border-b border-border">
-      <div className="section-container relative z-10 pt-28 lg:pt-36 pb-16 lg:pb-24">
+    <section className="relative">
+      <div className="section-container relative z-10 pt-32 lg:pt-40 pb-16 lg:pb-24">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          {/* Content — Dorsey-style: headline, quote, demo button */}
+          {/* Content — Priestley-style: bold headline, bold lead-ins, pill CTAs */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
             className="order-2 lg:order-1 lg:col-span-6"
           >
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground leading-[1.05] mb-8 tracking-tight">
-              Inside the Mind of Miracle Agholor
+            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-foreground leading-[1.02] mb-8 tracking-tight">
+              Build the future.
+              <br />
+              Lead with <span className="text-accent">intelligence.</span>
             </h1>
 
-            <blockquote className="border-l-2 border-accent pl-6 mb-8">
-              <p className="text-lg sm:text-xl text-foreground/90 font-light leading-relaxed italic">
-                "Technology should serve people, institutions, and entire
-                economies — that conviction drives everything I build, write,
-                and say."
-              </p>
-              <footer className="mt-3 text-sm text-muted-foreground not-italic">
-                — Miracle Agholor, Founder &amp; CEO, VizionMinds Technology Group
-              </footer>
-            </blockquote>
-
-            <p className="text-base text-muted-foreground leading-relaxed mb-10 max-w-xl">
-              AI researcher, published author, and keynote speaker working at the
-              intersection of artificial intelligence, agentic systems, and data
-              sovereignty — with collaborations across the UK, USA, and internationally.
+            <p className="text-lg text-muted-foreground leading-relaxed mb-5 max-w-xl">
+              If you're looking for a speaker, author, or deep technology leader
+              who turns complex ideas into real-world impact — you're in the
+              right place.
             </p>
 
-            <div className="flex flex-wrap gap-4">
+            <p className="text-lg text-muted-foreground leading-relaxed mb-5 max-w-xl">
+              <strong className="text-foreground font-semibold">Miracle Agholor</strong> is
+              an AI researcher, published author, and keynote speaker working at
+              the intersection of artificial intelligence, agentic systems, and
+              data sovereignty.
+            </p>
+
+            <p className="text-lg text-muted-foreground leading-relaxed mb-5 max-w-xl">
+              He is the <strong className="text-foreground font-semibold">Founder &amp; CEO of
+              VizionMinds Technology Group</strong> — a deep technology company
+              building autonomous intelligence for resilient sensing and
+              connectivity, with collaborations across the UK, USA, and
+              internationally.
+            </p>
+
+            <p className="text-lg text-muted-foreground leading-relaxed mb-10 max-w-xl">
+              He's been featured on Channels TV, BusinessDay, Daily Trust, and
+              AFL Magazine — and recognised with the Africa Under 40 CEOs Award.
+            </p>
+
+            <div className="flex flex-col sm:flex-row gap-4">
+              <a href="#contact" className="btn-primary">
+                Book Miracle to Speak
+              </a>
               <a
                 href="https://www.linkedin.com/posts/miracleagholor-tech_artificial-intelligence-and-the-future-of-activity-7425837007861485568-RCbn"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-outline-light gap-2"
+                className="btn-outline-light"
               >
                 Watch TV Interview
-                <PlayCircle size={18} strokeWidth={1.5} />
-              </a>
-              <a href="#contact" className="btn-primary">
-                Book for Speaking
               </a>
             </div>
           </motion.div>
 
-          {/* Action photo — on stage, Dorsey-style */}
+          {/* Portrait — large rounded card, Priestley-style */}
           <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
+            initial={{ opacity: 0, scale: 0.98 }}
+            animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.9, delay: 0.3 }}
             className="order-1 lg:order-2 lg:col-span-6"
           >
-            <div className="relative">
-              <img
-                src={heroAction}
-                alt="Miracle Agholor presenting AI research on stage at European Microwave Week 2026"
-                className="w-full h-auto object-cover rounded-sm border border-border"
-              />
-              <div className="absolute bottom-0 left-0 right-0 bg-background/80 backdrop-blur-sm px-5 py-3 border-t border-border">
-                <p className="text-xs text-muted-foreground tracking-wide">
-                  On stage at European Microwave Week 2026 — presenting AI-engine research for green hybrid RF-FSO subsystems
-                </p>
-              </div>
-            </div>
+            <img
+              src={heroPortrait}
+              alt="Miracle Agholor — Founder, Author & Keynote Speaker"
+              className="w-full h-auto object-cover rounded-2xl shadow-2xl"
+            />
           </motion.div>
         </div>
       </div>

@@ -15,6 +15,8 @@ const outlets = [
   "AFL Magazine",
   "European Microwave Week",
   "Innovate UK BridgeAI",
+  "Amazon",
+  "LinkedIn",
 ];
 
 export const FeaturedIn = () => {
@@ -22,9 +24,28 @@ export const FeaturedIn = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section className="border-b border-border" ref={ref}>
-      {/* Stats band — Dorsey-style, directly under the hero */}
-      <div className="bg-secondary/40 py-14 lg:py-16">
+    <section className="border-y border-border bg-card" ref={ref}>
+      {/* As Seen In — scrolling carousel, Priestley-style */}
+      <div className="py-10">
+        <p className="text-center text-xs font-bold uppercase tracking-[0.3em] text-foreground mb-8">
+          <span className="text-accent">●</span>&nbsp;&nbsp;As Seen In
+        </p>
+        <div className="marquee">
+          <div className="marquee-track">
+            {[...outlets, ...outlets].map((outlet, i) => (
+              <span
+                key={`${outlet}-${i}`}
+                className="text-xl sm:text-2xl font-bold text-muted-foreground/60 whitespace-nowrap hover:text-foreground transition-colors duration-300"
+              >
+                {outlet}
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* Stats band */}
+      <div className="border-t border-border py-14 lg:py-16">
         <div className="section-container">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-10">
             {stats.map((stat, index) => (
@@ -36,32 +57,13 @@ export const FeaturedIn = () => {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="text-center group"
               >
-                <div className="font-display text-5xl lg:text-6xl font-bold text-foreground mb-2 group-hover:text-accent transition-colors duration-300">
+                <div className="text-5xl lg:text-6xl font-extrabold text-foreground mb-2 group-hover:text-accent transition-colors duration-300">
                   {stat.value}
                 </div>
                 <div className="text-sm text-muted-foreground underline-offset-4 group-hover:underline">
                   {stat.label} →
                 </div>
               </motion.a>
-            ))}
-          </div>
-        </div>
-      </div>
-
-      {/* Featured-in strip */}
-      <div className="py-12">
-        <div className="section-container text-center">
-          <p className="text-xs uppercase tracking-[0.3em] text-muted-foreground mb-6">
-            Featured &amp; Appearing On
-          </p>
-          <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-4">
-            {outlets.map((outlet) => (
-              <span
-                key={outlet}
-                className="font-display text-lg sm:text-xl text-muted-foreground/70 hover:text-foreground transition-colors duration-300"
-              >
-                {outlet}
-              </span>
             ))}
           </div>
         </div>
