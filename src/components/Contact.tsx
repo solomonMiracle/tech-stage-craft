@@ -58,10 +58,10 @@
                    <div className="w-12 h-12 flex items-center justify-center rounded-lg bg-accent/10 text-accent flex-shrink-0">
                      <Mail size={20} />
                    </div>
-                   <div>
+                   <div className="min-w-0">
                      <p className="font-medium text-foreground">Email</p>
-                     <a href="mailto:hello@miracleagholor.com" className="text-muted-foreground hover:text-accent transition-colors">
-                       hello@miracleagholor.com
+                     <a href="mailto:miracle.agholor@viziontechnology.com" className="break-words text-muted-foreground hover:text-accent transition-colors">
+                       miracle.agholor@viziontechnology.com
                      </a>
                    </div>
                  </div>

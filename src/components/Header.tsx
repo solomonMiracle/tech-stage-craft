@@ -41,8 +41,8 @@
        <div className="section-container">
          {/* Top contact line, Dorsey-style */}
          <div className="hidden md:flex items-center justify-end gap-2 pt-3 text-xs text-muted-foreground">
-           <a href="mailto:hello@miracleagholor.com" className="hover:text-foreground transition-colors">
-             hello@miracleagholor.com
+           <a href="mailto:miracle.agholor@viziontechnology.com" className="hover:text-foreground transition-colors">
+             miracle.agholor@viziontechnology.com
            </a>
            <span>|</span>
            <a
