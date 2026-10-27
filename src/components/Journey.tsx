@@ -75,7 +75,7 @@ export const Journey = () => {
               transition={{ duration: 0.5, delay: 0.1 + index * 0.1 }}
               className="card-elevated p-8 group relative overflow-hidden"
             >
-              <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-accent to-accent/0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="absolute top-0 left-0 w-full h-px bg-accent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               <div className="w-14 h-14 flex items-center justify-center rounded-xl bg-accent/10 text-accent border border-accent/30 mb-6 group-hover:bg-accent group-hover:text-accent-foreground transition-all duration-300">
                 <item.icon size={26} />
               </div>
