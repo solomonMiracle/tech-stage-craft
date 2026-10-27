@@ -7,3 +7,4 @@
 - [x] Add understated interactive carousels to the photo gallery and featured articles.
 - [x] Verify controls, automatic movement, and desktop and mobile layouts.
 - [x] Apply and verify the dark theme while retaining Our Team.
+- [x] Remove the contact form and duplicate contact section, keeping the footer conversation block as the single contact point.

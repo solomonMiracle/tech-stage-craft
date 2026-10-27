@@ -9,7 +9,6 @@ import { Consulting } from "@/components/Consulting";
 import { Speaking } from "@/components/Speaking";
 import { Gallery } from "@/components/Gallery";
 import { Publications } from "@/components/Publications";
-import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
 
 const Index = () => {
@@ -27,7 +26,6 @@ const Index = () => {
         <Speaking />
         <Gallery />
         <Publications />
-        <Contact />
       </main>
       <Footer />
     </div>
