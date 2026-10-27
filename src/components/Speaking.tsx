@@ -34,7 +34,7 @@ export const Speaking = () => {
     <section id="speaking" className="py-24 lg:py-32 bg-secondary" ref={ref}>
       <div className="section-container">
         <div className="grid lg:grid-cols-2 lg:items-start gap-12 lg:gap-20">
-          {/* Content — same editorial style as the hero */}
+          {/* Content, same editorial style as the hero */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
@@ -50,7 +50,7 @@ export const Speaking = () => {
             <p className="text-lg text-muted-foreground leading-relaxed mb-10">
               I engage with conferences, academic forums, and media discussions,
               providing analysis on artificial intelligence, applied innovation,
-              and the societal implications of emerging technologies — with
+              and the societal implications of emerging technologies, with
               particular focus on Africa and underrepresented regions.
             </p>
 

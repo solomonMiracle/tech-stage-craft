@@ -6,7 +6,7 @@ export const Hero = () => {
     <section className="relative">
       <div className="section-container relative z-10 pt-32 lg:pt-40 pb-16 lg:pb-24">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          {/* Content — Priestley-style: bold headline, bold lead-ins, pill CTAs */}
+          {/* Content, Priestley-style: bold headline, bold lead-ins, pill CTAs */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
@@ -21,7 +21,7 @@ export const Hero = () => {
 
             <p className="text-lg text-muted-foreground leading-relaxed mb-5 max-w-xl">
               If you're looking for a speaker, author, or deep technology leader
-              who turns complex ideas into real-world impact — you're in the
+              who turns complex ideas into real-world impact, you're in the
               right place.
             </p>
 
@@ -34,7 +34,7 @@ export const Hero = () => {
 
             <p className="text-lg text-muted-foreground leading-relaxed mb-5 max-w-xl">
               He is the <strong className="text-foreground font-semibold">Founder &amp; CEO of
-              VizionMinds Technology Group</strong> — a deep technology company
+              VizionMinds Technology Group</strong>, a deep technology company
               building autonomous intelligence for resilient sensing and
               connectivity, with collaborations across the UK, USA, and
               internationally.
@@ -42,7 +42,7 @@ export const Hero = () => {
 
             <p className="text-lg text-muted-foreground leading-relaxed mb-10 max-w-xl">
               He's been featured on Channels TV, BusinessDay, Daily Trust, and
-              AFL Magazine — and recognised with the Africa Under 40 CEOs Award.
+              AFL Magazine, and recognised with the Africa Under 40 CEOs Award.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -60,7 +60,7 @@ export const Hero = () => {
             </div>
           </motion.div>
 
-          {/* Portrait — large rounded card, Priestley-style */}
+          {/* Portrait, large rounded card, Priestley-style */}
           <motion.div
             initial={{ opacity: 0, scale: 0.98 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -69,7 +69,7 @@ export const Hero = () => {
           >
             <img
               src={heroPortrait}
-              alt="Miracle Agholor — Founder, Author & Keynote Speaker"
+              alt="Miracle Agholor, Founder, Author & Keynote Speaker"
               className="w-full h-auto object-cover rounded-2xl shadow-2xl"
             />
           </motion.div>

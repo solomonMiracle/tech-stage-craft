@@ -71,7 +71,7 @@ export const Expertise = () => {
           </p>
         </motion.div>
 
-        {/* Clean editorial list — numbered rows, no icon boxes */}
+        {/* Clean editorial list, numbered rows, no icon boxes */}
         <div className="border-t border-border">
           {expertiseAreas.map((area, index) => (
             <motion.div

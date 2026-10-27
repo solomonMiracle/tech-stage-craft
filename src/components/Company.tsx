@@ -5,7 +5,7 @@ import { ArrowUpRight } from "lucide-react";
 const capabilities = [
   {
     title: "Multi-Agent AI",
-    description: "Autonomous agents that diagnose faults, explain causes, and coordinate recovery — with human oversight built in.",
+    description: "Autonomous agents that diagnose faults, explain causes, and coordinate recovery, with human oversight built in.",
   },
   {
     title: "RF, Radar & Sensing",
@@ -29,7 +29,7 @@ export const Company = () => {
     <section id="company" className="py-24 lg:py-32 bg-secondary" ref={ref}>
       <div className="section-container">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20">
-          {/* Content — same editorial style as the hero */}
+          {/* Content, same editorial style as the hero */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
@@ -44,7 +44,7 @@ export const Company = () => {
 
             <p className="text-lg text-muted-foreground leading-relaxed mb-5">
               I founded <strong className="text-foreground font-semibold">VizionMinds
-              Technology Group</strong> — a <strong className="text-foreground font-semibold">deep
+              Technology Group</strong>, a <strong className="text-foreground font-semibold">deep
               technology company</strong> building autonomous intelligence for
               resilient sensing and connectivity. Networks fail, sensors drift,
               and infrastructure ages. We develop multi-agent AI that finds the
@@ -54,7 +54,7 @@ export const Company = () => {
               With engineering teams in the <strong className="text-foreground font-semibold">United
               Kingdom</strong> and <strong className="text-foreground font-semibold">Nigeria</strong>,
               our platforms span analytical intelligence, space intelligence,
-              and digital twins — deep tech built for real-world impact across
+              and digital twins, deep tech built for real-world impact across
               energy, health, defense, agriculture, and beyond.
             </p>
 
@@ -73,7 +73,7 @@ export const Company = () => {
             </div>
           </motion.div>
 
-          {/* Capabilities — clean divided list, no icon boxes */}
+          {/* Capabilities, clean divided list, no icon boxes */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
