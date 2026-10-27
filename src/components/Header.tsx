@@ -38,7 +38,22 @@
        }`}
      >
        <div className="section-container">
-         <nav className="flex items-center justify-between h-20">
+         {/* Top contact line — Dorsey-style */}
+         <div className="hidden md:flex items-center justify-end gap-2 pt-3 text-xs text-muted-foreground">
+           <a href="mailto:hello@miracleagholor.com" className="hover:text-foreground transition-colors">
+             hello@miracleagholor.com
+           </a>
+           <span>|</span>
+           <a
+             href="https://www.linkedin.com/in/miracleagholor-tech/"
+             target="_blank"
+             rel="noopener noreferrer"
+             className="hover:text-foreground transition-colors"
+           >
+             LinkedIn
+           </a>
+         </div>
+         <nav className="flex items-center justify-between h-16">
            <a href="#" className="flex items-center gap-3">
              <img src={monogram} alt="MA monogram" className="w-10 h-10 object-contain" />
              <span className="font-display text-2xl font-bold text-foreground">
