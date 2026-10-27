@@ -73,9 +73,9 @@ export const EditorialCarousel = ({ label, items, itemClassName }: EditorialCaro
       }}
       className="min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
     >
-      <CarouselContent className="-ml-6">
+      <CarouselContent className="ml-0">
         {items.map((item, index) => (
-          <CarouselItem key={item.key} aria-label={`${index + 1} of ${items.length}`} className={`pl-6 ${itemClassName ?? ""}`}>
+          <CarouselItem key={item.key} aria-label={`${index + 1} of ${items.length}`} className={`pl-0 pr-6 ${itemClassName ?? ""}`}>
             {item.content}
           </CarouselItem>
         ))}
