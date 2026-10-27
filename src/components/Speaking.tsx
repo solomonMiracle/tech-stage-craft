@@ -31,7 +31,7 @@ export const Speaking = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="speaking" className="py-24 lg:py-32 bg-secondary" ref={ref}>
+    <section id="speaking" className="py-24 lg:py-32 bg-background" ref={ref}>
       <div className="section-container">
         <div className="grid lg:grid-cols-2 lg:items-start gap-12 lg:gap-20">
           {/* Content, same editorial style as the hero */}

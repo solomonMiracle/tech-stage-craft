@@ -16,7 +16,7 @@
                Miracle<span className="text-accent">.</span>
              </a>
             <p className="text-sm text-muted-foreground mt-2">
-               Founder & CEO, VizionMinds Technology Group | Author | Speaker
+               Founder & CEO, VizionMinds Technology Group | AI Engineering Consultant | Author | Speaker
              </p>
            </div>
            
@@ -24,6 +24,7 @@
               <nav className="hidden sm:flex items-center gap-6">
                <a href="#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors">About</a>
                <a href="#expertise" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Expertise</a>
+                <a href="#consulting" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Consulting</a>
                <a href="#publications" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Publications</a>
                <a href="#contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Contact</a>
                <a href="https://www.linkedin.com/in/miracleagholor-tech/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">

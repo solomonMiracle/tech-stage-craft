@@ -22,7 +22,7 @@
    };
  
    return (
-    <section id="contact" className="py-24 lg:py-32 bg-background" ref={ref}>
+    <section id="contact" className="py-24 lg:py-32 bg-secondary" ref={ref}>
        <div className="section-container">
          <motion.div
            initial={{ opacity: 0, y: 30 }}
