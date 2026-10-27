@@ -1,27 +1,17 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import streetPortrait from "@/assets/IMG-20260816-WA0018.jpg";
 import euMWTalk from "@/assets/file_000000005b98820abf4c5ddf2b73478b.png";
 import panel1 from "@/assets/IMG-20261026-WA0023.jpg";
 import presenting from "@/assets/61497.png";
-import micSession1 from "@/assets/IMG-20260818-WA0010.jpg";
 import micSession2 from "@/assets/IMG-20260818-WA0011-2.jpg";
 import ceoDinner from "@/assets/IMG_20261007_165250_412.jpg";
 import peersHallway from "@/assets/IMG-20260713-WA0063.jpg";
 import microwaveWeek from "@/assets/IMG_20261009_080849_284.jpg";
 import manchesterMet from "@/assets/IMG-20260803-WA0025.jpg";
-import assetGroupWide from "@/assets/IMG-20260730-WA0066.jpg";
 import keynote from "@/assets/IMG-20260818-WA0011.jpg";
-import bridgeAI from "@/assets/IMG_20261026_132528_507.jpg";
 import dellExpo from "@/assets/IMG_20251112_165255_280.jpg";
 
 const moments = [
-  {
-    src: streetPortrait,
-    alt: "Miracle Agholor in a gray suit, London",
-    title: "London",
-    caption: "Founder & CEO of VizionMinds Technology Group — technologist, author, and speaker.",
-  },
   {
     src: euMWTalk,
     alt: "Presenting research at European Microwave Week 2026",
