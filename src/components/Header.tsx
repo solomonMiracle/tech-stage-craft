@@ -9,6 +9,7 @@
    { href: "#company", label: "VizionMinds" },
    { href: "#expertise", label: "Expertise" },
    { href: "#speaking", label: "Speaking" },
+   { href: "#moments", label: "Moments" },
    { href: "#publications", label: "Publications" },
    { href: "#contact", label: "Contact" },
  ];

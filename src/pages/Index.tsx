@@ -4,7 +4,8 @@
   import { Journey } from "@/components/Journey";
   import { Company } from "@/components/Company";
   import { Expertise } from "@/components/Expertise";
- import { Speaking } from "@/components/Speaking";
+  import { Speaking } from "@/components/Speaking";
+  import { Gallery } from "@/components/Gallery";
  import { Publications } from "@/components/Publications";
  import { Contact } from "@/components/Contact";
  import { Footer } from "@/components/Footer";
@@ -19,8 +20,9 @@
           <Journey />
           <Company />
           <Expertise />
-         <Speaking />
-         <Publications />
+          <Speaking />
+          <Gallery />
+          <Publications />
          <Contact />
        </main>
        <Footer />

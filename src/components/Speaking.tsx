@@ -2,8 +2,8 @@
  import { useInView } from "framer-motion";
  import { useRef } from "react";
 import { Mic, Users, Calendar, ArrowRight, Play, Tv } from "lucide-react";
-import speakingImage from "@/assets/speaking.png";
-import conferenceImage from "@/assets/conference.jpg";
+import speakingImage from "@/assets/IMG-20260803-WA0019.jpg";
+import conferenceImage from "@/assets/IMG-20261026-WA0023.jpg";
 
 const speakingTopics = [
   "The Future of Agentic Intelligence",

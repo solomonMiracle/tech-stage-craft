@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Linkedin, BookOpen } from "lucide-react";
-import heroPortrait from "@/assets/hero-portrait.png";
+import heroPortrait from "@/assets/IMG_20260905_130605_367.jpg";
 
 export const Hero = () => {
   return (

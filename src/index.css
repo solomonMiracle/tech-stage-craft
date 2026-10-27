@@ -2,59 +2,59 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Fira+Sans:wght@300;400;500;600;700&display=swap');
 
 @layer base {
   :root {
-    /* Editorial Light Theme — restrained & professional */
-    --background: 40 16% 97%;
-    --foreground: 222 25% 12%;
+    /* Navy Trust — deep navy authority theme */
+    --background: 221 59% 15%;
+    --foreground: 214 32% 94%;
 
-    --card: 0 0% 100%;
-    --card-foreground: 222 25% 12%;
+    --card: 216 45% 20%;
+    --card-foreground: 214 32% 94%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222 25% 12%;
+    --popover: 216 45% 20%;
+    --popover-foreground: 214 32% 94%;
 
-    --primary: 222 25% 12%;
-    --primary-foreground: 40 16% 97%;
+    --primary: 214 32% 94%;
+    --primary-foreground: 221 59% 15%;
 
-    --secondary: 40 10% 93%;
-    --secondary-foreground: 222 25% 12%;
+    --secondary: 216 40% 24%;
+    --secondary-foreground: 214 32% 94%;
 
-    --muted: 40 10% 93%;
-    --muted-foreground: 220 8% 42%;
+    --muted: 216 35% 26%;
+    --muted-foreground: 214 20% 70%;
 
-    /* Single restrained accent: deep ink navy */
-    --accent: 215 35% 28%;
+    /* Accent: steel blue */
+    --accent: 207 47% 43%;
     --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 60% 45%;
+    --destructive: 0 60% 50%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 220 12% 86%;
-    --input: 220 12% 86%;
-    --ring: 215 35% 28%;
+    --border: 216 30% 30%;
+    --input: 216 30% 30%;
+    --ring: 207 47% 43%;
 
     --radius: 0.25rem;
 
     /* Custom tokens (kept for existing class names) */
-    --signature-red: 215 35% 28%;
-    --signature-red-light: 215 30% 38%;
-    --deep-black: 222 25% 12%;
-    --charcoal: 40 12% 93%;
-    --silver: 220 8% 60%;
-    --navy: 215 35% 28%;
-    --gold: 215 35% 28%;
+    --signature-red: 207 47% 43%;
+    --signature-red-light: 207 50% 55%;
+    --deep-black: 221 59% 12%;
+    --charcoal: 219 50% 18%;
+    --silver: 214 20% 70%;
+    --navy: 221 59% 15%;
+    --gold: 207 47% 43%;
 
-    --sidebar-background: 40 16% 97%;
-    --sidebar-foreground: 222 25% 12%;
-    --sidebar-primary: 215 35% 28%;
+    --sidebar-background: 221 59% 15%;
+    --sidebar-foreground: 214 32% 94%;
+    --sidebar-primary: 207 47% 43%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 40 10% 93%;
-    --sidebar-accent-foreground: 222 25% 12%;
-    --sidebar-border: 220 12% 86%;
-    --sidebar-ring: 215 35% 28%;
+    --sidebar-accent: 216 40% 24%;
+    --sidebar-accent-foreground: 214 32% 94%;
+    --sidebar-border: 216 30% 30%;
+    --sidebar-ring: 207 47% 43%;
   }
 }
 
@@ -69,11 +69,11 @@
 
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: 'Montserrat', system-ui, sans-serif;
+    font-family: 'Fira Sans', system-ui, sans-serif;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-family: 'DM Serif Display', Georgia, serif;
   }
 }
 
@@ -83,11 +83,11 @@
   }
 
   .text-gradient-red {
-    color: hsl(var(--accent));
+    color: hsl(207 50% 62%);
   }
 
   .text-gradient-gold {
-    color: hsl(var(--accent));
+    color: hsl(207 50% 62%);
   }
 
   .card-elevated {
@@ -96,7 +96,7 @@
   }
 
   .card-elevated:hover {
-    border-color: hsl(var(--accent) / 0.4);
+    border-color: hsl(var(--accent) / 0.6);
   }
 
   .btn-primary {
@@ -106,12 +106,12 @@
   }
 
   .btn-primary:hover {
-    background: hsl(215 35% 22%);
+    background: hsl(207 47% 36%);
   }
 
   .btn-outline-light {
     @apply inline-flex items-center justify-center rounded-sm px-6 py-3 text-sm font-medium tracking-wide transition-colors duration-300 border;
-    border-color: hsl(var(--foreground) / 0.3);
+    border-color: hsl(var(--foreground) / 0.35);
     color: hsl(var(--foreground));
   }
 
