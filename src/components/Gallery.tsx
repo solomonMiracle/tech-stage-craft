@@ -37,12 +37,6 @@ const moments = [
     caption: "Breaking down complex technology for professional and academic audiences.",
   },
   {
-    src: micSession1,
-    alt: "Leading a conference session",
-    title: "Conference Session",
-    caption: "Leading a session on artificial intelligence and communications systems.",
-  },
-  {
     src: micSession2,
     alt: "Taking questions from the audience",
     title: "Audience Discussion",
@@ -70,19 +64,7 @@ const moments = [
     src: manchesterMet,
     alt: "ASSET conference at Manchester Metropolitan University",
     title: "ASSET Conference, Manchester Metropolitan University",
-    caption: "With the international research community at the ASSET conference on adaptive and sustainable engineering.",
-  },
-  {
-    src: assetGroupWide,
-    alt: "With ASSET conference delegates",
-    title: "With ASSET Conference Delegates",
-    caption: "Connecting with engineers, academics, and innovators from across continents.",
-  },
-  {
-    src: bridgeAI,
-    alt: "Attending the BridgeAI programme",
-    title: "BridgeAI: Accelerating AI Deployment",
-    caption: "Present at the BridgeAI programme — in the room where research becomes reality.",
+    caption: "With delegates from the international research community at the ASSET conference on adaptive and sustainable engineering.",
   },
   {
     src: dellExpo,
