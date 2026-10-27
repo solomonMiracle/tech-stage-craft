@@ -102,7 +102,7 @@ export const Gallery = () => {
                 <img
                   src={moment.src}
                   alt={moment.alt}
-                  loading="lazy"
+                  loading="eager"
                   className="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-500"
                 />
               </div>
