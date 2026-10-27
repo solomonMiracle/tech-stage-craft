@@ -1,5 +1,6 @@
  import { Header } from "@/components/Header";
  import { Hero } from "@/components/Hero";
+ import { FeaturedIn } from "@/components/FeaturedIn";
   import { About } from "@/components/About";
   import { Journey } from "@/components/Journey";
   import { Company } from "@/components/Company";
@@ -16,6 +17,7 @@
        <Header />
        <main>
           <Hero />
+          <FeaturedIn />
           <About />
           <Journey />
           <Company />
