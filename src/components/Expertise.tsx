@@ -43,6 +43,10 @@ const expertiseAreas = [
     description: "Secure autonomous systems, radar imaging, and sensing technologies for defense applications.",
   },
   {
+    title: "Hardware Security",
+    description: "Contributing to the IEEE P3718 framework on hardware security ratings, assessment, and assurance as part of the multidisciplinary expert team.",
+  },
+  {
     title: "Agriculture Sector",
     description: "AI-enhanced agricultural food production and digital twin models for crops and farming operations.",
   },
