@@ -100,7 +100,7 @@ export const Publications = () => {
         </h3>
         <EditorialCarousel
           label="Featured articles"
-          itemClassName="basis-full md:basis-1/2 lg:basis-1/3"
+          itemClassName="basis-full md:basis-1/2"
           items={articles.map((article) => ({
             key: article.title,
             content: <a
