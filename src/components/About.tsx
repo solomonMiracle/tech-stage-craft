@@ -14,11 +14,11 @@
      title: "Global Perspective",
      description: "Focus on technology adoption in emerging markets",
    },
-   {
-     icon: Users,
-     title: "Founder",
-     description: "Vision Labs LTD & VizionMinds LTD",
-   },
+    {
+      icon: Users,
+      title: "Founder & CEO",
+      description: "VizionMinds Technology Group — Deep Tech",
+    },
    {
      icon: Award,
      title: "Recognition",
@@ -65,11 +65,17 @@
                Through my companies and research, I focus on building practical, scalable solutions 
                aligned with long-term economic and social value.
              </p>
-             <p className="text-lg text-muted-foreground leading-relaxed">
-               I hold a <span className="text-foreground font-medium">First Class Honours</span> in 
-               Applied Computing from the University of East London and am a proud member of the 
-               British Computer Society (BCS).
-             </p>
+              <p className="text-lg text-muted-foreground leading-relaxed mb-6">
+                As <span className="text-foreground font-medium">Founder & CEO of VizionMinds Technology Group</span>, 
+                I lead a deep technology company building autonomous intelligence for resilient sensing 
+                and connectivity — with engineering teams in the UK and Nigeria.
+              </p>
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                I hold a <span className="text-foreground font-medium">First Class Honours</span> in 
+                Applied Computing from the University of East London, am a proud member of the 
+                British Computer Society (BCS), and collaborate with universities across the{" "}
+                <span className="text-foreground font-medium">UK, USA, and internationally</span>.
+              </p>
            </motion.div>
  
            {/* Highlights Grid */}
