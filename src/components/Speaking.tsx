@@ -33,7 +33,7 @@ export const Speaking = () => {
   return (
     <section id="speaking" className="py-24 lg:py-32 bg-secondary" ref={ref}>
       <div className="section-container">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20">
+        <div className="grid lg:grid-cols-2 lg:items-start gap-12 lg:gap-20">
           {/* Content — same editorial style as the hero */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
@@ -103,12 +103,12 @@ export const Speaking = () => {
             initial={{ opacity: 0, y: 24 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="space-y-5"
+            className="lg:sticky lg:top-24"
           >
             <img
               src={speakingImage}
               alt="Miracle Agholor on the panel at Innovate UK BridgeAI"
-              className="w-full aspect-video object-cover rounded-2xl shadow-xl"
+              className="w-full aspect-[4/3] object-cover rounded-2xl shadow-xl"
             />
           </motion.div>
         </div>
