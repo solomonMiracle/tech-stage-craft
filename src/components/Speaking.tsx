@@ -131,16 +131,14 @@ const mediaAppearances = [
                    alt="Miracle Agholor speaking at a conference"
                    className="w-full aspect-video object-cover"
                  />
-                <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent" />
-               </div>
-              <div className="relative rounded-xl overflow-hidden shadow-xl border border-border">
-                 <img
-                   src={conferenceImage}
-                   alt="Miracle Agholor at a tech conference"
-                   className="w-full aspect-video object-cover"
-                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent" />
-               </div>
+                </div>
+               <div className="relative rounded-sm overflow-hidden border border-border">
+                  <img
+                    src={conferenceImage}
+                    alt="Miracle Agholor at a tech conference"
+                    className="w-full aspect-video object-cover"
+                  />
+                </div>
              </div>
            </motion.div>
          </div>
