@@ -79,9 +79,13 @@ export const Company = () => {
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            <div className="border-t border-border">
+            <h3 className="text-3xl sm:text-4xl font-extrabold text-foreground mb-5">Our Team</h3>
+            <p className="text-lg text-muted-foreground leading-relaxed mb-8">
+              Engineering teams in the United Kingdom and Nigeria, working across autonomous intelligence, sensing and connectivity.
+            </p>
+            <div>
               {capabilities.map((cap, index) => (
-                <div key={cap.title} className="py-6 border-b border-border px-1">
+                <div key={cap.title} className="py-6 px-1">
                   <div className="flex items-baseline gap-4 mb-2">
                     <span className="text-sm font-semibold text-muted-foreground/60 tabular-nums">
                       {String(index + 1).padStart(2, "0")}
