@@ -56,8 +56,8 @@
          <nav className="flex items-center justify-between h-16">
            <a href="#" className="flex items-center gap-3">
              <img src={monogram} alt="MA monogram" className="w-10 h-10 object-contain" />
-             <span className="font-display text-2xl font-bold text-foreground">
-               Miracle<span className="text-accent">.</span>
+             <span className="text-sm font-light uppercase tracking-[0.35em] text-foreground">
+               Miracle Agholor
              </span>
            </a>
  
