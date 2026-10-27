@@ -1,6 +1,5 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import aboutPortrait from "@/assets/IMG_20251228_162551_946.jpg";
 
 const facts = [
   { label: "Role", value: "Founder & CEO, VizionMinds Technology Group" },
@@ -18,13 +17,11 @@ export const About = () => {
   return (
     <section id="about" className="py-24 lg:py-32 bg-secondary" ref={ref}>
       <div className="section-container">
-        <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          {/* Content, same editorial style as the hero */}
+        <div className="max-w-3xl mx-auto text-center">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6 }}
-            className="lg:col-span-7"
           >
             <h2 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-foreground leading-[1.05] mb-8 tracking-tight">
               The vision behind
