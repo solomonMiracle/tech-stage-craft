@@ -1,7 +1,7 @@
 # Website updates
 
-- [ ] Create a contact-focused dark footer inspired by the supplied reference and update the professional email throughout.
-- [ ] Verify footer links and mobile and desktop presentation.
+- [x] Create a contact-focused dark footer inspired by the supplied reference and update the professional email throughout.
+- [x] Verify footer links and mobile and desktop presentation.
 
 - [x] Label the company team section Our Team while preserving the company identity.
 - [x] Add understated interactive carousels to the photo gallery and featured articles.
