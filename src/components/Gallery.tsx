@@ -3,7 +3,6 @@ import { useRef } from "react";
 import euMWTalk from "@/assets/file_000000005b98820abf4c5ddf2b73478b.png";
 import panel1 from "@/assets/IMG-20261026-WA0023.jpg";
 import presenting from "@/assets/61497.png";
-import micSession2 from "@/assets/IMG-20260818-WA0011-2.jpg";
 import ceoDinner from "@/assets/IMG_20261007_165250_412.jpg";
 import peersHallway from "@/assets/IMG-20260713-WA0063.jpg";
 import microwaveWeek from "@/assets/IMG_20261009_080849_284.jpg";
@@ -16,19 +15,19 @@ const moments = [
     src: euMWTalk,
     alt: "Presenting research at European Microwave Week 2026",
     title: "European Microwave Week 2026",
-    caption: "Presenting AI-engine research for green hybrid RF-FSO subsystems to a full conference hall.",
+    caption: "Presenting research on AI-enabled green hybrid radio frequency and free-space optics subsystems — and how organisations can collaborate effectively to expand.",
   },
   {
     src: keynote,
     alt: "Keynote address",
     title: "Keynote Address",
-    caption: "Speaking on the technologies and policies that will shape institutions in the decade ahead.",
+    caption: "Delivering a keynote on building smart AI integration and deployment systems for the communications industry — 5G, 6G, RAN, Open RAN, and beyond.",
   },
   {
     src: panel1,
     alt: "Panel discussion at Innovate UK BridgeAI",
     title: "Innovate UK BridgeAI Panel",
-    caption: "Discussing the acceleration of AI deployment alongside industry leaders at the UK's national innovation agency.",
+    caption: "Invited as a consultant to discuss accelerating AI deployment — integrating AI into businesses, improving systems rather than merely enhancing them, and applying AI with 5G/6G communications across manufacturing and energy. Seated alongside the CEO of TIHG, an international 5G/6G and AI expert, and Innovate UK delegates.",
   },
   {
     src: presenting,
@@ -37,40 +36,34 @@ const moments = [
     caption: "Breaking down complex technology for professional and academic audiences.",
   },
   {
-    src: micSession2,
-    alt: "Taking questions from the audience",
-    title: "Audience Discussion",
-    caption: "Taking questions on AI, agentic systems, and the future of deep technology.",
-  },
-  {
     src: ceoDinner,
-    alt: "Dinner with CEOs and professors in London",
-    title: "Dinner with CEOs & Professors, London",
-    caption: "The conversations where deep tech meets business strategy and partnerships are born.",
+    alt: "Exclusive dinner with distinguished professionals and CEOs in London",
+    title: "An Exclusive Dinner with Distinguished CEOs & Professionals, London",
+    caption: "An exclusive dinner with some of the most distinguished professionals and CEOs in the UK — including top social scientist Dr. Sunday Epo, the CEO of Queen Insights Limited Geraldine Jane Annan, and a senior solutions architect and special advisor on robotics engineering.",
   },
   {
     src: peersHallway,
     alt: "With fellow professionals and researchers",
     title: "With Industry Peers",
-    caption: "Building the relationships that move research and industry forward.",
+    caption: "With the CTO of TIST, a senior lecturer and professor in data science, machine learning and computer vision, a world-leading social scientist, and the CTO and special advisor to the founder of Anya Consulting.",
   },
   {
     src: microwaveWeek,
     alt: "With researchers at European Microwave Week, ExCeL London",
     title: "European Microwave Week, ExCeL London",
-    caption: "With fellow researchers advancing work in RF, radar, and sensing technologies.",
+    caption: "With exclusive professionals from China — including a senior professor at a UK university seeking collaborative research — and a deep-tech specialist in computational space engineering.",
   },
   {
     src: manchesterMet,
     alt: "ASSET conference at Manchester Metropolitan University",
     title: "ASSET Conference, Manchester Metropolitan University",
-    caption: "With delegates from the international research community at the ASSET conference on adaptive and sustainable engineering.",
+    caption: "With the publicity team of the ASSET conference — a committee of experts from the international research community. Miracle serves on the technical planning committee as a technical expert. A senior director from Globacom Nigeria was also present.",
   },
   {
     src: dellExpo,
     alt: "At a technology expo with a Dell Technologies representative",
     title: "Technology Expo, with Dell Technologies",
-    caption: "With industry partners at a leading technology expo.",
+    caption: "Discussing collaborative partnership with one of the senior team leads at Dell Technologies, amongst other industry partners.",
   },
 ];
 
