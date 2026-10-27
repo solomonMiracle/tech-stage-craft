@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Linkedin, BookOpen } from "lucide-react";
-import heroPortrait from "@/assets/hero-portrait.png";
+import heroPortrait from "@/assets/IMG_20260905_130605_367.jpg.asset.json";
 
 export const Hero = () => {
   return (
@@ -91,7 +91,7 @@ export const Hero = () => {
             <div className="relative max-w-sm mx-auto lg:ml-auto">
               <div className="absolute -top-4 -left-4 w-full h-full border border-accent/30 rounded-sm" />
               <img
-                src={heroPortrait}
+                src={heroPortrait.url}
                 alt="Miracle Agholor — Technology Professional & Speaker"
                 className="relative w-full h-auto object-cover object-top rounded-sm border border-border"
               />
