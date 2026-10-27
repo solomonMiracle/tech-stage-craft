@@ -1,79 +1,71 @@
 import { motion } from "framer-motion";
+import { Play } from "lucide-react";
 import heroPortrait from "@/assets/IMG-20260803-WA0019.jpg";
+
+const TV_LINK =
+  "https://www.linkedin.com/posts/miracleagholor-tech_artificial-intelligence-and-the-future-of-activity-7425837007861485568-RCbn";
 
 export const Hero = () => {
   return (
-    <section className="relative">
-      <div className="section-container relative z-10 pt-32 lg:pt-40 pb-16 lg:pb-24">
-        <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          {/* Content, Priestley-style: bold headline, bold lead-ins, pill CTAs */}
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.1 }}
-            className="order-2 lg:order-1 lg:col-span-6"
-          >
-            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-foreground leading-[1.02] mb-8 tracking-tight">
-              Build the future.
-              <br />
-              Lead with <span className="text-accent">intelligence.</span>
-            </h1>
+    <section className="relative overflow-hidden bg-background pt-20 lg:pt-0">
+      {/* Photo: full width on mobile fading down, right half on desktop fading left */}
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 1.2 }}
+        className="relative h-[52vh] min-h-[340px] w-full lg:absolute lg:inset-y-0 lg:right-0 lg:h-full lg:w-[58%]"
+      >
+        <img
+          src={heroPortrait}
+          alt="Miracle Agholor delivering a keynote"
+          className="h-full w-full object-cover object-top"
+        />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background lg:hidden" />
+        <div className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-background via-background/40 to-transparent lg:block" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 hidden h-40 bg-gradient-to-b from-transparent to-background lg:block" />
+      </motion.div>
 
-            <p className="text-lg text-muted-foreground leading-relaxed mb-5 max-w-xl">
-              If you're looking for a speaker, author, or deep technology leader
-              who turns complex ideas into real-world impact, you're in the
-              right place.
-            </p>
+      <div className="section-container relative z-10 -mt-24 pb-16 lg:mt-0 lg:flex lg:min-h-[92vh] lg:items-center lg:pb-0 lg:pt-28">
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.3 }}
+          className="max-w-xl"
+        >
+          <h1 className="mb-8 text-4xl font-semibold leading-[1.12] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
+            Inside the Mind of Miracle Agholor
+          </h1>
 
-            <p className="text-lg text-muted-foreground leading-relaxed mb-5 max-w-xl">
-              <strong className="text-foreground font-semibold">Miracle Agholor</strong> is
-              an AI researcher, published author, and keynote speaker working at
-              the intersection of artificial intelligence, agentic systems, and
-              data sovereignty.
-            </p>
+          <blockquote className="mb-8 text-xl leading-relaxed text-foreground/90 sm:text-2xl">
+            “Intelligence should be sovereign, resilient and built to serve
+            people. That is the work I have committed my life to.”
+            <footer className="mt-3 text-lg text-muted-foreground">
+              Miracle Agholor, Founder &amp; CEO, VizionMinds Technology Group
+            </footer>
+          </blockquote>
 
-            <p className="text-lg text-muted-foreground leading-relaxed mb-5 max-w-xl">
-              He is the <strong className="text-foreground font-semibold">Founder &amp; CEO of
-              VizionMinds Technology Group</strong>, a deep technology company
-              building autonomous intelligence for resilient sensing and
-              connectivity, with collaborations across the UK, USA, and
-              internationally.
-            </p>
+          <p className="mb-10 text-base leading-relaxed text-muted-foreground sm:text-lg">
+            AI researcher, published author and keynote speaker. Read about his
+            journey below.
+          </p>
 
-            <p className="text-lg text-muted-foreground leading-relaxed mb-10 max-w-xl">
-              He's been featured on Channels TV, BusinessDay, Daily Trust, and
-              AFL Magazine, and recognised with the Africa Under 40 CEOs Award.
-            </p>
-
-            <div className="flex flex-col sm:flex-row gap-4">
-              <a href="#contact" className="btn-primary">
-                Book Miracle to Speak
-              </a>
-              <a
-                href="https://www.linkedin.com/posts/miracleagholor-tech_artificial-intelligence-and-the-future-of-activity-7425837007861485568-RCbn"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-outline-light"
-              >
-                Watch TV Interview
-              </a>
-            </div>
-          </motion.div>
-
-          {/* Portrait, large rounded card, Priestley-style */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.98 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.9, delay: 0.3 }}
-            className="order-1 lg:order-2 lg:col-span-6"
-          >
-            <img
-              src={heroPortrait}
-              alt="Miracle Agholor, Founder, Author & Keynote Speaker"
-              className="w-full h-auto object-cover rounded-2xl shadow-2xl"
-            />
-          </motion.div>
-        </div>
+          <div className="flex flex-col gap-4 sm:flex-row">
+            <a
+              href={TV_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-between gap-5 rounded-full border border-foreground/40 py-2.5 pl-7 pr-2.5 text-base font-semibold text-foreground transition-colors hover:border-foreground"
+            >
+              Watch TV Interview
+              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-foreground text-background">
+                <Play className="h-4 w-4 fill-current" />
+              </span>
+            </a>
+            <a href="#contact" className="btn-primary">
+              Book Miracle to Speak
+            </a>
+          </div>
+        </motion.div>
       </div>
     </section>
   );
