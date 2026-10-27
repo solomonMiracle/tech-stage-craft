@@ -1,7 +1,7 @@
  import { motion } from "framer-motion";
  import { useInView } from "framer-motion";
  import { useRef } from "react";
- import { Brain, Database, Shield, Cpu, TrendingUp, Network } from "lucide-react";
+ import { Brain, Database, Shield, Cpu, TrendingUp, Network, Satellite, Zap, HeartPulse, Landmark, Wheat } from "lucide-react";
  
  const expertiseAreas = [
    {
@@ -29,12 +29,37 @@
      title: "Digital Transformation",
      description: "Guiding organizations through technology adoption strategies that drive economic development and institutional efficiency.",
    },
-   {
-     icon: Network,
-     title: "Applied Innovation",
-     description: "Building practical, scalable technology solutions across sectors including agriculture, healthcare, and finance.",
-   },
- ];
+    {
+      icon: Network,
+      title: "Applied Innovation",
+      description: "Building practical, scalable technology solutions across sectors including agriculture, healthcare, and finance.",
+    },
+    {
+      icon: Satellite,
+      title: "Communications & Space Systems",
+      description: "Space system engineering, satellite-derived analytics, and resilient next-generation network architectures.",
+    },
+    {
+      icon: Zap,
+      title: "Energy Sector",
+      description: "Intelligent sensing and autonomous systems for energy infrastructure resilience and monitoring.",
+    },
+    {
+      icon: HeartPulse,
+      title: "Health Sector",
+      description: "AI-driven healthcare delivery, decentralized medical research funding, and health data systems.",
+    },
+    {
+      icon: Landmark,
+      title: "Defense Sector",
+      description: "Secure autonomous systems, radar imaging, and sensing technologies for defense applications.",
+    },
+    {
+      icon: Wheat,
+      title: "Agriculture Sector",
+      description: "AI-enhanced agricultural food production and digital twin models for crops and farming operations.",
+    },
+  ];
  
  export const Expertise = () => {
    const ref = useRef(null);

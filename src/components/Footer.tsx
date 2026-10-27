@@ -1,4 +1,5 @@
- import { ArrowUp, Linkedin } from "lucide-react";
+  import { ArrowUp, Linkedin } from "lucide-react";
+  import monogram from "@/assets/ma-monogram.png";
  
  export const Footer = () => {
    const scrollToTop = () => {
@@ -10,11 +11,12 @@
        <div className="section-container">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 text-foreground">
            <div>
-             <a href="#" className="font-display text-2xl font-bold">
+             <a href="#" className="flex items-center gap-3 font-display text-2xl font-bold">
+               <img src={monogram} alt="MA monogram" className="w-9 h-9 object-contain" loading="lazy" />
                Miracle<span className="text-accent">.</span>
              </a>
             <p className="text-sm text-muted-foreground mt-2">
-               Technology Professional | AI Researcher | Entrepreneur
+               Founder & CEO, VizionMinds Technology Group | Author | Speaker
              </p>
            </div>
            
