@@ -6,55 +6,55 @@
 
 @layer base {
   :root {
-    /* Noir & Gold — celebrity editorial theme */
-    --background: 30 8% 6%;
-    --foreground: 40 20% 92%;
+    /* Presidential Editorial — white, ink, restrained navy */
+    --background: 0 0% 100%;
+    --foreground: 222 30% 12%;
 
-    --card: 30 7% 9%;
-    --card-foreground: 40 20% 92%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 30% 12%;
 
-    --popover: 30 7% 9%;
-    --popover-foreground: 40 20% 92%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 30% 12%;
 
-    --primary: 43 55% 52%;
-    --primary-foreground: 30 8% 6%;
+    --primary: 216 55% 24%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 30 6% 14%;
-    --secondary-foreground: 40 20% 92%;
+    --secondary: 220 20% 96%;
+    --secondary-foreground: 222 30% 12%;
 
-    --muted: 30 5% 16%;
-    --muted-foreground: 38 10% 62%;
+    --muted: 220 15% 95%;
+    --muted-foreground: 220 10% 42%;
 
-    /* Accent: refined gold */
-    --accent: 43 55% 52%;
-    --accent-foreground: 30 8% 6%;
+    /* Accent: deep statesman navy */
+    --accent: 216 55% 24%;
+    --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 60% 50%;
+    --destructive: 0 60% 45%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 35 8% 20%;
-    --input: 35 8% 20%;
-    --ring: 43 55% 52%;
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 216 55% 24%;
 
     --radius: 0.25rem;
 
     /* Custom tokens (kept for existing class names) */
-    --signature-red: 43 55% 52%;
-    --signature-red-light: 43 60% 62%;
-    --deep-black: 30 8% 4%;
-    --charcoal: 30 7% 10%;
-    --silver: 38 10% 62%;
-    --navy: 30 8% 6%;
-    --gold: 43 55% 52%;
+    --signature-red: 216 55% 24%;
+    --signature-red-light: 216 45% 38%;
+    --deep-black: 222 30% 10%;
+    --charcoal: 222 20% 20%;
+    --silver: 220 10% 42%;
+    --navy: 216 55% 24%;
+    --gold: 43 55% 45%;
 
-    --sidebar-background: 30 8% 6%;
-    --sidebar-foreground: 40 20% 92%;
-    --sidebar-primary: 43 55% 52%;
-    --sidebar-primary-foreground: 30 8% 6%;
-    --sidebar-accent: 30 6% 14%;
-    --sidebar-accent-foreground: 40 20% 92%;
-    --sidebar-border: 35 8% 20%;
-    --sidebar-ring: 43 55% 52%;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 222 30% 12%;
+    --sidebar-primary: 216 55% 24%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 96%;
+    --sidebar-accent-foreground: 222 30% 12%;
+    --sidebar-border: 220 15% 88%;
+    --sidebar-ring: 216 55% 24%;
   }
 }
 
@@ -83,20 +83,21 @@
   }
 
   .text-gradient-red {
-    color: hsl(43 60% 62%);
+    color: hsl(216 45% 38%);
   }
 
   .text-gradient-gold {
-    color: hsl(43 60% 62%);
+    color: hsl(216 45% 38%);
   }
 
   .card-elevated {
     @apply bg-card rounded-sm border border-border;
-    transition: border-color 0.3s ease;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
   }
 
   .card-elevated:hover {
-    border-color: hsl(var(--accent) / 0.6);
+    border-color: hsl(var(--accent) / 0.4);
+    box-shadow: 0 8px 30px -12px hsl(222 30% 12% / 0.12);
   }
 
   .btn-primary {
@@ -106,12 +107,12 @@
   }
 
   .btn-primary:hover {
-    background: hsl(43 55% 42%);
+    background: hsl(216 55% 18%);
   }
 
   .btn-outline-light {
     @apply inline-flex items-center justify-center rounded-sm px-6 py-3 text-sm font-medium tracking-wide transition-colors duration-300 border;
-    border-color: hsl(var(--foreground) / 0.35);
+    border-color: hsl(var(--foreground) / 0.3);
     color: hsl(var(--foreground));
   }
 
