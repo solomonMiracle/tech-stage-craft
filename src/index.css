@@ -6,55 +6,58 @@
 
 @layer base {
   :root {
-    /* Priestley Editorial — soft grey, ink, crimson accent */
-    --background: 225 25% 97%;
-    --foreground: 225 20% 10%;
+    /* Dark editorial theme with restrained crimson accents */
+    color-scheme: dark;
+    --background: 220 6% 9%;
+    --foreground: 0 0% 95%;
 
-    --card: 0 0% 100%;
-    --card-foreground: 225 20% 10%;
+    --card: 220 5% 13%;
+    --card-foreground: 0 0% 95%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 225 20% 10%;
+    --popover: 220 5% 13%;
+    --popover-foreground: 0 0% 95%;
 
     --primary: 350 75% 44%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 225 20% 93%;
-    --secondary-foreground: 225 20% 10%;
+    --secondary: 220 5% 12%;
+    --secondary-foreground: 0 0% 95%;
 
-    --muted: 225 15% 92%;
-    --muted-foreground: 225 8% 40%;
+    --muted: 220 5% 17%;
+    --muted-foreground: 220 4% 70%;
 
     /* Accent: crimson */
-    --accent: 350 75% 44%;
+    --accent: 350 78% 68%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 70% 45%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 225 15% 86%;
-    --input: 225 15% 86%;
-    --ring: 350 75% 44%;
+    --border: 220 4% 24%;
+    --input: 220 4% 24%;
+    --ring: 350 78% 68%;
 
     --radius: 0.75rem;
 
     /* Custom tokens (kept for existing class names) */
-    --signature-red: 350 75% 44%;
-    --signature-red-light: 350 70% 55%;
-    --deep-black: 225 20% 8%;
-    --charcoal: 225 15% 14%;
-    --silver: 225 8% 40%;
-    --navy: 225 20% 10%;
-    --gold: 350 75% 44%;
+    --signature-red: 350 78% 68%;
+    --signature-red-light: 350 70% 75%;
+    --deep-black: 220 6% 7%;
+    --charcoal: 220 5% 11%;
+    --silver: 220 4% 70%;
+    --navy: 220 6% 9%;
+    --gold: 350 78% 68%;
+    --primary-hover: 350 75% 38%;
+    --shadow-card: 0 12px 40px -16px hsl(var(--deep-black) / 0.45);
 
-    --sidebar-background: 0 0% 100%;
-    --sidebar-foreground: 225 20% 10%;
+    --sidebar-background: 220 5% 12%;
+    --sidebar-foreground: 0 0% 95%;
     --sidebar-primary: 350 75% 44%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 225 20% 93%;
-    --sidebar-accent-foreground: 225 20% 10%;
-    --sidebar-border: 225 15% 86%;
-    --sidebar-ring: 350 75% 44%;
+    --sidebar-accent: 220 5% 17%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 220 4% 24%;
+    --sidebar-ring: 350 78% 68%;
   }
 }
 
@@ -98,19 +101,18 @@
 
   .card-elevated:hover {
     border-color: hsl(var(--accent) / 0.4);
-    box-shadow: 0 12px 40px -16px hsl(225 20% 10% / 0.15);
+    box-shadow: var(--shadow-card);
   }
 
   /* Priestley-style pill buttons */
   .btn-primary {
     @apply inline-flex items-center justify-center rounded-full px-7 py-3.5 text-sm font-semibold tracking-wide transition-all duration-300;
-    background: hsl(var(--accent));
-    color: hsl(var(--accent-foreground));
-    box-shadow: 0 10px 25px -8px hsl(var(--accent) / 0.5);
+    background: hsl(var(--primary));
+    color: hsl(var(--primary-foreground));
   }
 
   .btn-primary:hover {
-    background: hsl(350 75% 38%);
+    background: hsl(var(--primary-hover));
     transform: translateY(-1px);
   }
 
