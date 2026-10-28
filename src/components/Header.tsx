@@ -91,18 +91,18 @@ export const Header = () => {
               height={40}
               loading="lazy"
             />
-            <span className="text-[13px] font-semibold uppercase tracking-[0.32em] text-foreground">
+            <span className="whitespace-nowrap text-[12px] font-semibold uppercase tracking-[0.22em] text-foreground">
               Miracle Agholor
             </span>
           </a>
 
           {/* Desktop Navigation */}
-          <ul className="hidden md:flex items-center gap-6 xl:gap-8 whitespace-nowrap">
+          <ul className="hidden md:flex items-center gap-5 xl:gap-6 whitespace-nowrap">
             {navLinks.map((link) => (
               <li key={link.href}>
                 <a
                   href={link.href}
-                  className={`group relative inline-block text-[11.5px] font-bold uppercase tracking-[0.14em] transition-colors duration-300 ${
+                  className={`group relative inline-block text-[11px] font-bold uppercase tracking-[0.1em] transition-colors duration-300 ${
                     activeSection === link.href
                       ? "text-foreground"
                       : "text-muted-foreground hover:text-foreground"
