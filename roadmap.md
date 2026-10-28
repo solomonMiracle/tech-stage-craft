@@ -13,3 +13,4 @@
 - [x] Swap the hero section photo for the new conference speaking picture and verify framing on desktop and phone.
 - [x] Return the hero section to the lectern keynote picture and verify framing on desktop and phone.
 - [x] Redevelop the hero using the Jason Dorsey reference and verify photo framing, text hierarchy and links on desktop and phone.
+- [x] Refine navbar typography: letterspaced small caps links, tightened wordmark, polished contact line, pill and mobile menu.

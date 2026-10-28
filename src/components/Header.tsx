@@ -56,7 +56,7 @@ export const Header = () => {
       <div className="section-container">
         {/* Top contact line, Dorsey-style. Collapses out of view once scrolled */}
         <div
-          className={`hidden md:flex items-center justify-end gap-2 overflow-hidden text-xs text-muted-foreground transition-all duration-300 ${
+          className={`hidden md:flex items-center justify-end gap-3 overflow-hidden text-[11px] font-medium tracking-[0.08em] text-muted-foreground transition-all duration-300 ${
             isScrolled ? "max-h-0 pt-0 opacity-0" : "max-h-10 pt-3 opacity-100"
           }`}
         >
@@ -91,18 +91,18 @@ export const Header = () => {
               height={40}
               loading="lazy"
             />
-            <span className="text-sm font-light uppercase tracking-[0.35em] text-foreground">
+            <span className="whitespace-nowrap text-[12px] font-semibold uppercase tracking-[0.22em] text-foreground">
               Miracle Agholor
             </span>
           </a>
 
           {/* Desktop Navigation */}
-          <ul className="hidden md:flex items-center gap-5 xl:gap-7 whitespace-nowrap">
+          <ul className="hidden md:flex items-center gap-5 xl:gap-6 whitespace-nowrap">
             {navLinks.map((link) => (
               <li key={link.href}>
                 <a
                   href={link.href}
-                  className={`group relative inline-block text-[13px] font-semibold uppercase tracking-[0.06em] transition-colors duration-300 ${
+                  className={`group relative inline-block text-[11px] font-bold uppercase tracking-[0.1em] transition-colors duration-300 ${
                     activeSection === link.href
                       ? "text-foreground"
                       : "text-muted-foreground hover:text-foreground"
@@ -111,7 +111,7 @@ export const Header = () => {
                   {link.label}
                   <span
                     aria-hidden="true"
-                    className={`absolute -bottom-1.5 left-0 h-[2px] rounded-full bg-accent transition-all duration-300 ${
+                    className={`absolute -bottom-2 left-0 h-[2px] rounded-full bg-accent transition-all duration-300 ${
                       activeSection === link.href ? "w-full" : "w-0 group-hover:w-full"
                     }`}
                   />
@@ -120,7 +120,10 @@ export const Header = () => {
             ))}
           </ul>
 
-          <a href="#contact" className="hidden md:inline-flex btn-primary !px-6 !py-2.5 whitespace-nowrap">
+          <a
+            href="#contact"
+            className="hidden md:inline-flex btn-primary !px-6 !py-2.5 !text-[12px] !tracking-[0.1em] whitespace-nowrap"
+          >
             Get in Touch
           </a>
 
@@ -151,7 +154,7 @@ export const Header = () => {
                     <a
                       href={link.href}
                       onClick={() => setIsMobileMenuOpen(false)}
-                      className={`flex items-center justify-between px-4 py-3.5 text-sm font-medium transition-colors ${
+                      className={`flex items-center justify-between px-4 py-3.5 text-[13px] font-semibold uppercase tracking-[0.12em] transition-colors ${
                         activeSection === link.href
                           ? "text-foreground"
                           : "text-muted-foreground hover:text-foreground"
