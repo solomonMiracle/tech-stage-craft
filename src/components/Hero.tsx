@@ -18,7 +18,7 @@ export const Hero = () => {
         <img
           src={heroPortrait}
           alt="Miracle Agholor presenting with a microphone at a conference"
-          className="h-full w-full object-cover object-top lg:object-[78%_top]"
+          className="h-full w-full object-cover object-top lg:object-[67%_top]"
         />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-44 bg-gradient-to-b from-transparent to-background lg:hidden" />
         <div className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-background via-background/40 to-transparent lg:block" />
