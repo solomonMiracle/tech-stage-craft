@@ -9,3 +9,4 @@
 - [x] Apply and verify the dark theme while retaining Our Team.
 - [x] Remove the contact form and duplicate contact section, keeping the footer conversation block as the single contact point.
 - [x] Improve logo visibility in website icons and replace search and sharing descriptions with a short professional biography.
+- [x] Switch the whole site to a white background theme and verify every section, the nav bar and the phone hero.
