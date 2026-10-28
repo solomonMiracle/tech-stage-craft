@@ -120,7 +120,7 @@ export const Header = () => {
             ))}
           </ul>
 
-          <a href="#contact" className="hidden md:inline-flex btn-primary !px-6 !py-2.5">
+          <a href="#contact" className="hidden md:inline-flex btn-primary !px-6 !py-2.5 whitespace-nowrap">
             Get in Touch
           </a>
 
