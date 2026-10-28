@@ -6,58 +6,58 @@
 
 @layer base {
   :root {
-    /* Dark editorial theme with restrained crimson accents */
-    color-scheme: dark;
-    --background: 220 6% 9%;
-    --foreground: 0 0% 95%;
+    /* White editorial theme with restrained crimson accents */
+    color-scheme: light;
+    --background: 0 0% 100%;
+    --foreground: 220 14% 11%;
 
-    --card: 220 5% 13%;
-    --card-foreground: 0 0% 95%;
+    --card: 220 20% 97%;
+    --card-foreground: 220 14% 11%;
 
-    --popover: 220 5% 13%;
-    --popover-foreground: 0 0% 95%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 14% 11%;
 
-    --primary: 350 75% 44%;
+    --primary: 350 72% 42%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 220 5% 12%;
-    --secondary-foreground: 0 0% 95%;
+    --secondary: 220 18% 96%;
+    --secondary-foreground: 220 14% 11%;
 
-    --muted: 220 5% 17%;
-    --muted-foreground: 220 4% 70%;
+    --muted: 220 15% 93%;
+    --muted-foreground: 220 8% 40%;
 
     /* Accent: crimson */
-    --accent: 350 78% 68%;
+    --accent: 350 72% 45%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 70% 45%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 220 4% 24%;
-    --input: 220 4% 24%;
-    --ring: 350 78% 68%;
+    --border: 220 12% 88%;
+    --input: 220 12% 88%;
+    --ring: 350 72% 45%;
 
     --radius: 0.75rem;
 
     /* Custom tokens (kept for existing class names) */
-    --signature-red: 350 78% 68%;
-    --signature-red-light: 350 70% 75%;
-    --deep-black: 220 6% 7%;
-    --charcoal: 220 5% 11%;
-    --silver: 220 4% 70%;
-    --navy: 220 6% 9%;
-    --gold: 350 78% 68%;
-    --primary-hover: 350 75% 38%;
-    --shadow-card: 0 12px 40px -16px hsl(var(--deep-black) / 0.45);
+    --signature-red: 350 72% 45%;
+    --signature-red-light: 350 65% 58%;
+    --deep-black: 220 14% 10%;
+    --charcoal: 220 18% 96%;
+    --silver: 220 8% 40%;
+    --navy: 220 14% 11%;
+    --gold: 350 72% 45%;
+    --primary-hover: 350 72% 34%;
+    --shadow-card: 0 12px 40px -18px hsl(220 25% 25% / 0.16);
 
-    --sidebar-background: 220 5% 12%;
-    --sidebar-foreground: 0 0% 95%;
-    --sidebar-primary: 350 75% 44%;
+    --sidebar-background: 220 18% 96%;
+    --sidebar-foreground: 220 14% 11%;
+    --sidebar-primary: 350 72% 42%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 220 5% 17%;
-    --sidebar-accent-foreground: 0 0% 95%;
-    --sidebar-border: 220 4% 24%;
-    --sidebar-ring: 350 78% 68%;
+    --sidebar-accent: 220 15% 93%;
+    --sidebar-accent-foreground: 220 14% 11%;
+    --sidebar-border: 220 12% 88%;
+    --sidebar-ring: 350 72% 45%;
   }
 }
 

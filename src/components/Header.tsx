@@ -1,7 +1,7 @@
  import { useState, useEffect } from "react";
  import { motion } from "framer-motion";
  import { Menu, X } from "lucide-react";
- import monogram from "@/assets/ma-monogram.png";
+ import monogram from "@/assets/ma-monogram-ink.png";
  
  const navLinks = [
    { href: "#about", label: "About" },
@@ -34,7 +34,7 @@
        transition={{ duration: 0.6 }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           isScrolled
-           ? "bg-background/95 backdrop-blur-md border-b border-border"
+           ? "bg-background border-b border-border"
             : "bg-gradient-to-l from-background via-background/85 to-transparent"
         }`}
      >
@@ -56,7 +56,7 @@
          </div>
          <nav className="flex items-center justify-between h-16">
            <a href="#" className="flex items-center gap-3">
-             <img src={monogram} alt="MA monogram" className="w-10 h-10 object-contain" />
+             <img src={monogram} alt="MA monogram" className="w-10 h-10 object-contain" width={40} height={40} loading="lazy" />
              <span className="text-sm font-light uppercase tracking-[0.35em] text-foreground">
                Miracle Agholor
              </span>
