@@ -33,21 +33,34 @@ export const Hero = () => {
           className="max-w-xl"
         >
           <h1 className="mb-8 text-4xl font-semibold leading-[1.12] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
-            Inside the Mind of Miracle Agholor
+            Engineering Intelligence. Building the Future.
           </h1>
 
-          <blockquote className="mb-8 text-xl leading-relaxed text-foreground/90 sm:text-2xl">
-            “Intelligence should be sovereign, resilient and built to serve
-            people. That is the work I have committed my life to.”
-            <footer className="mt-3 text-lg text-muted-foreground">
-              Miracle Agholor, Founder &amp; CEO, VizionMinds Technology Group
-            </footer>
-          </blockquote>
-
-          <p className="mb-10 text-base leading-relaxed text-muted-foreground sm:text-lg">
-            AI engineer, consulting expert, published author and keynote speaker. Read about his
-            journey below.
+          <p className="mb-8 text-base leading-relaxed text-muted-foreground sm:text-lg">
+            Miracle Agholor is an AI engineer, consulting expert, published
+            author and keynote speaker, and the Founder and CEO of VizionMinds
+            Technology Group, a deep technology company advancing sovereign,
+            intelligent systems.
           </p>
+
+          <div className="mb-10 space-y-5 text-base leading-relaxed text-muted-foreground sm:text-lg">
+            <p>
+              <span className="font-semibold text-foreground">Engineer.</span>{" "}
+              Designs AI and agentic systems across communications, space,
+              energy, health, defense and agriculture.
+            </p>
+            <p>
+              <span className="font-semibold text-foreground">Trusted.</span>{" "}
+              Serves on the IEEE P3718 expert team shaping global hardware
+              security standards, and advises organizations as a consulting AI
+              engineer.
+            </p>
+            <p>
+              <span className="font-semibold text-foreground">Heard.</span>{" "}
+              Keynotes and panels from European Microwave Week to Innovate UK
+              BridgeAI, featured on Channels TV, BusinessDay and Daily Trust.
+            </p>
+          </div>
 
           <div className="flex flex-col gap-4 sm:flex-row">
             <a
