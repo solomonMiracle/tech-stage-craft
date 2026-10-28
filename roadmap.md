@@ -11,3 +11,4 @@
 - [x] Improve logo visibility in website icons and replace search and sharing descriptions with a short professional biography.
 - [x] Switch the whole site to a white background theme and verify every section, the nav bar and the phone hero.
 - [x] Swap the hero section photo for the new conference speaking picture and verify framing on desktop and phone.
+- [x] Return the hero section to the lectern keynote picture and verify framing on desktop and phone.
