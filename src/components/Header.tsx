@@ -111,7 +111,7 @@ export const Header = () => {
                   {link.label}
                   <span
                     aria-hidden="true"
-                    className={`absolute -bottom-1.5 left-0 h-[2px] rounded-full bg-accent transition-all duration-300 ${
+                    className={`absolute -bottom-2 left-0 h-[2px] rounded-full bg-accent transition-all duration-300 ${
                       activeSection === link.href ? "w-full" : "w-0 group-hover:w-full"
                     }`}
                   />
@@ -120,7 +120,10 @@ export const Header = () => {
             ))}
           </ul>
 
-          <a href="#contact" className="hidden md:inline-flex btn-primary !px-6 !py-2.5 whitespace-nowrap">
+          <a
+            href="#contact"
+            className="hidden md:inline-flex btn-primary !px-6 !py-2.5 !text-[12px] !tracking-[0.1em] whitespace-nowrap"
+          >
             Get in Touch
           </a>
 
@@ -151,7 +154,7 @@ export const Header = () => {
                     <a
                       href={link.href}
                       onClick={() => setIsMobileMenuOpen(false)}
-                      className={`flex items-center justify-between px-4 py-3.5 text-sm font-medium transition-colors ${
+                      className={`flex items-center justify-between px-4 py-3.5 text-[13px] font-semibold uppercase tracking-[0.12em] transition-colors ${
                         activeSection === link.href
                           ? "text-foreground"
                           : "text-muted-foreground hover:text-foreground"
