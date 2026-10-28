@@ -1,7 +1,7 @@
  import { useState, useEffect } from "react";
  import { motion } from "framer-motion";
  import { Menu, X } from "lucide-react";
- import monogram from "@/assets/ma-monogram.png";
+ import monogram from "@/assets/ma-monogram-ink.png";
  
  const navLinks = [
    { href: "#about", label: "About" },

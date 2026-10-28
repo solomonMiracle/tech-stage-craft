@@ -16,7 +16,7 @@ const workLinks = [
 ];
 
 export const Footer = () => (
-  <footer id="contact" className="bg-charcoal text-foreground scroll-mt-24 py-16 sm:py-20 lg:pt-24 lg:pb-10">
+  <footer id="contact" className="bg-secondary text-foreground scroll-mt-24 py-16 sm:py-20 lg:pt-24 lg:pb-10">
     <div className="section-container">
       <div className="grid gap-y-12 gap-x-10 lg:grid-cols-2 lg:gap-x-20">
         <div className="min-w-0">
