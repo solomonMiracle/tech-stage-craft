@@ -20,12 +20,12 @@ export const Hero = () => {
           alt="Miracle Agholor delivering a keynote"
           className="h-full w-full object-cover object-top"
         />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background lg:hidden" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-44 bg-gradient-to-b from-transparent to-background lg:hidden" />
         <div className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-background via-background/40 to-transparent lg:block" />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 hidden h-40 bg-gradient-to-b from-transparent to-background lg:block" />
       </motion.div>
 
-      <div className="section-container relative z-10 -mt-24 pb-16 lg:mt-0 lg:flex lg:min-h-[92vh] lg:items-center lg:pb-0 lg:pt-28">
+      <div className="section-container relative z-10 pb-16 pt-12 lg:mt-0 lg:flex lg:min-h-[92vh] lg:items-center lg:pb-0 lg:pt-28">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
