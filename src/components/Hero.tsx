@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Play } from "lucide-react";
-import heroPortrait from "@/assets/IMG-20260803-WA0019.jpg";
+import heroPortrait from "@/assets/IMG-20260818-WA0011-3.jpg";
 
 const TV_LINK =
   "https://www.linkedin.com/posts/miracleagholor-tech_artificial-intelligence-and-the-future-of-activity-7425837007861485568-RCbn";
@@ -17,8 +17,8 @@ export const Hero = () => {
       >
         <img
           src={heroPortrait}
-          alt="Miracle Agholor delivering a keynote"
-          className="h-full w-full object-cover object-top"
+          alt="Miracle Agholor presenting with a microphone at a conference"
+          className="h-full w-full object-cover object-top lg:object-[67%_top]"
         />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-44 bg-gradient-to-b from-transparent to-background lg:hidden" />
         <div className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-background via-background/40 to-transparent lg:block" />
