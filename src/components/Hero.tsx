@@ -1,69 +1,62 @@
-import { motion } from "framer-motion";
-import { Play } from "lucide-react";
+import { motion, useReducedMotion } from "framer-motion";
+import { ArrowUpRight, Play } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import heroPortrait from "@/assets/IMG-20260803-WA0019.jpg";
 
 const TV_LINK =
   "https://www.linkedin.com/posts/miracleagholor-tech_artificial-intelligence-and-the-future-of-activity-7425837007861485568-RCbn";
 
 export const Hero = () => {
+  const reduceMotion = useReducedMotion();
   return (
-    <section className="relative overflow-hidden bg-background pt-20 lg:pt-0">
+    <section aria-label="Introducing Miracle Agholor" className="relative isolate overflow-hidden bg-background pt-16 lg:pt-0">
       {/* Photo: full width on mobile fading down, right half on desktop fading left */}
       <motion.div
-        initial={{ opacity: 0 }}
+        initial={reduceMotion ? false : { opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 1.2 }}
-        className="relative h-[52vh] min-h-[340px] w-full lg:absolute lg:inset-y-0 lg:right-0 lg:h-full lg:w-[58%]"
+        className="relative h-[320px] w-full sm:h-[420px] lg:absolute lg:inset-y-0 lg:right-0 lg:h-full lg:w-[60%]"
       >
         <img
           src={heroPortrait}
           alt="Miracle Agholor presenting with a microphone at a conference"
-          className="h-full w-full object-cover object-top lg:object-[33%_top]"
+          className="h-full w-full object-cover object-[33%_top]"
+          fetchPriority="high"
         />
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-44 bg-gradient-to-b from-transparent to-background lg:hidden" />
-        <div className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-background via-background/40 to-transparent lg:block" />
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 hidden h-40 bg-gradient-to-b from-transparent to-background lg:block" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-b from-transparent to-background lg:hidden" />
+        <div className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-background via-background/65 to-transparent lg:block" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 hidden h-28 bg-gradient-to-b from-transparent to-background lg:block" />
       </motion.div>
 
-      <div className="section-container relative z-10 pb-16 pt-12 lg:mt-0 lg:flex lg:min-h-[92vh] lg:items-center lg:pb-0 lg:pt-28">
+      <div className="section-container relative z-10 -mt-7 pb-14 lg:mt-0 lg:flex lg:min-h-[820px] lg:items-center lg:pb-20 lg:pt-40">
         <motion.div
-          initial={{ opacity: 0, y: 24 }}
+          initial={reduceMotion ? false : { opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.3 }}
-          className="max-w-xl"
+          className="max-w-2xl lg:max-w-[600px]"
         >
-          <motion.p
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.15 }}
-            className="mb-5 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.22em] text-muted-foreground"
-          >
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-            AI Engineer · Consultant · Speaker
-          </motion.p>
-
-          <h1 className="mb-7 text-4xl font-semibold leading-[1.08] tracking-tight text-foreground sm:text-5xl lg:text-[4.2rem]">
-            Engineering Intelligence.{" "}
-            <span className="text-accent">Building the Future.</span>
+          <h1 className="mb-7 text-[32px] font-extrabold leading-[1.15] tracking-normal text-foreground sm:text-5xl lg:text-[48px] xl:text-[52px]">
+            <span className="block">Engineering Intelligence.</span>
+            <span className="block">Building the Future.</span>
           </h1>
 
           <motion.p
-            initial={{ opacity: 0, y: 16 }}
+            initial={reduceMotion ? false : { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.45 }}
-            className="mb-8 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg"
+            className="mb-8 max-w-xl text-lg font-normal leading-[1.65] tracking-normal text-foreground/80 sm:text-xl"
           >
-            Miracle Agholor is an AI engineer, consulting expert, published
-            author and keynote speaker, and the Founder and CEO of VizionMinds
-            Technology Group, a deep technology company advancing sovereign,
-            intelligent systems.
+            Miracle Agholor is an AI engineer, consultant, published author and
+            keynote speaker. As Founder and CEO of VizionMinds Technology Group,
+            he builds intelligent systems and advises organizations on AI,
+            secure infrastructure and data sovereignty.
           </motion.p>
 
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={reduceMotion ? false : { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.6 }}
-            className="mb-10 space-y-4 border-l-2 border-accent/60 pl-5 text-base leading-relaxed text-muted-foreground"
+            className="mb-8 max-w-xl space-y-5 text-base leading-relaxed tracking-normal text-foreground/80 sm:text-lg"
           >
             <p>
               <span className="font-semibold text-foreground">Engineer.</span>{" "}
@@ -84,25 +77,30 @@ export const Hero = () => {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={reduceMotion ? false : { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.75 }}
-            className="flex flex-col gap-4 sm:flex-row"
+            className="flex flex-wrap items-center gap-x-6 gap-y-3"
           >
+            <Button asChild variant="outline" className="h-14 rounded-full border-foreground/30 bg-background pl-6 pr-2 text-base font-semibold hover:border-foreground hover:bg-secondary hover:text-foreground">
             <a
               href={TV_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-between gap-5 rounded-full border border-foreground/40 py-2.5 pl-7 pr-2.5 text-base font-semibold text-foreground transition-colors hover:border-foreground"
+              className="gap-5"
             >
               Watch TV Interview
               <span className="flex h-10 w-10 items-center justify-center rounded-full bg-foreground text-background">
                 <Play className="h-4 w-4 fill-current" />
               </span>
             </a>
-            <a href="#contact" className="btn-primary">
+            </Button>
+            <Button asChild variant="link" className="h-12 px-0 text-sm font-semibold text-foreground underline-offset-4">
+            <a href="#contact">
               Book Miracle to Speak
+               <ArrowUpRight aria-hidden="true" />
             </a>
+            </Button>
           </motion.div>
         </motion.div>
       </div>
