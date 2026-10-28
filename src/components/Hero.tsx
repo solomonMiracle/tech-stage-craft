@@ -103,7 +103,7 @@ export const Hero = () => {
             <a href="#contact" className="btn-primary">
               Book Miracle to Speak
             </a>
-          </div>
+          </motion.div>
         </motion.div>
       </div>
     </section>
