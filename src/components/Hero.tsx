@@ -32,18 +32,39 @@ export const Hero = () => {
           transition={{ duration: 0.8, delay: 0.3 }}
           className="max-w-xl"
         >
-          <h1 className="mb-8 text-4xl font-semibold leading-[1.12] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
-            Engineering Intelligence. Building the Future.
+          <motion.p
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.15 }}
+            className="mb-5 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.22em] text-muted-foreground"
+          >
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+            AI Engineer · Consultant · Speaker
+          </motion.p>
+
+          <h1 className="mb-7 text-4xl font-semibold leading-[1.08] tracking-tight text-foreground sm:text-5xl lg:text-[4.2rem]">
+            Engineering Intelligence.{" "}
+            <span className="text-accent">Building the Future.</span>
           </h1>
 
-          <p className="mb-8 text-base leading-relaxed text-muted-foreground sm:text-lg">
+          <motion.p
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.45 }}
+            className="mb-8 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg"
+          >
             Miracle Agholor is an AI engineer, consulting expert, published
             author and keynote speaker, and the Founder and CEO of VizionMinds
             Technology Group, a deep technology company advancing sovereign,
             intelligent systems.
-          </p>
+          </motion.p>
 
-          <div className="mb-10 space-y-5 text-base leading-relaxed text-muted-foreground sm:text-lg">
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.6 }}
+            className="mb-10 space-y-4 border-l-2 border-accent/60 pl-5 text-base leading-relaxed text-muted-foreground"
+          >
             <p>
               <span className="font-semibold text-foreground">Engineer.</span>{" "}
               Designs AI and agentic systems across communications, space,
@@ -60,9 +81,14 @@ export const Hero = () => {
               Keynotes and panels from European Microwave Week to Innovate UK
               BridgeAI, featured on Channels TV, BusinessDay and Daily Trust.
             </p>
-          </div>
+          </motion.div>
 
-          <div className="flex flex-col gap-4 sm:flex-row">
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.75 }}
+            className="flex flex-col gap-4 sm:flex-row"
+          >
             <a
               href={TV_LINK}
               target="_blank"
@@ -77,7 +103,7 @@ export const Hero = () => {
             <a href="#contact" className="btn-primary">
               Book Miracle to Speak
             </a>
-          </div>
+          </motion.div>
         </motion.div>
       </div>
     </section>
