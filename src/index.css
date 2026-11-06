@@ -6,25 +6,25 @@
 
 @layer base {
   :root {
-    /* Warm yellow editorial theme with restrained crimson accents */
+    /* Warm grey and butter yellow editorial theme with restrained crimson accents */
     color-scheme: light;
-    --background: 50 100% 96%;
-    --foreground: 38 22% 11%;
+    --background: 48 22% 95%;
+    --foreground: 38 18% 11%;
 
-    --card: 48 100% 90%;
-    --card-foreground: 38 22% 11%;
+    --card: 48 55% 89%;
+    --card-foreground: 38 18% 11%;
 
-    --popover: 50 100% 97%;
-    --popover-foreground: 38 22% 11%;
+    --popover: 48 35% 97%;
+    --popover-foreground: 38 18% 11%;
 
     --primary: 350 70% 38%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 48 96% 91%;
-    --secondary-foreground: 38 22% 11%;
+    --secondary: 47 52% 90%;
+    --secondary-foreground: 38 18% 11%;
 
-    --muted: 46 70% 83%;
-    --muted-foreground: 38 10% 36%;
+    --muted: 45 26% 84%;
+    --muted-foreground: 40 8% 37%;
 
     /* Accent: crimson */
     --accent: 350 72% 42%;
@@ -33,8 +33,8 @@
     --destructive: 0 70% 45%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 44 55% 76%;
-    --input: 44 55% 76%;
+    --border: 44 20% 78%;
+    --input: 44 20% 78%;
     --ring: 350 72% 42%;
 
     --radius: 0.75rem;
@@ -42,21 +42,21 @@
     /* Custom tokens (kept for existing class names) */
     --signature-red: 350 72% 42%;
     --signature-red-light: 350 65% 55%;
-    --deep-black: 38 22% 10%;
-    --charcoal: 48 96% 91%;
-    --silver: 38 10% 36%;
-    --navy: 38 22% 11%;
+    --deep-black: 38 18% 10%;
+    --charcoal: 47 52% 90%;
+    --silver: 40 8% 37%;
+    --navy: 38 18% 11%;
     --gold: 42 92% 42%;
     --primary-hover: 350 70% 30%;
     --shadow-card: 0 12px 40px -18px hsl(38 45% 25% / 0.22);
 
-    --sidebar-background: 48 96% 91%;
-    --sidebar-foreground: 38 22% 11%;
+    --sidebar-background: 47 52% 90%;
+    --sidebar-foreground: 38 18% 11%;
     --sidebar-primary: 350 70% 38%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 46 70% 83%;
-    --sidebar-accent-foreground: 38 22% 11%;
-    --sidebar-border: 44 55% 76%;
+    --sidebar-accent: 45 26% 84%;
+    --sidebar-accent-foreground: 38 18% 11%;
+    --sidebar-border: 44 20% 78%;
     --sidebar-ring: 350 72% 42%;
   }
 }
