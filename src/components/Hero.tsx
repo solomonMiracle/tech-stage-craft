@@ -9,7 +9,7 @@ const TV_LINK =
 export const Hero = () => {
   const reduceMotion = useReducedMotion();
   return (
-    <section aria-label="Introducing Miracle Agholor" className="relative isolate overflow-hidden bg-background pt-16 lg:pt-0">
+    <section aria-label="Introducing Miracle Agholor" className="relative isolate overflow-hidden bg-background pt-20 lg:pt-0">
       {/* Photo: full width on mobile fading down, right half on desktop fading left */}
       <motion.div
         initial={reduceMotion ? false : { opacity: 0 }}

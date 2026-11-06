@@ -1,16 +1,16 @@
 import { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { Menu, X } from "lucide-react";
-import monogram from "@/assets/ma-monogram-ink.png";
+import { Button } from "@/components/ui/button";
 
 const navLinks = [
-  { href: "#about", label: "About" },
-  { href: "#journey", label: "Journey" },
-  { href: "#company", label: "VizionMinds" },
-  { href: "#expertise", label: "Expertise" },
+  { href: "#about", label: "About Miracle" },
+  { href: "#journey", label: "My Story" },
+  { href: "#company", label: "Our Team" },
+  { href: "#expertise", label: "AI Expertise" },
   { href: "#consulting", label: "Consulting" },
   { href: "#speaking", label: "Speaking" },
-  { href: "#moments", label: "Moments" },
+  { href: "#moments", label: "Photo Gallery" },
   { href: "#publications", label: "Publications" },
   { href: "#contact", label: "Contact" },
 ];
@@ -19,6 +19,15 @@ export const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("");
+  const reduceMotion = useReducedMotion();
+
+  useEffect(() => {
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setIsMobileMenuOpen(false);
+    };
+    window.addEventListener("keydown", closeOnEscape);
+    return () => window.removeEventListener("keydown", closeOnEscape);
+  }, []);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -42,15 +51,15 @@ export const Header = () => {
 
   return (
     <motion.header
-      initial={{ y: -100 }}
+      initial={reduceMotion ? false : { y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.6 }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? "bg-background border-b border-border shadow-[0_10px_30px_-24px_hsl(var(--foreground)/0.25)]"
+          ? "bg-background border-b border-border"
           : isMobileMenuOpen
             ? "bg-background"
-            : "bg-gradient-to-l from-background via-background/85 to-transparent"
+             : "bg-background"
       }`}
     >
       <div className="section-container">
@@ -79,82 +88,50 @@ export const Header = () => {
 
         <nav
           className={`flex items-center justify-between transition-all duration-300 ${
-            isScrolled ? "h-14" : "h-16 md:h-20"
+             isScrolled ? "h-20" : "h-20 md:h-24"
           }`}
         >
-          <a href="#" className="flex items-center gap-3" onClick={() => setIsMobileMenuOpen(false)}>
-            <img
-              src={monogram}
-              alt="MA monogram"
-              className="w-10 h-10 object-contain"
-              width={40}
-              height={40}
-              loading="lazy"
-            />
-            <span className="whitespace-nowrap text-[12px] font-semibold uppercase tracking-[0.22em] text-foreground">
+          <a href="#" className="flex min-w-0 flex-col gap-1 text-foreground" onClick={() => setIsMobileMenuOpen(false)}>
+            <span className="text-base font-extrabold uppercase tracking-normal sm:text-2xl">
               Miracle Agholor
+            </span>
+            <span className="text-[10px] font-medium uppercase tracking-normal text-muted-foreground sm:text-xs">
+              AI Engineer | Consultant | Speaker
             </span>
           </a>
 
-          {/* Desktop Navigation */}
-          <ul className="hidden md:flex items-center gap-5 xl:gap-6 whitespace-nowrap">
-            {navLinks.map((link) => (
-              <li key={link.href}>
-                <a
-                  href={link.href}
-                  className={`group relative inline-block text-[11px] font-bold uppercase tracking-[0.1em] transition-colors duration-300 ${
-                    activeSection === link.href
-                      ? "text-foreground"
-                      : "text-muted-foreground hover:text-foreground"
-                  }`}
-                >
-                  {link.label}
-                  <span
-                    aria-hidden="true"
-                    className={`absolute -bottom-2 left-0 h-[2px] rounded-full bg-accent transition-all duration-300 ${
-                      activeSection === link.href ? "w-full" : "w-0 group-hover:w-full"
-                    }`}
-                  />
-                </a>
-              </li>
-            ))}
-          </ul>
-
-          <a
-            href="#contact"
-            className="hidden md:inline-flex btn-primary !px-6 !py-2.5 !text-[12px] !tracking-[0.1em] whitespace-nowrap"
-          >
-            Get in Touch
-          </a>
-
-          {/* Mobile Menu Button */}
-          <button
-            className="md:hidden text-foreground p-2"
+          <Button
+            variant="ghost"
+            className="ml-3 h-11 shrink-0 gap-2 px-2 text-base font-semibold text-foreground hover:bg-secondary hover:text-foreground sm:px-4 [&_svg]:size-5"
             aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
             aria-expanded={isMobileMenuOpen}
+            aria-controls="main-menu"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
-            {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-          </button>
+            {isMobileMenuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
+            <span>{isMobileMenuOpen ? "Close" : "Menu"}</span>
+          </Button>
         </nav>
 
         {/* Mobile Navigation */}
         <AnimatePresence>
           {isMobileMenuOpen && (
             <motion.div
-              initial={{ opacity: 0, height: 0 }}
+              id="main-menu"
+              initial={reduceMotion ? false : { opacity: 0, height: 0 }}
               animate={{ opacity: 1, height: "auto" }}
               exit={{ opacity: 0, height: 0 }}
-              transition={{ duration: 0.25 }}
-              className="md:hidden overflow-hidden bg-background border-t border-border"
+              transition={{ duration: reduceMotion ? 0 : 0.25 }}
+              className="overflow-hidden bg-background"
             >
-              <ul className="py-2">
+              <ul className="grid max-h-[calc(100dvh-140px)] grid-cols-1 overflow-y-auto pb-6 pt-2 md:grid-cols-3 md:gap-x-8">
                 {navLinks.map((link) => (
-                  <li key={link.href} className="border-b border-border/60 last:border-b-0">
+                  <li key={link.href}>
                     <a
                       href={link.href}
                       onClick={() => setIsMobileMenuOpen(false)}
-                      className={`flex items-center justify-between px-4 py-3.5 text-[13px] font-semibold uppercase tracking-[0.12em] transition-colors ${
+                      aria-current={activeSection === link.href ? "location" : undefined}
+                      className={`flex items-center justify-between py-3 text-base font-semibold tracking-normal transition-colors md:py-4 md:text-lg ${
                         activeSection === link.href
                           ? "text-foreground"
                           : "text-muted-foreground hover:text-foreground"
@@ -171,13 +148,14 @@ export const Header = () => {
                   </li>
                 ))}
                 <li className="px-4 py-4">
+                  <Button asChild className="rounded-full">
                   <a
                     href="#contact"
                     onClick={() => setIsMobileMenuOpen(false)}
-                    className="btn-primary w-full text-center"
                   >
                     Get in Touch
                   </a>
+                  </Button>
                 </li>
               </ul>
             </motion.div>

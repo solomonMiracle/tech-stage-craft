@@ -14,3 +14,4 @@
 - [x] Return the hero section to the lectern keynote picture and verify framing on desktop and phone.
 - [x] Redevelop the hero using the Jason Dorsey reference and verify photo framing, text hierarchy and links on desktop and phone.
 - [x] Refine navbar typography: letterspaced small caps links, tightened wordmark, polished contact line, pill and mobile menu.
+- [x] Match the supplied navigation reference with a prominent name, role labels and a clearly named Menu; verify links and layouts.
