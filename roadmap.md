@@ -15,3 +15,4 @@
 - [x] Redevelop the hero using the Jason Dorsey reference and verify photo framing, text hierarchy and links on desktop and phone.
 - [x] Refine navbar typography: letterspaced small caps links, tightened wordmark, polished contact line, pill and mobile menu.
 - [x] Match the supplied navigation reference with a prominent name, role labels and a clearly named Menu; verify links and layouts.
+- [x] Switch the whole site to a warm yellow background theme and verify every section, the nav bar and the phone hero.
