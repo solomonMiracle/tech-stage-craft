@@ -76,46 +76,46 @@ export const Consulting = () => {
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6 }}
           >
-            <span className="text-sm font-medium text-accent uppercase tracking-widest">
+            <span className="text-sm font-medium text-primary uppercase tracking-widest">
               Consulting
             </span>
-            <h2 className="text-4xl sm:text-5xl font-extrabold text-foreground mt-4 mb-8 tracking-tight">
+            <h2 className="text-4xl sm:text-5xl font-extrabold text-card-foreground mt-4 mb-8 tracking-tight">
               Counsel from an
               <br />
-              AI <span className="text-accent">engineer.</span>
+              AI <span className="text-primary">engineer.</span>
             </h2>
 
-            <p className="text-lg text-muted-foreground leading-relaxed mb-5">
+            <p className="text-lg text-card-foreground/70 leading-relaxed mb-5">
               Alongside my work as{" "}
-              <strong className="text-foreground font-semibold">
+              <strong className="text-card-foreground font-semibold">
                 Founder &amp; CEO of VizionMinds Technology Group
               </strong>
               , I work as an{" "}
-              <strong className="text-foreground font-semibold">
+              <strong className="text-card-foreground font-semibold">
                 independent consulting expert and AI engineer
               </strong>
               . Organizations engage me when they need a clear technical read
               on artificial intelligence, agentic systems, secure
               infrastructure, and data sovereignty.
             </p>
-            <p className="text-lg text-muted-foreground leading-relaxed mb-10">
+            <p className="text-lg text-card-foreground/70 leading-relaxed mb-10">
               I advise boards, engineering leaders, investors, and research
               teams. Engagements are scoped tightly, delivered with written
               findings, and designed so your team can carry the work forward
               without me.
             </p>
 
-            <div className="border-t border-border">
-              <h3 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground pt-6 pb-4">
+            <div className="border-t border-card-foreground/15">
+              <h3 className="text-xs font-semibold uppercase tracking-widest text-card-foreground/70 pt-6 pb-4">
                 Who engages me
               </h3>
               <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-3">
                 {clients.map((client) => (
                   <li
                     key={client}
-                    className="text-sm text-foreground leading-relaxed flex items-baseline gap-3"
+                    className="text-sm text-card-foreground leading-relaxed flex items-baseline gap-3"
                   >
-                    <span className="h-px w-6 bg-accent/70 flex-shrink-0 translate-y-[-0.45rem]" />
+                    <span className="h-px w-6 bg-primary/70 flex-shrink-0 translate-y-[-0.45rem]" />
                     {client}
                   </li>
                 ))}
@@ -128,7 +128,7 @@ export const Consulting = () => {
               </a>
               <a
                 href="mailto:miracle.agholor@viziontechnology.com"
-                className="btn-outline-light"
+                className="btn-outline-dark"
               >
                 Email Directly
               </a>
@@ -140,27 +140,27 @@ export const Consulting = () => {
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            <h3 className="text-3xl sm:text-4xl font-extrabold text-foreground mb-5">
+            <h3 className="text-3xl sm:text-4xl font-extrabold text-card-foreground mb-5">
               Areas of Advice
             </h3>
-            <p className="text-lg text-muted-foreground leading-relaxed mb-8">
+            <p className="text-lg text-card-foreground/70 leading-relaxed mb-8">
               Each engagement begins with your decision, not with a product.
             </p>
-            <div className="border-t border-border">
+            <div className="border-t border-card-foreground/15">
               {engagements.map((area, index) => (
                 <div
                   key={area.title}
-                  className="py-6 px-1 border-b border-border last:border-b-0"
+                  className="py-6 px-1 border-b border-card-foreground/15 last:border-b-0"
                 >
                   <div className="flex items-baseline gap-4 mb-2">
-                    <span className="text-sm font-semibold text-muted-foreground/60 tabular-nums">
+                    <span className="text-sm font-semibold text-card-foreground/50 tabular-nums">
                       {String(index + 1).padStart(2, "0")}
                     </span>
-                    <h3 className="text-xl font-bold text-foreground">
+                    <h3 className="text-xl font-bold text-card-foreground">
                       {area.title}
                     </h3>
                   </div>
-                  <p className="text-muted-foreground leading-relaxed pl-9">
+                  <p className="text-card-foreground/70 leading-relaxed pl-9">
                     {area.description}
                   </p>
                 </div>
@@ -173,29 +173,29 @@ export const Consulting = () => {
           initial={{ opacity: 0, y: 24 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="mt-20 lg:mt-28 border-t border-border pt-10"
+          className="mt-20 lg:mt-28 border-t border-card-foreground/15 pt-10"
         >
           <div className="flex items-end justify-between gap-6 mb-10">
-            <h3 className="text-2xl sm:text-3xl font-extrabold text-foreground tracking-tight">
+            <h3 className="text-2xl sm:text-3xl font-extrabold text-card-foreground tracking-tight">
               How engagements run
             </h3>
             <a
               href="#contact"
-              className="hidden sm:inline-flex items-center gap-2 text-sm font-semibold text-accent hover:underline underline-offset-4"
+              className="hidden sm:inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline underline-offset-4"
             >
               Start a conversation <ArrowUpRight size={16} />
             </a>
           </div>
           <div className="grid md:grid-cols-3 gap-x-10 gap-y-8">
             {process.map((item) => (
-              <div key={item.step} className="border-t border-border pt-5">
-                <span className="text-sm font-semibold text-accent tabular-nums">
+              <div key={item.step} className="border-t border-card-foreground/15 pt-5">
+                <span className="text-sm font-semibold text-primary tabular-nums">
                   {item.step}
                 </span>
-                <h4 className="text-lg font-bold text-foreground mt-2 mb-2">
+                <h4 className="text-lg font-bold text-card-foreground mt-2 mb-2">
                   {item.title}
                 </h4>
-                <p className="text-muted-foreground leading-relaxed">
+                <p className="text-card-foreground/70 leading-relaxed">
                   {item.description}
                 </p>
               </div>

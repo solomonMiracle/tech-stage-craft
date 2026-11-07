@@ -6,58 +6,58 @@
 
 @layer base {
   :root {
-    /* Warm grey and butter yellow editorial theme with restrained crimson accents */
-    color-scheme: light;
-    --background: 48 22% 95%;
-    --foreground: 38 18% 11%;
+    /* Dark warm grey primary background with butter yellow sections and crimson accents */
+    color-scheme: dark;
+    --background: 40 6% 13%;
+    --foreground: 45 30% 94%;
 
-    --card: 48 55% 89%;
+    --card: 46 48% 88%;
     --card-foreground: 38 18% 11%;
 
-    --popover: 48 35% 97%;
-    --popover-foreground: 38 18% 11%;
+    --popover: 40 8% 17%;
+    --popover-foreground: 45 30% 94%;
 
-    --primary: 350 70% 38%;
+    --primary: 350 72% 55%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 47 52% 90%;
+    --secondary: 46 48% 88%;
     --secondary-foreground: 38 18% 11%;
 
-    --muted: 45 26% 84%;
-    --muted-foreground: 40 8% 37%;
+    --muted: 44 18% 80%;
+    --muted-foreground: 42 10% 62%;
 
-    /* Accent: crimson */
-    --accent: 350 72% 42%;
+    /* Accent: crimson, lifted for dark backgrounds */
+    --accent: 350 78% 62%;
     --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 70% 45%;
+    --destructive: 0 70% 55%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 44 20% 78%;
-    --input: 44 20% 78%;
-    --ring: 350 72% 42%;
+    --border: 40 8% 26%;
+    --input: 40 8% 26%;
+    --ring: 350 78% 62%;
 
     --radius: 0.75rem;
 
     /* Custom tokens (kept for existing class names) */
-    --signature-red: 350 72% 42%;
-    --signature-red-light: 350 65% 55%;
-    --deep-black: 38 18% 10%;
-    --charcoal: 47 52% 90%;
-    --silver: 40 8% 37%;
-    --navy: 38 18% 11%;
-    --gold: 42 92% 42%;
-    --primary-hover: 350 70% 30%;
-    --shadow-card: 0 12px 40px -18px hsl(38 45% 25% / 0.22);
+    --signature-red: 350 78% 62%;
+    --signature-red-light: 350 70% 72%;
+    --deep-black: 40 6% 10%;
+    --charcoal: 46 48% 88%;
+    --silver: 42 10% 62%;
+    --navy: 45 30% 94%;
+    --gold: 42 92% 55%;
+    --primary-hover: 350 72% 48%;
+    --shadow-card: 0 12px 40px -18px hsl(0 0% 0% / 0.5);
 
-    --sidebar-background: 47 52% 90%;
+    --sidebar-background: 46 48% 88%;
     --sidebar-foreground: 38 18% 11%;
     --sidebar-primary: 350 70% 38%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 45 26% 84%;
+    --sidebar-accent: 44 18% 80%;
     --sidebar-accent-foreground: 38 18% 11%;
-    --sidebar-border: 44 20% 78%;
-    --sidebar-ring: 350 72% 42%;
+    --sidebar-border: 40 8% 26%;
+    --sidebar-ring: 350 78% 62%;
   }
 }
 
@@ -127,6 +127,20 @@
     border-color: hsl(var(--foreground));
     background: hsl(var(--foreground));
     color: hsl(var(--background));
+  }
+
+  /* Outline button for butter yellow (light) sections */
+  .btn-outline-dark {
+    @apply inline-flex items-center justify-center rounded-full px-7 py-3.5 text-sm font-semibold tracking-wide transition-all duration-300 border;
+    border-color: hsl(var(--card-foreground) / 0.35);
+    color: hsl(var(--card-foreground));
+    background: transparent;
+  }
+
+  .btn-outline-dark:hover {
+    border-color: hsl(var(--card-foreground));
+    background: hsl(var(--card-foreground));
+    color: hsl(var(--card));
   }
 
   .divider-red {

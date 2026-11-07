@@ -17,3 +17,4 @@
 - [x] Match the supplied navigation reference with a prominent name, role labels and a clearly named Menu; verify links and layouts.
 - [x] Switch the whole site to a warm yellow background theme and verify every section, the nav bar and the phone hero.
 - [x] Mix warm grey and butter yellow across the page backgrounds and verify every section, the nav bar and the phone hero.
+- [x] Set a dark warm grey primary background with butter yellow sections and verify contrast, buttons and photos on desktop and phone.

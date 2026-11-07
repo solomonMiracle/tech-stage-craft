@@ -24,18 +24,18 @@ export const FeaturedIn = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section className="border-y border-border bg-card" ref={ref}>
+    <section className="border-y border-card-foreground/15 bg-card" ref={ref}>
       {/* As Seen In, scrolling carousel, Priestley-style */}
       <div className="py-10">
-        <p className="text-center text-xs font-bold uppercase tracking-[0.3em] text-foreground mb-8">
-          <span className="text-accent">●</span>&nbsp;&nbsp;As Seen In
+        <p className="text-center text-xs font-bold uppercase tracking-[0.3em] text-card-foreground mb-8">
+          <span className="text-primary">●</span>&nbsp;&nbsp;As Seen In
         </p>
         <div className="marquee">
           <div className="marquee-track">
             {[...outlets, ...outlets].map((outlet, i) => (
               <span
                 key={`${outlet}-${i}`}
-                className="text-xl sm:text-2xl font-bold text-muted-foreground/60 whitespace-nowrap hover:text-foreground transition-colors duration-300"
+                className="text-xl sm:text-2xl font-bold text-card-foreground/50 whitespace-nowrap hover:text-card-foreground transition-colors duration-300"
               >
                 {outlet}
               </span>
@@ -45,7 +45,7 @@ export const FeaturedIn = () => {
       </div>
 
       {/* Stats band */}
-      <div className="border-t border-border py-14 lg:py-16">
+      <div className="border-t border-card-foreground/15 py-14 lg:py-16">
         <div className="section-container">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-10">
             {stats.map((stat, index) => (
@@ -57,10 +57,10 @@ export const FeaturedIn = () => {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="text-center group"
               >
-                <div className="text-5xl lg:text-6xl font-extrabold text-foreground mb-2 group-hover:text-accent transition-colors duration-300">
+                <div className="text-5xl lg:text-6xl font-extrabold text-card-foreground mb-2 group-hover:text-primary transition-colors duration-300">
                   {stat.value}
                 </div>
-                <div className="text-sm text-muted-foreground underline-offset-4 group-hover:underline">
+                <div className="text-sm text-card-foreground/70 underline-offset-4 group-hover:underline">
                   {stat.label} →
                 </div>
               </motion.a>

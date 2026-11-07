@@ -81,12 +81,12 @@ export const Gallery = () => {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <span className="text-sm font-medium text-accent uppercase tracking-widest">In the Field</span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mt-4 mb-6">
+          <span className="text-sm font-medium text-primary uppercase tracking-widest">In the Field</span>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-card-foreground mt-4 mb-6">
             Photo Gallery
           </h2>
           <div className="divider-red mx-auto mb-6" />
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg text-card-foreground/70 max-w-2xl mx-auto">
             Keynotes and panels, dinners with CEOs and professors, conferences and
             collaborations, real moments from the journey.
           </p>
@@ -107,10 +107,10 @@ export const Gallery = () => {
                 />
               </div>
               <figcaption className="pt-5">
-                <h3 className="text-lg font-semibold text-foreground mb-3">
+                <h3 className="text-lg font-semibold text-card-foreground mb-3">
                   {moment.title}
                 </h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">
+                <p className="text-sm text-card-foreground/70 leading-relaxed">
                   {moment.caption}
                 </p>
               </figcaption>

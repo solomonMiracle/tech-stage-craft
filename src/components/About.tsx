@@ -25,41 +25,41 @@ export const About = () => {
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6 }}
           >
-            <h2 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-foreground leading-[1.05] mb-8 tracking-tight">
+            <h2 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-card-foreground leading-[1.05] mb-8 tracking-tight">
               The vision behind
               <br />
-              the <span className="text-accent">voice.</span>
+              the <span className="text-primary">voice.</span>
             </h2>
 
-            <p className="text-lg text-muted-foreground leading-relaxed mb-5">
+            <p className="text-lg text-card-foreground/70 leading-relaxed mb-5">
               I'm a UK-based technology professional, researcher, and thought
               leader working at the intersection of{" "}
-              <strong className="text-foreground font-semibold">artificial intelligence</strong>,{" "}
-              <strong className="text-foreground font-semibold">agentic systems</strong>, and{" "}
-              <strong className="text-foreground font-semibold">data sovereignty</strong>.
+              <strong className="text-card-foreground font-semibold">artificial intelligence</strong>,{" "}
+              <strong className="text-card-foreground font-semibold">agentic systems</strong>, and{" "}
+              <strong className="text-card-foreground font-semibold">data sovereignty</strong>.
             </p>
-            <p className="text-lg text-muted-foreground leading-relaxed mb-5">
+            <p className="text-lg text-card-foreground/70 leading-relaxed mb-5">
               My work examines how intelligent systems are reshaping institutions,
               healthcare delivery, governance structures, and economic power
               across both developed and emerging markets. Through my companies
               and research, I focus on building practical, scalable solutions
               aligned with long-term economic and social value.
             </p>
-            <p className="text-lg text-muted-foreground leading-relaxed mb-10">
-              As <strong className="text-foreground font-semibold">Founder &amp; CEO of
+            <p className="text-lg text-card-foreground/70 leading-relaxed mb-10">
+              As <strong className="text-card-foreground font-semibold">Founder &amp; CEO of
               VizionMinds Technology Group</strong>, I lead a deep technology
               company building autonomous intelligence for resilient sensing and
               connectivity, with engineering teams in the UK and Nigeria.
             </p>
 
             {/* Fact sheet, clean dividers, no icon boxes */}
-            <dl className="divide-y divide-border border-t border-b border-border text-left">
+            <dl className="divide-y divide-card-foreground/15 border-t border-b border-card-foreground/15 text-left">
               {facts.map((fact) => (
                 <div key={fact.label} className="grid sm:grid-cols-3 gap-1 sm:gap-4 py-3.5">
-                  <dt className="text-xs font-semibold uppercase tracking-widest text-muted-foreground pt-0.5">
+                  <dt className="text-xs font-semibold uppercase tracking-widest text-card-foreground/70 pt-0.5">
                     {fact.label}
                   </dt>
-                  <dd className="sm:col-span-2 text-sm text-foreground leading-relaxed">
+                  <dd className="sm:col-span-2 text-sm text-card-foreground leading-relaxed">
                     {fact.value}
                   </dd>
                 </div>
