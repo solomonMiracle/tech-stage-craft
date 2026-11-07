@@ -1,4 +1,5 @@
-import { motion, useReducedMotion } from "framer-motion";
+import { useRef } from "react";
+import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { ArrowUpRight, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroPortrait from "@/assets/IMG-20260803-WA0019.jpg";
@@ -8,20 +9,25 @@ const TV_LINK =
 
 export const Hero = () => {
   const reduceMotion = useReducedMotion();
+  const sectionRef = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({ target: sectionRef, offset: ["start start", "end start"] });
+  const photoY = useTransform(scrollYProgress, [0, 1], [0, 28]);
+  const photoScale = useTransform(scrollYProgress, [0, 1], [1.03, 1.08]);
   return (
-    <section aria-label="Introducing Miracle Agholor" className="relative isolate overflow-hidden bg-background pt-20 lg:pt-0">
+    <section ref={sectionRef} aria-label="Introducing Miracle Agholor" className="relative isolate overflow-hidden bg-background pt-20 lg:pt-0">
       {/* Photo: full width on mobile fading down, right half on desktop fading left */}
       <motion.div
         initial={reduceMotion ? false : { opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 1.2 }}
-        className="relative h-[320px] w-full sm:h-[420px] lg:absolute lg:inset-y-0 lg:right-0 lg:h-full lg:w-[60%]"
+        className="relative h-[320px] w-full overflow-hidden sm:h-[420px] lg:absolute lg:inset-y-0 lg:right-0 lg:h-full lg:w-[60%]"
       >
-        <img
+        <motion.img
           src={heroPortrait}
           alt="Miracle Agholor presenting with a microphone at a conference"
           className="h-full w-full object-cover object-[33%_top]"
           fetchPriority="high"
+          style={reduceMotion ? undefined : { y: photoY, scale: photoScale }}
         />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-b from-transparent to-background lg:hidden" />
         <div className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-background via-background/65 to-transparent lg:block" />
@@ -82,7 +88,7 @@ export const Hero = () => {
             transition={{ duration: 0.7, delay: 0.75 }}
             className="flex flex-wrap items-center gap-x-6 gap-y-3"
           >
-            <Button asChild variant="outline" className="h-14 rounded-full border-foreground/30 bg-background pl-6 pr-2 text-base font-semibold hover:border-foreground hover:bg-secondary hover:text-foreground">
+            <Button asChild variant="signature" className="h-14 pl-6 pr-2 text-base">
             <a
               href={TV_LINK}
               target="_blank"
@@ -90,12 +96,12 @@ export const Hero = () => {
               className="gap-5"
             >
               Watch TV Interview
-              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-foreground text-background">
+              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-card-foreground text-card">
                 <Play className="h-4 w-4 fill-current" />
               </span>
             </a>
             </Button>
-            <Button asChild variant="link" className="h-12 px-0 text-sm font-semibold text-foreground underline-offset-4">
+            <Button asChild variant="link" className="h-12 px-0 text-base text-foreground underline-offset-4 hover:text-accent motion-safe:hover:[&_svg]:translate-x-1 [&_svg]:transition-transform">
             <a href="#contact">
               Book Miracle to Speak
                <ArrowUpRight aria-hidden="true" />

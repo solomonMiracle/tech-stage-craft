@@ -96,8 +96,8 @@ export const EditorialCarousel = ({ label, items, itemClassName }: EditorialCaro
               {paused ? <Play className="h-4 w-4" /> : <Pause className="h-4 w-4" />}
             </Button>
           )}
-          <CarouselPrevious title="Previous slide" className="static h-10 w-10 translate-x-0 translate-y-0 border-0 bg-transparent shadow-none" />
-          <CarouselNext title="Next slide" className="static h-10 w-10 translate-x-0 translate-y-0 border-0 bg-transparent shadow-none" />
+          <CarouselPrevious title="Previous slide" className="static h-11 w-11 translate-x-0 translate-y-0 rounded-full border-0 bg-card-foreground text-card shadow-none hover:bg-primary hover:text-primary-foreground" />
+          <CarouselNext title="Next slide" className="static h-11 w-11 translate-x-0 translate-y-0 rounded-full border-0 bg-card-foreground text-card shadow-none hover:bg-primary hover:text-primary-foreground" />
         </div>
       </div>
     </Carousel>

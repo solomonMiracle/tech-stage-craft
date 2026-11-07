@@ -19,3 +19,5 @@
 - [x] Mix warm grey and butter yellow across the page backgrounds and verify every section, the nav bar and the phone hero.
 - [x] Set a dark warm grey primary background with butter yellow sections and verify contrast, buttons and photos on desktop and phone.
 - [x] Refine typography for elegance and leadership, select the accent colour and verify desktop and phone presentation.
+- [x] Refine the identity, full-screen navigation, buttons and page movement without changing the professional content.
+- [x] Verify navigation, keyboard access, carousel controls and reduced motion on desktop and phone.

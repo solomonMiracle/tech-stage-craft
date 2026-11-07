@@ -1,6 +1,7 @@
-import { useState, useEffect } from "react";
-import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { useState, useEffect, useRef } from "react";
+import { motion, useReducedMotion, useScroll } from "framer-motion";
+import * as Dialog from "@radix-ui/react-dialog";
+import { ArrowUpRight, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const navLinks = [
@@ -17,151 +18,102 @@ const navLinks = [
 
 export const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [open, setOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("");
+  const triggerRef = useRef<HTMLButtonElement>(null);
+  const destination = useRef<string>();
   const reduceMotion = useReducedMotion();
-
-  useEffect(() => {
-    const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setIsMobileMenuOpen(false);
-    };
-    window.addEventListener("keydown", closeOnEscape);
-    return () => window.removeEventListener("keydown", closeOnEscape);
-  }, []);
+  const { scrollYProgress } = useScroll();
 
   useEffect(() => {
     const handleScroll = () => {
-      const y = window.scrollY;
-      setIsScrolled(y > 50);
-
+      setIsScrolled(window.scrollY > 50);
       let current = "";
       for (const link of navLinks) {
         const el = document.querySelector(link.href);
-        if (el && el.getBoundingClientRect().top <= 160) {
-          current = link.href;
-        }
+        if (el && el.getBoundingClientRect().top <= 180) current = link.href;
       }
       setActiveSection(current);
     };
-
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   return (
-    <motion.header
-      initial={reduceMotion ? false : { y: -100 }}
-      animate={{ y: 0 }}
-      transition={{ duration: 0.6 }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? "bg-background border-b border-border"
-          : isMobileMenuOpen
-            ? "bg-background"
-             : "bg-background"
-      }`}
-    >
-      <div className="section-container">
-        {/* Top contact line, Dorsey-style. Collapses out of view once scrolled */}
-        <div
-          className={`hidden md:flex items-center justify-end gap-3 overflow-hidden text-[11px] font-medium tracking-[0.08em] text-muted-foreground transition-all duration-300 ${
-            isScrolled ? "max-h-0 pt-0 opacity-0" : "max-h-10 pt-3 opacity-100"
-          }`}
-        >
-          <a
-            href="mailto:miracle.agholor@viziontechnology.com"
-            className="hover:text-foreground transition-colors"
-          >
-            miracle.agholor@viziontechnology.com
-          </a>
-          <span aria-hidden="true">|</span>
-          <a
-            href="https://www.linkedin.com/in/miracleagholor-tech/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-foreground transition-colors"
-          >
-            LinkedIn
-          </a>
+    <Dialog.Root open={open} onOpenChange={setOpen}>
+      <a href="#main-content" className="skip-link">Skip to content</a>
+      <motion.header
+        initial={reduceMotion ? false : { y: -100 }} animate={{ y: 0 }} transition={{ duration: 0.6 }}
+        className="fixed inset-x-0 top-0 z-50 bg-background text-foreground"
+      >
+        <div className="section-container">
+          <nav aria-label="Main navigation" className={`flex items-center justify-between gap-3 transition-[height] duration-300 ${isScrolled ? "h-20" : "h-20 md:h-24"}`}>
+            <a href="#" aria-label="Miracle Agholor, home" className="group flex min-w-0 items-center gap-3 sm:gap-4">
+              <span aria-hidden="true" className="brand-monogram text-secondary">MA<span className="text-accent">.</span></span>
+              <span className="flex min-w-0 flex-col gap-1">
+                <span className="text-sm font-semibold sm:text-xl">Miracle Agholor</span>
+                <span className="text-[10px] text-muted-foreground sm:text-xs">AI Engineer · Consultant · Speaker</span>
+              </span>
+            </a>
+            <div className="flex shrink-0 items-center gap-5">
+              <Button asChild variant="signature" className="hidden md:inline-flex"><a href="#contact">Let’s talk <ArrowUpRight aria-hidden="true" /></a></Button>
+              <Dialog.Trigger asChild>
+                <Button ref={triggerRef} variant="ghost" aria-label="Open menu" className="h-11 gap-2 rounded-full px-3 text-base text-foreground hover:bg-secondary hover:text-secondary-foreground sm:px-4">
+                  <Menu aria-hidden="true" /><span>Menu</span>
+                </Button>
+              </Dialog.Trigger>
+            </div>
+          </nav>
         </div>
-
-        <nav
-          className={`flex items-center justify-between transition-all duration-300 ${
-             isScrolled ? "h-20" : "h-20 md:h-24"
-          }`}
+        <motion.div aria-hidden="true" className="h-0.5 origin-left bg-accent" style={{ scaleX: scrollYProgress }} />
+      </motion.header>
+      <Dialog.Portal>
+        <Dialog.Overlay className="fixed inset-0 z-[60] bg-background/80 motion-safe:data-[state=open]:animate-in motion-safe:data-[state=open]:fade-in-0" />
+        <Dialog.Content
+          aria-describedby={undefined}
+          onCloseAutoFocus={(event) => {
+            const target = destination.current;
+            destination.current = undefined;
+            if (!target) return;
+            event.preventDefault();
+            requestAnimationFrame(() => {
+              const element = document.querySelector<HTMLElement>(target);
+              if (!element) return;
+              element.tabIndex = -1;
+              element.focus({ preventScroll: true });
+              element.scrollIntoView({ behavior: reduceMotion ? "instant" : "smooth", block: "start" });
+            });
+          }}
+          className="navigation-panel fixed inset-0 z-[70] overflow-y-auto bg-secondary text-secondary-foreground focus:outline-none"
         >
-          <a href="#" className="flex min-w-0 flex-col gap-1 text-foreground" onClick={() => setIsMobileMenuOpen(false)}>
-            <span className="text-base font-extrabold uppercase tracking-normal sm:text-2xl">
-              Miracle Agholor
-            </span>
-            <span className="text-[10px] font-medium uppercase tracking-normal text-muted-foreground sm:text-xs">
-              AI Engineer | Consultant | Speaker
-            </span>
-          </a>
-
-          <Button
-            variant="ghost"
-            className="ml-3 h-11 shrink-0 gap-2 px-2 text-base font-semibold text-foreground hover:bg-secondary hover:text-foreground sm:px-4 [&_svg]:size-5"
-            aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
-            aria-expanded={isMobileMenuOpen}
-            aria-controls="main-menu"
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          >
-            {isMobileMenuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
-            <span>{isMobileMenuOpen ? "Close" : "Menu"}</span>
-          </Button>
-        </nav>
-
-        {/* Mobile Navigation */}
-        <AnimatePresence>
-          {isMobileMenuOpen && (
-            <motion.div
-              id="main-menu"
-              initial={reduceMotion ? false : { opacity: 0, height: 0 }}
-              animate={{ opacity: 1, height: "auto" }}
-              exit={{ opacity: 0, height: 0 }}
-              transition={{ duration: reduceMotion ? 0 : 0.25 }}
-              className="overflow-hidden bg-background"
-            >
-              <ul className="grid max-h-[calc(100dvh-140px)] grid-cols-1 overflow-y-auto pb-6 pt-2 md:grid-cols-3 md:gap-x-8">
-                {navLinks.map((link) => (
+          <div className="section-container flex min-h-full flex-col">
+            <div className="flex h-20 shrink-0 items-center justify-between md:h-24">
+              <Dialog.Title className="text-lg font-semibold">Miracle Agholor</Dialog.Title>
+              <Dialog.Close asChild><Button variant="ghost" aria-label="Close menu" className="h-11 gap-2 rounded-full text-secondary-foreground hover:bg-card-foreground/10 hover:text-secondary-foreground"><X aria-hidden="true" /> Close</Button></Dialog.Close>
+            </div>
+            <nav aria-label="Explore website" className="flex flex-1 flex-col justify-center py-4 md:py-12">
+              <ul className="grid gap-x-20 md:grid-cols-2 lg:grid-cols-3">
+                {navLinks.map((link, index) => (
                   <li key={link.href}>
-                    <a
-                      href={link.href}
-                      onClick={() => setIsMobileMenuOpen(false)}
-                      aria-current={activeSection === link.href ? "location" : undefined}
-                      className={`flex items-center justify-between py-3 text-base font-semibold tracking-normal transition-colors md:py-4 md:text-lg ${
-                        activeSection === link.href
-                          ? "text-foreground"
-                          : "text-muted-foreground hover:text-foreground"
-                      }`}
-                    >
-                      {link.label}
-                      <span
-                        aria-hidden="true"
-                        className={`h-[2px] w-5 rounded-full bg-accent transition-opacity ${
-                          activeSection === link.href ? "opacity-100" : "opacity-0"
-                        }`}
-                      />
+                    <a href={link.href} aria-current={activeSection === link.href ? "location" : undefined}
+                      onClick={(event) => { event.preventDefault(); destination.current = link.href; history.replaceState(null, "", link.href); setOpen(false); }}
+                      className="group flex min-h-14 items-center gap-4 py-3 text-xl font-medium transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:min-h-28 md:text-3xl">
+                      <span aria-hidden="true" className="w-5 shrink-0 text-xs tabular-nums text-card-foreground/50">{String(index + 1).padStart(2, "0")}</span>
+                      <span className="flex-1">{link.label}</span>
+                      <ArrowUpRight aria-hidden="true" className={`h-5 w-5 transition-transform motion-safe:group-hover:-translate-y-1 motion-safe:group-hover:translate-x-1 ${activeSection === link.href ? "text-primary" : "text-card-foreground/40"}`} />
                     </a>
                   </li>
                 ))}
-                <li className="px-4 py-4">
-                  <Button asChild className="rounded-full">
-                  <a
-                    href="#contact"
-                    onClick={() => setIsMobileMenuOpen(false)}
-                  >
-                    Get in Touch
-                  </a>
-                  </Button>
-                </li>
               </ul>
-            </motion.div>
-          )}
-        </AnimatePresence>
-      </div>
-    </motion.header>
+            </nav>
+            <div className="flex flex-wrap items-center justify-between gap-4 pb-8 pt-6">
+              <a className="break-all text-base transition-colors hover:text-primary" href="mailto:miracle.agholor@viziontechnology.com">miracle.agholor@viziontechnology.com</a>
+              <a href="https://www.linkedin.com/in/miracleagholor-tech/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-primary">LinkedIn <ArrowUpRight aria-hidden="true" className="h-4 w-4" /></a>
+            </div>
+          </div>
+        </Dialog.Content>
+      </Dialog.Portal>
+    </Dialog.Root>
   );
 };
