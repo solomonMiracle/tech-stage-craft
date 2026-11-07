@@ -2,8 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap');
-
 @layer base {
   :root {
     /* Dark warm grey primary background with butter yellow sections and crimson accents */
@@ -17,7 +15,7 @@
     --popover: 40 8% 17%;
     --popover-foreground: 45 30% 94%;
 
-    --primary: 350 72% 55%;
+    --primary: 350 65% 42%;
     --primary-foreground: 0 0% 100%;
 
     --secondary: 46 48% 88%;
@@ -47,7 +45,7 @@
     --silver: 42 10% 62%;
     --navy: 45 30% 94%;
     --gold: 42 92% 55%;
-    --primary-hover: 350 72% 48%;
+    --primary-hover: 350 65% 35%;
     --shadow-card: 0 12px 40px -18px hsl(0 0% 0% / 0.5);
 
     --sidebar-background: 46 48% 88%;
@@ -72,16 +70,33 @@
 
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: 'Manrope', system-ui, sans-serif;
+    font-family: 'Source Sans 3 Variable', system-ui, sans-serif;
+    letter-spacing: 0;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Manrope', system-ui, sans-serif;
-    letter-spacing: -0.02em;
+    font-family: 'Source Sans 3 Variable', system-ui, sans-serif;
+    letter-spacing: 0;
   }
 }
 
 @layer components {
+  /* Editorial display face; navigation and smaller headings stay sans serif. */
+  h1[class], h2[class] {
+    font-family: 'Newsreader Variable', Georgia, serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+
+  /* Crimson is deeper on butter surfaces to retain readable contrast. */
+  .bg-secondary, .bg-card {
+    --primary: 350 65% 38%;
+    --accent: 350 65% 38%;
+    --ring: 350 65% 38%;
+    --signature-red: 350 65% 38%;
+  }
+
   .section-container {
     @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
   }

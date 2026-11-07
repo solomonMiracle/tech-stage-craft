@@ -14,8 +14,8 @@
      },
      extend: {
        fontFamily: {
-         display: ["Manrope", "system-ui", "sans-serif"],
-         body: ["Manrope", "system-ui", "sans-serif"],
+         display: ["Newsreader Variable", "Georgia", "serif"],
+         body: ["Source Sans 3 Variable", "system-ui", "sans-serif"],
        },
        colors: {
          border: "hsl(var(--border))",
