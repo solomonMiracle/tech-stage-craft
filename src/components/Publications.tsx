@@ -10,7 +10,7 @@ import responsibleCover from "@/assets/book-responsible-innovation.jpg";
 const books = [
   { title: "Sovereign AI", subtitle: "How Emerging Markets Can Profit from AI Without Giving Away Their Data", cover: sovereignCover, link: "https://www.amazon.co.uk/dp/B0HQWCJBQT", status: "Book Launch" },
   { title: "Evidence-Based Consulting", subtitle: "Turning Research into Executive Decisions", cover: consultingCover, link: "https://www.amazon.co.uk/dp/B0HQV699CW", status: "Book Launch" },
-  { title: "Responsible Innovation", subtitle: "Engineering Trusted Digital Products for Emerging Markets", cover: responsibleCover, link: "https://www.amazon.co.uk/dp/B0HPTSN25N", status: "Book Launch" },
+  { title: "Responsible Innovation", subtitle: "Engineering Trusted Digital Products for Emerging Markets", cover: responsibleCover, link: "https://www.amazon.co.uk/dp/B0HPTSN25N", status: "Published" },
   { title: "Agentic Intelligence", subtitle: "AI, Security, and the Future of Global Governance", cover: agenticCover, link: "https://www.amazon.co.uk/dp/B0GF48HJTF", status: "Published 2026" },
 ];
 
