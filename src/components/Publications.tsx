@@ -2,6 +2,7 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { EditorialCarousel } from "@/components/EditorialCarousel";
+import { LaunchCountdown } from "@/components/LaunchCountdown";
 import sovereignCover from "@/assets/book-sovereign-ai.jpg";
 import consultingCover from "@/assets/book-evidence-based-consulting.jpg";
 import agenticCover from "@/assets/book-agentic-intelligence.jpg";
@@ -69,6 +70,7 @@ export const Publications = () => {
         <h3 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-6">
           Books
         </h3>
+        <LaunchCountdown />
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12 mb-20">
           {books.map((book, index) => (
             <motion.a
