@@ -3,9 +3,9 @@ import { useRef } from "react";
 
 const facts = [
   { label: "Role", value: "Founder & CEO, VizionMinds Technology Group" },
-  { label: "Focus", value: "Artificial intelligence, agentic systems, data sovereignty" },
+  { label: "Focus", value: "Agentic AI, 6G/IoT systems, AI governance" },
   { label: "Education", value: "First Class Honours, Applied Computing, University of East London" },
-  { label: "Membership", value: "British Computer Society (BCS)" },
+  { label: "Membership", value: "Member of the British Computer Society (MBCS)" },
   { label: "Recognition", value: "Africa Under 40 CEOs Award 2025" },
   { label: "Standards", value: "Member, IEEE P3718 Multidisciplinary Expert Team on Hardware Security Ratings, Assessment and Assurance Framework" },
   { label: "Collaborations", value: "Universities across the UK, USA, and internationally" },
@@ -32,11 +32,10 @@ export const About = () => {
             </h2>
 
             <p className="text-lg text-card-foreground/70 leading-relaxed mb-5">
-              I'm a UK-based technology professional, researcher, and thought
-              leader working at the intersection of{" "}
-              <strong className="text-card-foreground font-semibold">artificial intelligence</strong>,{" "}
-              <strong className="text-card-foreground font-semibold">agentic systems</strong>, and{" "}
-              <strong className="text-card-foreground font-semibold">data sovereignty</strong>.
+              I'm a UK-based AI engineer, consultant and researcher working on{" "}
+              <strong className="text-card-foreground font-semibold">agentic AI</strong>,{" "}
+              <strong className="text-card-foreground font-semibold">6G/IoT systems</strong> and{" "}
+              <strong className="text-card-foreground font-semibold">AI governance</strong>.
             </p>
             <p className="text-lg text-card-foreground/70 leading-relaxed mb-5">
               My work examines how intelligent systems are reshaping institutions,

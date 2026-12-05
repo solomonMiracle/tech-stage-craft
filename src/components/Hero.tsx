@@ -52,10 +52,9 @@ export const Hero = () => {
             transition={{ duration: 0.7, delay: 0.45 }}
             className="mb-8 max-w-xl text-lg font-normal leading-[1.65] tracking-normal text-foreground/80 sm:text-xl"
           >
-            Miracle Agholor is an AI engineer, consultant, published author and
-            keynote speaker. As Founder and CEO of VizionMinds Technology Group,
-            he builds intelligent systems and advises organizations on AI,
-            secure infrastructure and data sovereignty.
+            Miracle Agholor is a UK-based AI engineer, consultant and researcher
+            working on agentic AI, 6G/IoT systems and AI governance. Author of
+            four books and published in IEEE and MDPI Telecom. MBCS.
           </motion.p>
 
           <motion.div

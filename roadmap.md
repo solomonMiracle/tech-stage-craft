@@ -21,3 +21,6 @@
 - [x] Refine typography for elegance and leadership, select the accent colour and verify desktop and phone presentation.
 - [x] Refine the identity, full-screen navigation, buttons and page movement without changing the professional content.
 - [x] Verify navigation, keyboard access, carousel controls and reduced motion on desktop and phone.
+- [x] Add the four Amazon books with covers, launch labels and the IEEE research paper to Publications.
+- [x] Add a live countdown to the Thursday 10 December 2026 book launch.
+- [x] Lead the site with the new profile intro across the hero, about section and search and sharing descriptions.
