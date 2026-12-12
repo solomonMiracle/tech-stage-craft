@@ -51,6 +51,12 @@ export const Footer = () => (
               <li>
                 <a href="https://www.linkedin.com/in/miracleagholor-tech/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-base hover:text-primary transition-colors">LinkedIn <ArrowUpRight size={15} aria-hidden="true" /></a>
               </li>
+              <li>
+                <a href="https://orcid.org/0009-0001-0046-9883" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-base hover:text-primary transition-colors">ORCID <ArrowUpRight size={15} aria-hidden="true" /></a>
+              </li>
+              <li>
+                <a href="https://scholar.google.com/citations?user=RcIQW00AAAAJ" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-base hover:text-primary transition-colors">Google Scholar <ArrowUpRight size={15} aria-hidden="true" /></a>
+              </li>
             </ul>
           </nav>
         </div>

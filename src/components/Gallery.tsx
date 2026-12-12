@@ -28,7 +28,7 @@ const moments = [
     src: panel1,
     alt: "Panel discussion at Innovate UK BridgeAI",
     title: "Innovate UK BridgeAI Panel",
-    caption: "Invited as a consultant to discuss accelerating AI deployment: integrating AI into businesses, improving systems rather than merely enhancing them, and applying AI with 5G and 6G communications across manufacturing and energy. Seated alongside the CEO of TIHG, an international 5G/6G and AI expert, and Innovate UK delegates.",
+    caption: "Invited as a consultant to discuss accelerating AI deployment: integrating AI into businesses, improving systems rather than merely enhancing them, and applying AI with 5G and 6G communications across manufacturing and energy. Seated alongside the CEO of TISG, an international 5G/6G and AI expert, and Innovate UK delegates.",
   },
   {
     src: presenting,
@@ -40,13 +40,13 @@ const moments = [
     src: ceoDinner,
     alt: "Exclusive dinner with distinguished professionals and CEOs in London",
     title: "An Exclusive Dinner with Distinguished CEOs & Professionals, London",
-    caption: "An exclusive dinner with some of the most distinguished professionals and CEOs in the UK, including top social scientist Dr. Sunday Epo, Paul, the CEO of Qwin Insights Limited, and a senior solutions architect and special advisor on robotics engineering.",
+    caption: "An exclusive dinner with some of the most distinguished professionals and CEOs in the UK, including Dr. Sunday Ekpo of Manchester Metropolitan University, Paul, the CEO of Qwin Insights Limited, and a senior solutions architect and special advisor on robotics engineering.",
   },
   {
     src: peersHallway,
     alt: "With fellow professionals and researchers",
     title: "With Industry Peers",
-    caption: "With the CTO of TISG (Technology Innovation Sustainability Group), a senior lecturer and professor in data science, machine learning and computer vision at the University of East London, a world-leading scientist in space and communication engineering from Manchester Metropolitan University, and the CTO and special advisor to the founder of Ayan Consulting.",
+    caption: "With the CTO of TISG (Technology Innovation Sustainability Group), a senior lecturer and professor in data science, machine learning and computer vision at the University of East London, a world-leading scientist in space and communication engineering from Manchester Metropolitan University, and the CTO and special advisor to the founder of Anya Consulting.",
   },
   {
     src: microwaveWeek,

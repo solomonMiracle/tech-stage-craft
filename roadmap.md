@@ -24,3 +24,5 @@
 - [x] Add the four Amazon books with covers, launch labels and the IEEE research paper to Publications.
 - [x] Add a live countdown to the Thursday 10 December 2026 book launch.
 - [x] Lead the site with the new profile intro across the hero, about section and search and sharing descriptions.
+- [x] Update the book collection, publication list, research profiles, biography details and gallery corrections.
+- [x] Add Person structured data and verify the updated content and links on desktop and phone.

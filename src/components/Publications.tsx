@@ -1,29 +1,96 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Fingerprint, FlaskConical, GraduationCap, Linkedin } from "lucide-react";
 import { EditorialCarousel } from "@/components/EditorialCarousel";
 import { LaunchCountdown } from "@/components/LaunchCountdown";
+import { Button } from "@/components/ui/button";
 import sovereignCover from "@/assets/book-sovereign-ai.jpg";
 import consultingCover from "@/assets/book-evidence-based-consulting.jpg";
 import agenticCover from "@/assets/book-agentic-intelligence.jpg";
 import responsibleCover from "@/assets/book-responsible-innovation.jpg";
 
-const books = [
-  { title: "Sovereign AI", subtitle: "How Emerging Markets Can Profit from AI Without Giving Away Their Data", cover: sovereignCover, link: "https://www.amazon.co.uk/dp/B0HQWCJBQT", status: "Book Launch" },
-  { title: "Evidence-Based Consulting", subtitle: "Turning Research into Executive Decisions", cover: consultingCover, link: "https://www.amazon.co.uk/dp/B0HQV699CW", status: "Book Launch" },
+type Book = {
+  title: string;
+  subtitle: string;
+  cover?: string;
+  link: string;
+  status: string;
+};
+
+const books: Book[] = [
+  { title: "Sovereign AI", subtitle: "How Emerging Markets Can Profit from AI Without Giving Away Their Data", cover: sovereignCover, link: "https://www.amazon.co.uk/dp/B0HQWCJBQT", status: "Published 2026" },
+  { title: "Evidence-Based Consulting", subtitle: "Turning Research into Executive Decisions", cover: consultingCover, link: "https://www.amazon.co.uk/dp/B0HQV699CW", status: "Published 2026" },
   { title: "Responsible Innovation", subtitle: "Engineering Trusted Digital Products for Emerging Markets", cover: responsibleCover, link: "https://www.amazon.co.uk/dp/B0HPTSN25N", status: "Published" },
   { title: "Agentic Intelligence", subtitle: "AI, Security, and the Future of Global Governance", cover: agenticCover, link: "https://www.amazon.co.uk/dp/B0GF48HJTF", status: "Published 2026" },
+  { title: "The Deep Tech Advisor", subtitle: "How Engineers and Scientists Turn Research into Strategic Consulting", link: "https://www.amazon.co.uk/s?k=The+Deep+Tech+Advisor+Miracle+Agholor", status: "Published" },
 ];
 
-const publications = [
+type Publication = {
+  type: string;
+  title: string;
+  year: string;
+  venue: string;
+  link: string;
+  authors?: string;
+  description?: string;
+};
+
+const publications: Publication[] = [
+  {
+    type: "Journal Article",
+    title: "AI-Enabled Wake Scheduling for Low-Power IoT Devices: Simulated Benchmarks for Event-Driven NB-IoT Traffic and Beam-Sweep Paging",
+    year: "2026",
+    venue: "Telecom (MDPI) 7(6):157",
+    link: "https://doi.org/10.3390/telecom7060157",
+    authors: "M. Agholor et al.",
+  },
+  {
+    type: "Journal Article",
+    title: "Wireless Power Transfer Scheduling and Aperture Sharing for FR3 Ultra-Massive MIMO 6G Base Stations: A Reproducible Benchmark of Heuristic and Learning-Based Policies",
+    year: "2026",
+    venue: "Telecom (MDPI) 7(6):153",
+    link: "https://doi.org/10.3390/telecom7060153",
+    authors: "M. Agholor et al.",
+  },
+  {
+    type: "Preprint",
+    title: "AI-Enabled Wireless Power Transfer for FR3 Ultra-Massive MIMO 6G Base Stations: A Multi-Device Scheduling and Aperture-Sharing Benchmark",
+    year: "2026",
+    venue: "Preprints.org",
+    link: "https://doi.org/10.20944/preprints202610.1799.v1",
+    authors: "M. Agholor et al.",
+  },
+  {
+    type: "Preprint",
+    title: "AI-Enabled Security Benchmarks for FR3 Ultra-Massive MIMO 6G IoT Networks: Network Intrusion Detection and Angle-of-Arrival Spoofing Detection",
+    year: "2026",
+    venue: "Preprints.org",
+    link: "https://doi.org/10.20944/preprints202610.1743.v1",
+    authors: "M. Agholor et al.",
+  },
+  {
+    type: "Preprint",
+    title: "AI-Enabled Wake Scheduling for FR3 Ultra-Massive MIMO IoT Devices: A Simulated Traffic and Beam-Sweep-Aware Benchmark",
+    year: "2026",
+    venue: "Preprints.org",
+    link: "https://doi.org/10.20944/preprints202610.0867.v1",
+    authors: "M. Agholor et al.",
+  },
   {
     type: "Conference Paper",
     title: "Decentralized Healthcare Crowdfunding: Leveraging Smart Contracts for Global Medical Research and Treatment",
     year: "2024",
     venue: "IEEE Conference Proceedings",
-    link: undefined as string | undefined,
+    link: "https://doi.org/10.1109/3ict64318.2024.10824646",
     description: "Peer-reviewed research examining blockchain technology and its real-world applications in healthcare.",
   },
+];
+
+const researchProfiles = [
+  { label: "ORCID", href: "https://orcid.org/0009-0001-0046-9883", icon: Fingerprint },
+  { label: "Google Scholar", href: "https://scholar.google.com/citations?user=RcIQW00AAAAJ", icon: GraduationCap },
+  { label: "SciProfiles", href: "https://sciprofiles.com/profile/miracleagholor", icon: FlaskConical },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/miracleagholor-tech", icon: Linkedin },
 ];
 
 const articles = [
@@ -84,14 +151,22 @@ export const Publications = () => {
               className="group block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
               <div className="overflow-hidden rounded-sm shadow-lg">
-                <img
-                  src={book.cover}
-                  alt={`Cover of ${book.title} by Miracle Agholor`}
-                  loading="lazy"
-                  width={533}
-                  height={800}
-                  className="aspect-[2/3] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                />
+                {book.cover ? (
+                  <img
+                    src={book.cover}
+                    alt={`Cover of ${book.title} by Miracle Agholor`}
+                    loading="lazy"
+                    width={533}
+                    height={800}
+                    className="aspect-[2/3] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  />
+                ) : (
+                  <div className="flex aspect-[2/3] w-full flex-col justify-between bg-card p-5 text-card-foreground sm:p-6">
+                    <span className="text-xs font-semibold uppercase tracking-[0.2em]">Miracle Agholor</span>
+                    <span className="font-display text-2xl font-semibold leading-tight sm:text-3xl">{book.title}</span>
+                    <span className="h-px w-12 bg-primary" />
+                  </div>
+                )}
               </div>
               <span className="mt-5 block text-xs font-semibold uppercase tracking-widest text-accent">{book.status}</span>
               <h4 className="mt-2 text-lg font-bold text-foreground group-hover:text-accent transition-colors">{book.title}</h4>
@@ -111,7 +186,7 @@ export const Publications = () => {
             <motion.a
               key={pub.title}
               href={pub.link}
-              target={pub.link ? "_blank" : undefined}
+              target="_blank"
               rel="noopener noreferrer"
               initial={{ opacity: 0, y: 16 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
@@ -125,17 +200,18 @@ export const Publications = () => {
                 <h4 className="text-xl font-bold text-foreground group-hover:text-accent transition-colors mb-2">
                   {pub.title}
                 </h4>
-                {pub.venue && (
-                  <p className="text-sm font-medium text-accent mb-2">{pub.venue}</p>
-                )}
-                <p className="text-muted-foreground leading-relaxed">{pub.description}</p>
+                <p className="text-sm font-medium text-accent mb-2">{pub.venue}</p>
+                {pub.authors && <p className="text-sm text-muted-foreground mb-2">{pub.authors}</p>}
+                {pub.description && <p className="text-muted-foreground leading-relaxed">{pub.description}</p>}
+                <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-foreground">
+                  View DOI <ArrowUpRight size={16} />
+                </span>
               </div>
               <ArrowUpRight size={20} className="hidden sm:block sm:col-span-1 justify-self-end text-muted-foreground group-hover:text-accent transition-colors mt-1" />
             </motion.a>
           ))}
         </div>
 
-        {/* Featured Articles, editorial rows */}
         <h3 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-4">
           Featured Articles
         </h3>
@@ -160,6 +236,25 @@ export const Publications = () => {
             </a>,
           }))}
         />
+
+        <div className="mt-16 border-t border-border pt-8">
+          <h3 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-5">
+            Research Profiles
+          </h3>
+          <div className="flex flex-wrap gap-3">
+            {researchProfiles.map((profile) => {
+              const Icon = profile.icon;
+              return (
+                <Button key={profile.label} asChild variant="outline" size="icon" className="h-12 w-12 rounded-full">
+                  <a href={profile.href} target="_blank" rel="noopener noreferrer" aria-label={profile.label} title={profile.label}>
+                    <Icon className="h-5 w-5" aria-hidden="true" />
+                    <span className="sr-only">{profile.label}</span>
+                  </a>
+                </Button>
+              );
+            })}
+          </div>
+        </div>
       </div>
     </section>
   );

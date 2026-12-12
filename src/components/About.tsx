@@ -2,9 +2,10 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 
 const facts = [
-  { label: "Role", value: "Founder & CEO, VizionMinds Technology Group" },
+  { label: "Role", value: "Engineering Manager, AI Systems & AI Consultant, TISG; Founder, VizionMinds Technology Group" },
   { label: "Focus", value: "Agentic AI, 6G/IoT systems, AI governance" },
   { label: "Education", value: "First Class Honours, Applied Computing, University of East London" },
+  { label: "Research", value: "Research team member, Manchester Metropolitan University; ORCID 0009-0001-0046-9883" },
   { label: "Membership", value: "Member of the British Computer Society (MBCS)" },
   { label: "Recognition", value: "Africa Under 40 CEOs Award 2025" },
   { label: "Standards", value: "Member, IEEE P3718 Multidisciplinary Expert Team on Hardware Security Ratings, Assessment and Assurance Framework" },

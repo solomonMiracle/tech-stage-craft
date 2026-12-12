@@ -54,7 +54,7 @@ export const Hero = () => {
           >
             Miracle Agholor is a UK-based AI engineer, consultant and researcher
             working on agentic AI, 6G/IoT systems and AI governance. Author of
-            four books and published in IEEE and MDPI Telecom. MBCS.
+            five books and published in IEEE and MDPI Telecom. MBCS.
           </motion.p>
 
           <motion.div
