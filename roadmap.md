@@ -26,3 +26,4 @@
 - [x] Lead the site with the new profile intro across the hero, about section and search and sharing descriptions.
 - [x] Update the book collection, publication list, research profiles, biography details and gallery corrections.
 - [x] Add Person structured data and verify the updated content and links on desktop and phone.
+- [x] Add the three VX International Tech Conference photos, the ASSET Council award recognition, and verify gallery, story and profile presentation.

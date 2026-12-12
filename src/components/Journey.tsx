@@ -33,6 +33,11 @@ const milestones = [
       "I serve on the IEEE P3718 Multidisciplinary Expert Team on Hardware Security Ratings, Assessment and Assurance Framework, part of the special working group defining how hardware security is measured, assessed, and trusted worldwide.",
   },
   {
+    title: "VX International & ASSET Council Recognition",
+    description:
+      "Founded VX International, a technology conference connecting engineers, researchers and founders, and received an award from ASSET Council recognising that founding work.",
+  },
+  {
     title: "The Voice Continues",
     description:
       "Today, I write books that disrupt the technology ecosystem, lead a deep technology company, and speak wherever the future of intelligence is being decided.",

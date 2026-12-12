@@ -10,8 +10,29 @@ import microwaveWeek from "@/assets/IMG_20261009_080849_284.jpg";
 import manchesterMet from "@/assets/IMG-20260803-WA0025.jpg";
 import keynote from "@/assets/IMG-20260818-WA0011.jpg";
 import dellExpo from "@/assets/IMG_20251112_165255_280.jpg";
+import vxAward from "@/assets/vx_award_asset_council.jpg";
+import vxKeynote from "@/assets/vx_summit_keynote.jpg";
+import vxStage from "@/assets/vx_summit_stage.jpg";
 
 const moments = [
+  {
+    src: vxAward,
+    alt: "Receiving an award from ASSET Council on stage at the VX International Tech Conference",
+    title: "Recognition from ASSET Council",
+    caption: "ASSET Council presented an award recognising the founding of VX International, the technology conference where Miracle delivered the closing keynote.",
+  },
+  {
+    src: vxKeynote,
+    alt: "Delivering the final keynote at the VX International Tech Conference",
+    title: "VX International Tech Conference Keynote",
+    caption: "Delivering the final keynote on building what people can trust, presented as Founder and CEO of VizionMinds Technology Group at the VX Tech Summit in Manchester.",
+  },
+  {
+    src: vxStage,
+    alt: "Speaking on the VX International Tech Conference stage",
+    title: "On the VX International Stage",
+    caption: "Speaking on trust as the deciding factor in adoption: innovation that people do not trust is innovation they never use.",
+  },
   {
     src: euMWTalk,
     alt: "Presenting research at European Microwave Week 2026",
