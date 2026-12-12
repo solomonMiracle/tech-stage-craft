@@ -11,6 +11,7 @@ import manchesterMet from "@/assets/IMG-20260803-WA0025.jpg";
 import keynote from "@/assets/IMG-20260818-WA0011.jpg";
 import dellExpo from "@/assets/IMG_20251112_165255_280.jpg";
 import vxAward from "@/assets/vx_award_asset_council.jpg";
+import vxCertificate from "@/assets/vx_certificate_distinction.jpg";
 import vxKeynote from "@/assets/vx_summit_keynote.jpg";
 import vxStage from "@/assets/vx_summit_stage.jpg";
 
@@ -19,7 +20,13 @@ const moments = [
     src: vxAward,
     alt: "Receiving an award from ASSET Council on stage at the VX International Tech Conference",
     title: "Recognition from ASSET Council",
-    caption: "ASSET Council presented an award recognising the founding of VX International, the technology conference where Miracle delivered the closing keynote on 10 December 2026.",
+    caption: "ASSET Council presented the Certificate of Distinction in Innovation, Entrepreneurship & Technology Leadership, recognising the founding of VX International, the conference where Miracle delivered the closing keynote on 10 December 2026.",
+  },
+  {
+    src: vxCertificate,
+    alt: "ASSET Council Certificate of Distinction in Innovation, Entrepreneurship and Technology Leadership presented to Miracle Agholor",
+    title: "Certificate of Distinction, ASSET Council",
+    caption: "Conferred by ASSET Council (Adaptive and Sustainable Science, Engineering & Technology) following independent assessment by its Recognition Panel, in recognition of distinguished contributions to technology innovation, entrepreneurial leadership and the development of an international technology and innovation platform. Recognition date 10 December 2026, Manchester, United Kingdom.",
   },
   {
     src: vxKeynote,

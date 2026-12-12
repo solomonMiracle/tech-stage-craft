@@ -7,7 +7,7 @@ const facts = [
   { label: "Education", value: "First Class Honours, Applied Computing, University of East London" },
   { label: "Research", value: "Research team member, Manchester Metropolitan University; ORCID 0009-0001-0046-9883" },
   { label: "Membership", value: "Member of the British Computer Society (MBCS)" },
-  { label: "Recognition", value: "Africa Under 40 CEOs Award 2025; Recognition from ASSET Council for founding VX International" },
+  { label: "Recognition", value: "Africa Under 40 CEOs Award 2025; ASSET Council Certificate of Distinction in Innovation, Entrepreneurship & Technology Leadership 2026" },
   { label: "Standards", value: "Member, IEEE P3718 Multidisciplinary Expert Team on Hardware Security Ratings, Assessment and Assurance Framework" },
   { label: "Collaborations", value: "Universities across the UK, USA, and internationally" },
   { label: "Consulting", value: "Independent consulting expert and AI engineer advising organizations on AI, agentic systems, secure infrastructure, and data sovereignty" },
