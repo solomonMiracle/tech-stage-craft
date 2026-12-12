@@ -19,13 +19,13 @@ const moments = [
     src: vxAward,
     alt: "Receiving an award from ASSET Council on stage at the VX International Tech Conference",
     title: "Recognition from ASSET Council",
-    caption: "ASSET Council presented an award recognising the founding of VX International, the technology conference where Miracle delivered the closing keynote.",
+    caption: "ASSET Council presented an award recognising the founding of VX International, the technology conference where Miracle delivered the closing keynote on 10 December 2026.",
   },
   {
     src: vxKeynote,
     alt: "Delivering the final keynote at the VX International Tech Conference",
     title: "VX International Tech Conference Keynote",
-    caption: "Delivering the final keynote on building what people can trust, presented as Founder and CEO of VizionMinds Technology Group at the VX Tech Summit in Manchester.",
+    caption: "Delivering the final keynote on building what people can trust, presented as Founder and CEO of VizionMinds Technology Group at the VX Tech Summit in Manchester on 10 December 2026.",
   },
   {
     src: vxStage,

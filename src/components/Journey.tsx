@@ -35,7 +35,7 @@ const milestones = [
   {
     title: "VX International & ASSET Council Recognition",
     description:
-      "Founded VX International, a technology conference connecting engineers, researchers and founders, and received an award from ASSET Council recognising that founding work.",
+      "Founded VX International, a technology conference connecting engineers, researchers and founders, and received an award from ASSET Council recognising that founding work at the VX Tech Summit in Manchester on 10 December 2026.",
   },
   {
     title: "The Voice Continues",
