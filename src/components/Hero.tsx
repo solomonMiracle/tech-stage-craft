@@ -2,7 +2,7 @@ import { useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { ArrowUpRight, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroPortrait from "@/assets/founder-studio-portrait.jpg.asset.json";
+import heroPortrait from "@/assets/IMG-20260803-WA0019.jpg";
 
 const TV_LINK =
   "https://www.linkedin.com/posts/miracleagholor-tech_artificial-intelligence-and-the-future-of-activity-7425837007861485568-RCbn";
@@ -20,12 +20,12 @@ export const Hero = () => {
         initial={reduceMotion ? false : { opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 1.2 }}
-        className="relative h-[320px] w-full overflow-hidden sm:h-[420px] lg:absolute lg:bottom-0 lg:right-0 lg:top-24 lg:h-auto lg:w-[60%]"
+        className="relative h-[320px] w-full overflow-hidden sm:h-[420px] lg:absolute lg:inset-y-0 lg:right-0 lg:h-full lg:w-[60%]"
       >
         <motion.img
-          src={heroPortrait.url}
-          alt="Studio portrait in a pink blazer"
-          className="h-full w-full object-cover object-[65%_top] lg:object-[58%_top]"
+          src={heroPortrait}
+          alt="Miracle Agholor presenting with a microphone at a conference"
+          className="h-full w-full object-cover object-[33%_top]"
           fetchPriority="high"
           style={reduceMotion ? undefined : { y: photoY, scale: photoScale }}
         />
@@ -55,8 +55,6 @@ export const Hero = () => {
             Miracle Agholor is a UK-based AI engineer, consultant and researcher
             working on agentic AI, 6G/IoT systems and AI governance. Author of
             five books and published in IEEE and MDPI Telecom. MBCS.
-            As Founder and CEO of VizionMinds Technology Group, he leads work
-            on autonomous intelligence, resilient sensing and connectivity.
           </motion.p>
 
           <motion.div
