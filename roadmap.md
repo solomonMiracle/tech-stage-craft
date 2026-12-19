@@ -28,3 +28,5 @@
 - [x] Add Person structured data and verify the updated content and links on desktop and phone.
 - [x] Add the three VX International Tech Conference photos, the ASSET Council award recognition, and verify gallery, story and profile presentation.
 - [x] Add the ASSET Council Certificate of Distinction photo and its exact award wording to the gallery, story and profile facts.
+- [x] Replace the opening portrait and verify desktop and phone framing.
+- [ ] Update the opening identity and founder wording once the intended person and title are confirmed.
