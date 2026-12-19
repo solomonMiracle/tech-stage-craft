@@ -55,6 +55,8 @@ export const Hero = () => {
             Miracle Agholor is a UK-based AI engineer, consultant and researcher
             working on agentic AI, 6G/IoT systems and AI governance. Author of
             five books and published in IEEE and MDPI Telecom. MBCS.
+            As Founder and CEO of VizionMinds Technology Group, he leads work
+            on autonomous intelligence, resilient sensing and connectivity.
           </motion.p>
 
           <motion.div
