@@ -1,5 +1,7 @@
 # Website updates
 
+- [x] Add and verify the confirmed ASSET VIZION ALLIANCE leadership role in the profile and search profile information.
+
 - [x] Create a contact-focused dark footer inspired by the supplied reference and update the professional email throughout.
 - [x] Verify footer links and mobile and desktop presentation.
 
