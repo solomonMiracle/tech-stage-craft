@@ -30,4 +30,3 @@
 - [x] Add Person structured data and verify the updated content and links on desktop and phone.
 - [x] Add the three VX International Tech Conference photos, the ASSET Council award recognition, and verify gallery, story and profile presentation.
 - [x] Add the ASSET Council Certificate of Distinction photo and its exact award wording to the gallery, story and profile facts.
-- [x] Add the Mimike Art & Interiors cultural partner feature for VX International with three selected paintings.
