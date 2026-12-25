@@ -19,11 +19,6 @@ const mediaAppearances = [
     topic: "AI & Data-Driven Innovation",
     link: "https://www.linkedin.com/posts/miracleagholor-tech_artificial-intelligence-and-the-future-of-activity-7425837007861485568-RCbn?utm_source=share&utm_medium=member_desktop&rcm=ACoAACR7SEIBCSybBNh_k4aCmAJYjBVxVfGJXkw",
   },
-  {
-    outlet: "Channels TV",
-    topic: "How AI Could Enhance Agricultural Food Production",
-    link: "#",
-  },
 ];
 
 export const Speaking = () => {
@@ -66,6 +61,17 @@ export const Speaking = () => {
                   {topic}
                 </li>
               ))}
+            </ul>
+
+            <h3 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-4">
+              Speaking and Service
+            </h3>
+            <ul className="border-t border-border mb-10">
+              {[
+                "Keynote speaker, ASSET 2026",
+                "Steering and technical programme committee member, session co-chair and peer reviewer, ASSET 2026",
+                "Innovator Award, ASSET 2026",
+              ].map((item) => <li key={item} className="py-3 border-b border-border text-foreground font-medium">{item}</li>)}
             </ul>
 
             <h3 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-4">

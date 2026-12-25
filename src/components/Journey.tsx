@@ -1,11 +1,18 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 
+const researchExperience = [
+  "Research Sub-team Lead, Communication and Space Systems Engineering Research Team, Manchester Metropolitan University, 2026 to present",
+  "Founder and Director, VizionMinds Ltd, January 2026 to present",
+  "Technical Consultant, AI Systems, TISG Ltd, Manchester, 2024 to present (under contract since November 2025)",
+  "Engineering Product Manager (Research and Development), 4T5NG Technologies Ltd, Nigeria, June 2022 to October 2025. Research into secure login, reliable payments and blockchain for trusted records.",
+];
+
 const milestones = [
   {
     title: "The Journey Begins",
     description:
-      "Started with a First Class Honours degree in Applied Computing from the University of East London, and a conviction that technology should serve people, institutions, and entire economies.",
+      "My interest in research began during my Higher National Diploma in Computer Engineering in Nigeria, where I built a solar-powered inverter and gave a seminar on RFID implantable chips. I later completed a First Class BSc in Applied Computing at the University of East London.",
   },
   {
     title: "Stages & Keynotes",
@@ -15,7 +22,7 @@ const milestones = [
   {
     title: "Podcasts & Media",
     description:
-      "Hosted and featured on numerous podcasts and broadcast media, including Channels TV, breaking down complex technology for millions of listeners and viewers.",
+      "Interviewed on AI and technology by Channels TV and BusinessDay.",
   },
   {
     title: "University Collaborations",
@@ -89,6 +96,14 @@ export const Journey = () => {
               </p>
             </motion.div>
           ))}
+        </div>
+        <div id="research-experience" className="mt-20 max-w-4xl">
+          <h2 className="text-4xl sm:text-5xl font-extrabold text-foreground mb-8 tracking-tight">Research Experience</h2>
+          <div className="border-t border-border">
+            {researchExperience.map((experience) => (
+              <p key={experience} className="py-7 border-b border-border px-2 sm:px-4 text-muted-foreground leading-relaxed">{experience}</p>
+            ))}
+          </div>
         </div>
       </div>
     </section>

@@ -76,8 +76,8 @@ export const Hero = () => {
             </p>
             <p>
               <span className="font-semibold text-foreground">Heard.</span>{" "}
-              Keynotes and panels from European Microwave Week to Innovate UK
-              BridgeAI, featured on Channels TV, BusinessDay and Daily Trust.
+              Talks and panels from European Microwave Week to Innovate UK
+              BridgeAI. Interviewed by Channels TV and BusinessDay.
             </p>
           </motion.div>
 

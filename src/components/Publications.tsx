@@ -30,12 +30,27 @@ type Publication = {
   title: string;
   year: string;
   venue: string;
-  link: string;
+  link?: string;
   authors?: string;
   description?: string;
 };
 
 const publications: Publication[] = [
+  {
+    type: "Accepted for publication",
+    title: "AI for FR3 6G Network Resilience: Multi-RAT Handover and Rain-Cell Tracking",
+    year: "",
+    venue: "Telecom",
+    authors: "M. Agholor et al. · First author",
+  },
+  {
+    type: "Conference Paper",
+    title: "Green Radio Frequency–Free-Space Optics Subsystem Design Considerations for Energy-Aware 5G/6G Satellite-Cellular-Wi-Fi Applications",
+    year: "2026",
+    venue: "IEEE APCCAS 2026",
+    link: "https://doi.org/10.1109/APCCAS64421.2026.11831563",
+    authors: "M. Agholor et al. · Co-author",
+  },
   {
     type: "Journal Article",
     title: "AI-Enabled Wake Scheduling for Low-Power IoT Devices: Simulated Benchmarks for Event-Driven NB-IoT Traffic and Beam-Sweep Paging",
@@ -54,26 +69,10 @@ const publications: Publication[] = [
   },
   {
     type: "Preprint",
-    title: "AI-Enabled Wireless Power Transfer for FR3 Ultra-Massive MIMO 6G Base Stations: A Multi-Device Scheduling and Aperture-Sharing Benchmark",
-    year: "2026",
-    venue: "Preprints.org",
-    link: "https://doi.org/10.20944/preprints202610.1799.v1",
-    authors: "M. Agholor et al.",
-  },
-  {
-    type: "Preprint",
     title: "AI-Enabled Security Benchmarks for FR3 Ultra-Massive MIMO 6G IoT Networks: Network Intrusion Detection and Angle-of-Arrival Spoofing Detection",
     year: "2026",
     venue: "Preprints.org",
     link: "https://doi.org/10.20944/preprints202610.1743.v1",
-    authors: "M. Agholor et al.",
-  },
-  {
-    type: "Preprint",
-    title: "AI-Enabled Wake Scheduling for FR3 Ultra-Massive MIMO IoT Devices: A Simulated Traffic and Beam-Sweep-Aware Benchmark",
-    year: "2026",
-    venue: "Preprints.org",
-    link: "https://doi.org/10.20944/preprints202610.0867.v1",
     authors: "M. Agholor et al.",
   },
   {
@@ -98,11 +97,6 @@ const articles = [
     title: "Designing AI for People: Miracle Agholor on Responsibility and Innovation Across Continents",
     outlet: "BusinessDay",
     link: "https://businessday.ng/bd-weekender/article/designing-ai-for-people-miracle-agholor-on-responsibility-and-innovation-across-continents/",
-  },
-  {
-    title: "How Blockchain Can Safeguard Finances and Strengthen Banks",
-    outlet: "Daily Trust",
-    link: "https://dailytrust.com/how-blockchain-can-safeguard-finances-and-strengthen-banks/",
   },
   {
     title: "Miracle Agholor on AI Accountability and Africa's Digital Future",
@@ -182,19 +176,21 @@ export const Publications = () => {
           Research
         </h3>
         <div className="border-t border-border mb-16">
-          {publications.map((pub, index) => (
-            <motion.a
+          {publications.map((pub, index) => {
+            const PublicationRow = pub.link ? motion.a : motion.div;
+            return (
+            <PublicationRow
               key={pub.title}
               href={pub.link}
-              target="_blank"
-              rel="noopener noreferrer"
+              target={pub.link ? "_blank" : undefined}
+              rel={pub.link ? "noopener noreferrer" : undefined}
               initial={{ opacity: 0, y: 16 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.4, delay: 0.1 + index * 0.08 }}
               className="group grid sm:grid-cols-12 gap-2 sm:gap-6 py-7 border-b border-border px-2 sm:px-4 hover:bg-card transition-colors duration-300"
             >
               <span className="sm:col-span-2 text-sm text-muted-foreground pt-1">
-                {pub.type} · {pub.year}
+                {pub.type}{pub.year && ` · ${pub.year}`}
               </span>
               <div className="sm:col-span-9">
                 <h4 className="text-xl font-bold text-foreground group-hover:text-accent transition-colors mb-2">
@@ -203,13 +199,16 @@ export const Publications = () => {
                 <p className="text-sm font-medium text-accent mb-2">{pub.venue}</p>
                 {pub.authors && <p className="text-sm text-muted-foreground mb-2">{pub.authors}</p>}
                 {pub.description && <p className="text-muted-foreground leading-relaxed">{pub.description}</p>}
-                <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-foreground">
-                  View DOI <ArrowUpRight size={16} />
-                </span>
+                {pub.link && (
+                  <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-foreground">
+                    View DOI <ArrowUpRight size={16} />
+                  </span>
+                )}
               </div>
-              <ArrowUpRight size={20} className="hidden sm:block sm:col-span-1 justify-self-end text-muted-foreground group-hover:text-accent transition-colors mt-1" />
-            </motion.a>
-          ))}
+              {pub.link && <ArrowUpRight size={20} aria-hidden="true" className="hidden sm:block sm:col-span-1 justify-self-end text-muted-foreground group-hover:text-accent transition-colors mt-1" />}
+            </PublicationRow>
+            );
+          })}
         </div>
 
         <h3 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-4">

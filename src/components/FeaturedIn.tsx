@@ -3,7 +3,7 @@ import { useRef } from "react";
 
 const stats = [
   { value: "5", label: "Published Books", href: "#publications" },
-  { value: "4+", label: "Major Media Features", href: "#speaking" },
+  { value: "4", label: "Peer Reviewed Publications", href: "#publications" },
   { value: "3", label: "Continents of Collaboration", href: "#journey" },
   { value: "1", label: "Deep Technology Company", href: "#company" },
 ];
@@ -11,12 +11,9 @@ const stats = [
 const outlets = [
   "Channels TV",
   "BusinessDay",
-  "Daily Trust",
   "AFL Magazine",
   "European Microwave Week",
   "Innovate UK BridgeAI",
-  "Amazon",
-  "LinkedIn",
 ];
 
 export const FeaturedIn = () => {

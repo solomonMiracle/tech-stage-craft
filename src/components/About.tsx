@@ -2,11 +2,12 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 
 const facts = [
-  { label: "Role", value: "Engineering Manager, AI Systems & AI Consultant, TISG; Founder, VizionMinds Technology Group" },
+  { label: "Role", value: "Engineering Manager and Technical Consultant, AI Systems; Founder, VizionMinds Technology Group" },
+  { label: "TISG Role", value: "Technical Consultant, AI Systems, TISG Ltd" },
   { label: "Alliance Leadership", value: "Founder and Global Coordinator, ASSET VIZION ALLIANCE" },
   { label: "Focus", value: "Agentic AI, 6G/IoT systems, AI governance" },
-  { label: "Education", value: "First Class Honours, Applied Computing, University of East London" },
-  { label: "Research", value: "Research team member, Manchester Metropolitan University; ORCID 0009-0001-0046-9883" },
+  { label: "Education", value: "First Class Honours, Applied Computing, University of East London; Higher National Diploma, Computer Engineering, Delta State Polytechnic, Nigeria, 2014 to 2016; National Diploma, Computer Engineering, Delta State Polytechnic, Nigeria, 2011 to 2013" },
+  { label: "Research", value: "Research Sub-team Lead, Communication and Space Systems Engineering Research Team, Manchester Metropolitan University, 2026 to present; ORCID 0009-0001-0046-9883" },
   { label: "Membership", value: "Member of the British Computer Society (MBCS)" },
   { label: "Recognition", value: "Africa Under 40 CEOs Award 2025; ASSET Council Certificate of Distinction in Innovation, Entrepreneurship & Technology Leadership 2026" },
   { label: "Standards", value: "Member, IEEE P3718 Multidisciplinary Expert Team on Hardware Security Ratings, Assessment and Assurance Framework" },
