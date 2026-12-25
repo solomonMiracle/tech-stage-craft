@@ -32,4 +32,4 @@
 - [x] Add the ASSET Council Certificate of Distinction photo and its exact award wording to the gallery, story and profile facts.
 
 - [x] Update professional roles, research experience, education, publications and speaking copy from the supplied corrections; verify desktop and phone presentation.
-- [ ] Confirm the exact TISG title: currently using Technical Consultant, AI Systems, TISG Ltd while awaiting the title choice.
+- [x] Confirm the exact TISG title: Engineering Manager and Technical Consultant, AI Systems, TISG Ltd.

@@ -4,7 +4,7 @@ import { useRef } from "react";
 const researchExperience = [
   "Research Sub-team Lead, Communication and Space Systems Engineering Research Team, Manchester Metropolitan University, 2026 to present",
   "Founder and Director, VizionMinds Ltd, January 2026 to present",
-  "Technical Consultant, AI Systems, TISG Ltd, Manchester, 2024 to present (under contract since November 2025)",
+  "Engineering Manager and Technical Consultant, AI Systems, TISG Ltd, Manchester, 2024 to present (under contract since November 2025)",
   "Engineering Product Manager (Research and Development), 4T5NG Technologies Ltd, Nigeria, June 2022 to October 2025. Research into secure login, reliable payments and blockchain for trusted records.",
 ];
 

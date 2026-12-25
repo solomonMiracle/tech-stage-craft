@@ -3,7 +3,7 @@ import { useRef } from "react";
 
 const facts = [
   { label: "Role", value: "Engineering Manager and Technical Consultant, AI Systems; Founder, VizionMinds Technology Group" },
-  { label: "TISG Role", value: "Technical Consultant, AI Systems, TISG Ltd" },
+  { label: "TISG Role", value: "Engineering Manager and Technical Consultant, AI Systems, TISG Ltd" },
   { label: "Alliance Leadership", value: "Founder and Global Coordinator, ASSET VIZION ALLIANCE" },
   { label: "Focus", value: "Agentic AI, 6G/IoT systems, AI governance" },
   { label: "Education", value: "First Class Honours, Applied Computing, University of East London; Higher National Diploma, Computer Engineering, Delta State Polytechnic, Nigeria, 2014 to 2016; National Diploma, Computer Engineering, Delta State Polytechnic, Nigeria, 2011 to 2013" },
